@@ -3,6 +3,7 @@ import Domain
 import Features
 import Foundation
 import Observation
+import OnDeviceAssistant
 import os
 import Persistence
 #if canImport(UIKit)
@@ -115,11 +116,27 @@ final class AppContainer {
                 switch kind {
                 case .mock: return MockAssistantProvider()
                 case .claude: return ClaudeAssistantProvider(apiKey: apiKey ?? "")
+                // Free and offline (ADR-014). Where the model cannot run, the built-in provider answers.
+                case .appleOnDevice: return AppleOnDeviceModel.provider() ?? MockAssistantProvider()
                 }
             }
             let generatedQuestions = CoreDataGeneratedQuestionStore(controller: controller)
             // Writing practice (ADR-012): prompts read from the bundle, answers in the learner store.
             let writingAttempts = CoreDataWritingAttemptRepository(controller: controller)
+            // Speaking practice (ADR-014): prompts from the bundle, transcripts in the learner store,
+            // recordings as device-local files beside the stores. UI tests never touch the microphone.
+            let speakingTasks = BundledSpeakingTasks()
+            let speakingAttempts = CoreDataSpeakingAttemptRepository(controller: controller)
+            let speechRecorder: any SpeechRecorder
+            let speechTranscriber: any SpeechTranscriber
+            if Self.isUITesting {
+                let scripted = ScriptedSpeechCapture(transcript: "저는 주말에 보통 집에서 쉽니다 평일에 일이 많기 때문에 피곤합니다")
+                speechRecorder = scripted
+                speechTranscriber = scripted
+            } else {
+                speechRecorder = AudioSpeechRecorder(directory: directory.appendingPathComponent("Speaking", isDirectory: true))
+                speechTranscriber = SystemSpeechTranscriber()
+            }
 
             let saveSettings = SaveSettings(repository: settingsRepository)
             let dependencies = AppDependencies(
@@ -151,9 +168,19 @@ final class AppContainer {
                 saveWritingAttempt: SaveWritingAttempt(attempts: writingAttempts, dates: SystemDateProvider()),
                 reviewWriting: ReviewWriting(providers: providers, attempts: writingAttempts),
                 writingAttempts: writingAttempts,
-                listeningAudio: BundledListeningAudio()
+                listeningAudio: BundledListeningAudio(),
+                speakingTasks: speakingTasks,
+                pickSpeakingTask: PickSpeakingTask(tasks: speakingTasks),
+                saveSpeakingAttempt: SaveSpeakingAttempt(attempts: speakingAttempts, dates: SystemDateProvider()),
+                reviewSpeaking: ReviewSpeaking(providers: providers, attempts: speakingAttempts),
+                speakingAttempts: speakingAttempts,
+                speechRecorder: speechRecorder,
+                speechTranscriber: speechTranscriber
             )
-            let assistant = AssistantModel(store: assistantSettings, secrets: secrets)
+            let uiTesting = Self.isUITesting
+            let assistant = AssistantModel(store: assistantSettings, secrets: secrets) {
+                uiTesting ? .unsupportedOS : AppleOnDeviceModel.status()
+            }
             let settings = try await settingsRepository.load()
             let preferences = LearnerPreferences(settings: settings, save: saveSettings)
             let syncStatus = SyncStatusModel(state: monitor.currentState, isSyncPreferred: Self.isSyncPreferred, isSyncAvailable: Self.isCloudKitAvailable) { [weak self] enabled in

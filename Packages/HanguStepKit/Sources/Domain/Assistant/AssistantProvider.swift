@@ -8,11 +8,17 @@ public protocol AssistantProvider: Sendable {
     func generate(_ request: PracticeRequest) async throws -> [DraftQuestion]
     /// Grades a TOPIK writing answer (ADR-012).
     func reviewWriting(_ request: WritingReviewRequest) async throws -> WritingFeedback
+    /// Reviews the transcript of a spoken answer (ADR-014).
+    func reviewSpeaking(_ request: SpeakingReviewRequest) async throws -> SpeakingFeedback
 }
 
 public extension AssistantProvider {
     func reviewWriting(_ request: WritingReviewRequest) async throws -> WritingFeedback {
         throw AssistantError.unavailable("\(name) cannot review writing")
+    }
+
+    func reviewSpeaking(_ request: SpeakingReviewRequest) async throws -> SpeakingFeedback {
+        throw AssistantError.unavailable("\(name) cannot review speaking")
     }
 }
 

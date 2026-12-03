@@ -71,6 +71,8 @@ Attempts are append-only, so totals cannot drift (FR-P6). Deleting a bookmark on
 
 The CloudKit schema is additive forever. After Phase 6 ships: only add optional or defaulted attributes and new entities; never rename or delete. Run the app once in Development with each model change so the schema is pushed, then deploy the schema to Production in CloudKit Console before release.
 
+Pending deployment: model v3 (ADR-014) adds the record type `CD_CDSpeakingAttempt`. It has not been pushed to the Development schema yet; do that, then deploy to Production, before a build with v3 syncs.
+
 ## 7. Project setup
 
 - `App/HanguStep.entitlements` (iOS): iCloud container, CloudKit service, `aps-environment` development (Xcode rewrites it to production when archiving for distribution; silent pushes drive imports). `App/HanguStep-macOS.entitlements` adds the App Sandbox and network client, selected with `CODE_SIGN_ENTITLEMENTS[sdk=macosx*]`.

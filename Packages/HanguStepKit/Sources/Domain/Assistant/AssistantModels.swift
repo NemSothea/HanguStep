@@ -6,11 +6,40 @@ public enum AssistantProviderKind: String, Sendable, Codable, CaseIterable {
     case mock
     /// Anthropic's Claude via the Messages API. Needs a learner-supplied key (FR-A3).
     case claude
+    /// Apple's on-device language model (ADR-014). Free and offline, on supported
+    /// devices only. It rewrites a spoken answer; everything else uses the built-in provider.
+    case appleOnDevice
 
     public var displayName: String {
         switch self {
         case .mock: return "Built-in (offline)"
         case .claude: return "Claude"
+        case .appleOnDevice: return "Apple Intelligence (on-device)"
+        }
+    }
+}
+
+/// Whether Apple's on-device model can be used right now.
+public enum OnDeviceModelStatus: Equatable, Sendable {
+    case available
+    /// This OS has no on-device model framework: the option is not offered at all.
+    case unsupportedOS
+    case deviceNotEligible
+    case turnedOff
+    /// Still downloading or preparing.
+    case notReady
+    /// The model on this device does not work in Korean.
+    case koreanNotSupported
+
+    /// Shown under the provider picker when the option cannot be used; nil when it can.
+    public var explanation: String? {
+        switch self {
+        case .available: return nil
+        case .unsupportedOS: return "This system version has no on-device model."
+        case .deviceNotEligible: return "This device does not support Apple Intelligence."
+        case .turnedOff: return "Apple Intelligence is turned off. Turn it on in System Settings to use this option."
+        case .notReady: return "The on-device model is still downloading or getting ready. Try again later."
+        case .koreanNotSupported: return "The on-device model on this device does not support Korean."
         }
     }
 }

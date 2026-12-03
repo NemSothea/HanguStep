@@ -51,6 +51,8 @@ graph LR
     Features --> DesignSystem
     Persistence --> Domain
     Assistant --> Domain
+    App --> OnDeviceAssistant
+    OnDeviceAssistant --> Domain
 ```
 
 | Target | May import | Must never import | Contains |
@@ -60,6 +62,7 @@ graph LR
 | DesignSystem | SwiftUI | Domain, Features | Tokens and reusable components, no business types |
 | Features | Domain, DesignSystem, SwiftUI | Persistence, Assistant | Views, view models, navigation, device-local assistant settings and Keychain store |
 | Assistant | Domain, Foundation | SwiftUI, Features, Persistence | Network-backed `AssistantProvider` implementations (Claude over raw HTTP) |
+| OnDeviceAssistant | Domain, Foundation, FoundationModels (iOS 26 / macOS 26, availability-checked) | SwiftUI, Features, Persistence, network | `AppleOnDeviceProvider`: free on-device rewrite of a speaking transcript (ADR-014 amendment 2) |
 | App | everything | — | `@main`, `AppContainer` |
 
 Why not thirty modules: four targets already give compiler-checked layering. Splitting Features per screen only pays off when build times or team size demand it.

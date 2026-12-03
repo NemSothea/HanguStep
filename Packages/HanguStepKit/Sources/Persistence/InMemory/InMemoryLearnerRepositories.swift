@@ -123,3 +123,17 @@ public actor InMemoryWritingAttemptRepository: WritingAttemptRepository {
         stored.values.sorted { $0.createdAt > $1.createdAt }
     }
 }
+
+public actor InMemorySpeakingAttemptRepository: SpeakingAttemptRepository {
+    private var stored: [UUID: SpeakingAttempt] = [:]
+
+    public init() {}
+
+    public func save(_ attempt: SpeakingAttempt) async throws { stored[attempt.id] = attempt }
+    public func attempts(for taskID: SpeakingTaskID) async throws -> [SpeakingAttempt] {
+        stored.values.filter { $0.taskID == taskID }.sorted { $0.createdAt > $1.createdAt }
+    }
+    public func allAttempts() async throws -> [SpeakingAttempt] {
+        stored.values.sorted { $0.createdAt > $1.createdAt }
+    }
+}
