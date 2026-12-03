@@ -22,6 +22,10 @@
 	<string>$(HANGUSTEP_CLOUDKIT_AVAILABLE)</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>HanguStep records your spoken Korean answers so you can practise speaking. Recordings stay on this device.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>HanguStep turns your recorded answer into text on this device so it can be checked. The audio is not sent anywhere.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>remote-notification</string>

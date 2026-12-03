@@ -14,6 +14,7 @@
 		A80BDE2D0820EA5834307E5B /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = 336D7E11C1CEF1A77B5A0DC7 /* Domain */; };
 		A97CB0B31D0F25F8A98BB5D3 /* Assistant in Frameworks */ = {isa = PBXBuildFile; productRef = AA2D20FC7E8EBC2E88ADCB53 /* Assistant */; };
 		AD1FF7D6B7E14AFCB7D0FE00 /* QuizFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDADE268FD7CA67DE9CFC816 /* QuizFlowUITests.swift */; };
+		C16655C7DC37BED4F6384391 /* OnDeviceAssistant in Frameworks */ = {isa = PBXBuildFile; productRef = 6701C7E6465B772C8B9A442F /* OnDeviceAssistant */; };
 		C825EE1F1308F1A2743338A3 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 603B4E5E05440EB738A36FB9 /* DesignSystem */; };
 		CC1F7B2DF641F1BC6947A3C3 /* Features in Frameworks */ = {isa = PBXBuildFile; productRef = F6214BA6BDFA1CD40B5345EE /* Features */; };
 		F5A9A87F44CC365CA3709F0A /* Persistence in Frameworks */ = {isa = PBXBuildFile; productRef = 7C2F754A887FF652697B3E3B /* Persistence */; };
@@ -53,6 +54,7 @@
 				C825EE1F1308F1A2743338A3 /* DesignSystem in Frameworks */,
 				CC1F7B2DF641F1BC6947A3C3 /* Features in Frameworks */,
 				A97CB0B31D0F25F8A98BB5D3 /* Assistant in Frameworks */,
+				C16655C7DC37BED4F6384391 /* OnDeviceAssistant in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -137,6 +139,7 @@
 				603B4E5E05440EB738A36FB9 /* DesignSystem */,
 				F6214BA6BDFA1CD40B5345EE /* Features */,
 				AA2D20FC7E8EBC2E88ADCB53 /* Assistant */,
+				6701C7E6465B772C8B9A442F /* OnDeviceAssistant */,
 			);
 			productName = HanguStep;
 			productReference = 059146A4DA0F5DB268DC8575 /* HanguStep.app */;
@@ -517,6 +520,10 @@
 		603B4E5E05440EB738A36FB9 /* DesignSystem */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = DesignSystem;
+		};
+		6701C7E6465B772C8B9A442F /* OnDeviceAssistant */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OnDeviceAssistant;
 		};
 		7C2F754A887FF652697B3E3B /* Persistence */ = {
 			isa = XCSwiftPackageProductDependency;

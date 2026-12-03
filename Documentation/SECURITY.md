@@ -68,7 +68,13 @@ Jailbreak and debugger decision (T6): no jailbreak detection or anti-debugging. 
 
 - `NSPrivacyTracking` false, no tracking domains.
 - `NSPrivacyCollectedDataTypes` empty.
-- Required-reason APIs: `UserDefaults`, reason `CA92.1` (the app's own settings: sync preference in `AppContainer`, assistant settings in `AssistantModel`, unsaved writing drafts in `WritingTaskViewModel`). No file timestamp, system boot time, disk space or keyboard APIs are used in our code.
+- Required-reason APIs: `UserDefaults`, reason `CA92.1` (the app's own settings: sync preference in `AppContainer`, assistant settings in `AssistantModel`, unsaved writing drafts in `WritingTaskViewModel`, the speaking target level in `SpeakingHomeView`). No file timestamp, system boot time, disk space or keyboard APIs are used in our code.
+
+Speaking practice (ADR-014) uses the microphone and speech recognition, each behind its own permission prompt (`NSMicrophoneUsageDescription`, `NSSpeechRecognitionUsageDescription`) asked on the first tap of Record. macOS adds the `com.apple.security.device.audio-input` sandbox entitlement.
+
+- Recordings are files in `Application Support/HanguStep/Speaking`: one per topic, the latest only, excluded from backup, never in Core Data or CloudKit. Settings has "Delete speaking recordings".
+- Recognition is on the device only (`requiresOnDeviceRecognition`). Where on-device Korean recognition is missing, `SystemSpeechTranscriber` makes no request at all: there is no fallback to Apple's servers.
+- Only the recognised text is stored (learner store) and synced. No speaking data is sent to any network destination: the paid transcript review was dropped (ADR-014 amendment). The optional "Suggest corrections (on-device)" review passes the transcript to Apple's on-device model through FoundationModels; it runs on the device and needs no key or account.
 
 App Store privacy label: **Data Not Collected** (product decision, 2026-11-11). Reasoning: the developer runs no server and receives nothing; progress lives on the device and in the learner's own iCloud. The Anthropic request is optional, off by default, made at the learner's request with the learner's own key, and sends no identifier. Writing feedback sends the learner's own answer text the same way, only when they tap "Get feedback". If a proxy is ever added (ADR-009), the developer would receive user content and the label must change to declare it.
 

@@ -10,21 +10,38 @@ public struct HangulText: View {
 
     private let text: String
     private let style: Style
+    private let highlighted: [String]
     @ScaledMetric(relativeTo: .largeTitle) private var displaySize = Typography.hangulDisplayBaseSize
 
-    public init(_ text: String, style: Style = .title) {
+    /// `highlighting`: parts of the text to mark (underline and a soft warning tint).
+    public init(_ text: String, style: Style = .title, highlighting highlighted: [String] = []) {
         self.text = text
         self.style = style
+        self.highlighted = highlighted
     }
 
     public var body: some View {
         // Never limit lines: a limited multi-line Text drops whole lines of a long
         // prompt (Phase 9 QA finding). Callers pick a smaller style for long text.
-        Text(text)
+        Text(Self.marked(text, highlighted))
             .font(font)
             .fixedSize(horizontal: false, vertical: true)
             .foregroundStyle(HSColor.textPrimary)
             .accessibilityLabel(Text(AttributedString.korean(Self.spokenForm(of: text))))
+    }
+
+    /// Every occurrence of each part is marked; colour is never the only signal (underline).
+    static func marked(_ text: String, _ parts: [String]) -> AttributedString {
+        var result = AttributedString(text)
+        for part in parts where !part.isEmpty {
+            var from = result.startIndex
+            while let range = result[from...].range(of: part) {
+                result[range].underlineStyle = .single
+                result[range].backgroundColor = HSColor.warning.opacity(0.22)
+                from = range.upperBound
+            }
+        }
+        return result
     }
 
     /// Fill-in prompts mark the gap with underscores, which VoiceOver reads one by

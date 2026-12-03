@@ -48,6 +48,7 @@ final class MigrationTests: XCTestCase {
         try await writing.save(WritingAttempt(taskID: WritingTaskID("w.54.001"), text: "마이그레이션 후", createdAt: .now))
         let saved = try await writing.allAttempts()
         XCTAssertEqual(saved.count, 1)
+        try await assertSpeakingAttemptsWork(in: controller)
     }
 
     func testLearnerFixtureV2OpensWithCurrentModel() async throws {
@@ -64,5 +65,36 @@ final class MigrationTests: XCTestCase {
         let attempts = try await CoreDataWritingAttemptRepository(controller: controller).attempts(for: WritingTaskID("w.53.001"))
         XCTAssertEqual(attempts.map(\.text), ["fixture 답안"])
         XCTAssertEqual(attempts.first?.feedback?.estimatedScore, 20)
+        try await assertSpeakingAttemptsWork(in: controller)
+    }
+
+    func testLearnerFixtureV3OpensWithCurrentModel() async throws {
+        guard let fixture = Bundle.module.url(forResource: "Learner-v3", withExtension: "sqlite", subdirectory: "Fixtures") else {
+            return XCTFail("missing fixture Learner-v3.sqlite")
+        }
+        let directory = try temporaryDirectory()
+        defer { try? FileManager.default.removeItem(at: directory) }
+        try FileManager.default.copyItem(at: fixture, to: directory.appendingPathComponent("Learner.sqlite"))
+
+        let controller = try PersistenceController(mode: .onDisk(directory: directory))
+        let bookmarks = try await CoreDataBookmarkRepository(controller: controller).all()
+        XCTAssertEqual(bookmarks.map(\.id.rawValue), ["fixture-bookmark"])
+        let writing = try await CoreDataWritingAttemptRepository(controller: controller).allAttempts()
+        XCTAssertEqual(writing.map(\.text), ["fixture 답안"])
+        let speaking = try await CoreDataSpeakingAttemptRepository(controller: controller).attempts(for: SpeakingTaskID("s.3.001"))
+        XCTAssertEqual(speaking.map(\.transcript), ["fixture 발화"])
+        XCTAssertEqual(speaking.first?.transcriptEdited, true)
+        XCTAssertEqual(speaking.first?.speakingSeconds, 24.5)
+        XCTAssertEqual(speaking.first?.feedback?.verdict, .atTarget)
+    }
+
+    /// v3 added CDSpeakingAttempt (ADR-014): usable straight after migrating an older store.
+    private func assertSpeakingAttemptsWork(in controller: PersistenceController, file: StaticString = #filePath, line: UInt = #line) async throws {
+        let speaking = CoreDataSpeakingAttemptRepository(controller: controller)
+        let before = try await speaking.allAttempts()
+        XCTAssertEqual(before, [], "an older store has no speaking attempts", file: file, line: line)
+        try await speaking.save(SpeakingAttempt(taskID: SpeakingTaskID("s.4.001"), transcript: "마이그레이션 후", speakingSeconds: 12, createdAt: .now))
+        let after = try await speaking.allAttempts()
+        XCTAssertEqual(after.map(\.transcript), ["마이그레이션 후"], file: file, line: line)
     }
 }

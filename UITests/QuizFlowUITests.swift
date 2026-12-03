@@ -232,5 +232,36 @@ final class QuizFlowUITests: XCTestCase {
         XCTAssertTrue(attempt.waitForExistence(timeout: 5), "saved answer not shown")
         snapshot("20-writing-saved")
     }
+
+    /// Speaking practice with the scripted microphone and recogniser (ADR-014).
+    func testSpeakingPracticeRecordsAndChecksAnAnswer() throws {
+        XCTAssertTrue(app.staticTexts["Home"].waitForExistence(timeout: 15))
+        app.tabBars.buttons["Quiz"].tap()
+        let open = app.buttons["speaking.open"]
+        for _ in 0..<6 where !open.isHittable { app.swipeUp() }
+        XCTAssertTrue(open.waitForExistence(timeout: 5), "speaking entry missing")
+        open.tap()
+        let start = app.buttons["speaking.start"]
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+        snapshot("21-speaking-home")
+        start.tap()
+
+        XCTAssertTrue(app.descendants(matching: .any)["speaking.prompt"].waitForExistence(timeout: 5), "no topic shown")
+        XCTAssertFalse(app.descendants(matching: .any)["speaking.modelAnswer"].exists, "model answer visible before the first try")
+        snapshot("22-speaking-topic")
+        let record = app.buttons["speaking.record"]
+        for _ in 0..<4 where !record.isHittable { app.swipeUp() }
+        record.tap()
+        let stop = app.buttons["speaking.stop"]
+        XCTAssertTrue(stop.waitForExistence(timeout: 5), "recording did not start")
+        stop.tap()
+
+        let attempt = app.descendants(matching: .any)["speaking.attempt"]
+        for _ in 0..<4 where !attempt.exists { app.swipeUp() }
+        XCTAssertTrue(attempt.waitForExistence(timeout: 5), "transcript and checks not shown")
+        XCTAssertTrue(app.descendants(matching: .any)["speaking.feedbackPanel"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.descendants(matching: .any)["speaking.verdict"].exists, "offline checks must not estimate a level")
+        snapshot("23-speaking-checked")
+    }
 }
 

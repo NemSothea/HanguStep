@@ -52,6 +52,13 @@ case "lint":
         let writing = try BundledWritingTasks(contentDirectory: root).load()
         let byType = Dictionary(grouping: writing, by: \.type)
         print("writing tasks \(writing.count): " + WritingTaskType.allCases.map { "\($0.rawValue) \(byType[$0]?.count ?? 0)" }.joined(separator: " · "))
+        let speaking = try BundledSpeakingTasks(contentDirectory: root).load()
+        let patterns = Set(result.package.grammar.map(\.id))
+        let unknown = speaking.filter { task in task.grammar.id.map { !patterns.contains($0) } ?? false }
+        guard unknown.isEmpty else {
+            fail("FAIL speaking tasks with a grammar id that is not in the library: " + unknown.map(\.id.rawValue).joined(separator: ", "))
+        }
+        print("speaking tasks \(speaking.count): " + [TOPIKLevel.level3, .level4].map { level in "level \(level.rawValue) \(speaking.filter { $0.level == level }.count)" }.joined(separator: " · "))
         print("OK")
     } catch {
         fail("FAIL \(error)")

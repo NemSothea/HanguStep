@@ -38,6 +38,9 @@ targets:
         # YES unless the build is unsigned (CLI `CODE_SIGNING_ALLOWED=NO`): an unsigned
         # build has no CloudKit entitlement and CloudKit traps the process at startup.
         HSCloudKitAvailable: $(HANGUSTEP_CLOUDKIT_AVAILABLE)
+        # Speaking practice (ADR-014): recording and on-device transcription.
+        NSMicrophoneUsageDescription: "HanguStep records your spoken Korean answers so you can practise speaking. Recordings stay on this device."
+        NSSpeechRecognitionUsageDescription: "HanguStep turns your recorded answer into text on this device so it can be checked. The audio is not sent anywhere."
     dependencies:
       - package: HanguStepKit
         product: Domain
@@ -49,6 +52,8 @@ targets:
         product: Features
       - package: HanguStepKit
         product: Assistant
+      - package: HanguStepKit
+        product: OnDeviceAssistant
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.nemsothea.hangustep

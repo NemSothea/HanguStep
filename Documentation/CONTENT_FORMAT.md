@@ -12,6 +12,7 @@ Packages/HanguStepKit/Sources/Persistence/Resources/Content/
 ├── summary.json                      # output of `content-lint generate-questions`, do not edit
 ├── vocabulary/*.json                 # part files, any number
 ├── writing/*.json                    # TOPIK II writing prompts (not part of the package, see below)
+├── speaking/*.json                   # speaking prompts (not part of the package, see below)
 ├── grammar/*.json
 └── questions/
     ├── authored.json                 # hand-written grammar, sentence and reading questions
@@ -128,3 +129,21 @@ Levels 3 to 6 (TOPIK II), listening content, audio assets, and importing package
 - Survey data in 53 is invented and must name fictional organisations, never a real agency or company.
 - Ids: `w.51.NNN`, `w.52.NNN`, `w.53.NNN`, `w.54.NNN`. Learner answers store the id, so never reuse one for a different prompt.
 
+## Speaking prompts (ADR-014)
+
+`speaking/*.json` holds `{"tasks": [...]}`. Like writing prompts they are read straight from the bundle by `BundledSpeakingTasks` (no Core Data import, no version bump) and validated by `content-lint`.
+
+```json
+{ "id": "s.3.001", "type": "answerQuestion", "level": 3,
+  "prompt": "주말에 보통 무엇을 합니까? ...", "translation": { "en": "...", "km": "..." },
+  "material": null, "prepSeconds": 20, "answerSeconds": 30,
+  "hints": [ { "ko": "쉬다", "match": ["쉬"], "en": "to rest", "km": "សម្រាក" } ],
+  "grammar": { "id": "grammar.0303", "pattern": "-기 때문에", "match": ["기때문에"] },
+  "modelAnswer": "...", "tips": { "en": "...", "km": "..." }, "review": "pending" }
+```
+
+- `type`: `answerQuestion` (20 s to prepare, 30 s to answer), `completeConversation` (40 s / 60 s; `material` holds the other speaker's line and is required), `giveOpinion` (70 s / 80 s). The times are stored per task.
+- `hints`: 2 or 3 words the learner should try to use. `grammar`: one target pattern; `id` is optional and must exist in the grammar library when given.
+- `match` lists the surface fragments that count as using the word or pattern. Matching ignores whitespace and compares in Unicode NFD, so a stem matches when the ending merges into its syllable (`쉬` matches `쉽니다`). Add a fragment for each irregular form (`도와주`, `도와줬`).
+- Every hint and the grammar pattern must occur in the task's own `modelAnswer`; `prompt`, `translation.en`, `translation.km`, `modelAnswer`, `tips.en` and every hint's `ko`, `en`, `km` must be non-empty; both times must be above zero.
+- Ids: `s.<level>.NNN`. Learner attempts will store the id, so never reuse one for a different prompt.
