@@ -1,5 +1,12 @@
 # HanguStep release notes
 
+## 1.1.0 (2026-12-03)
+
+- Speaking practice (ADR-014): 30 level 3-4 topics picked at random, with preparation and answer timers. Recording and Korean speech recognition run on the device; audio is never sent anywhere.
+- Offline feedback: time used, pace, hint words, target grammar, the parts the recogniser was unsure about, and a practice score out of 100 (not a TOPIK score).
+- Optional suggested corrections with Apple Intelligence on devices that have it (iOS 26 / macOS 26 or later). Free, on-device.
+- Learner data moves to model v3. After this update, version 1.0.1 can no longer open the data.
+
 ## 1.0.1 (2026-11-15)
 
 - App icon: white 한 over three ascending steps on the teal accent, on iPhone, iPad and Mac (`Tools/app-icon`).
