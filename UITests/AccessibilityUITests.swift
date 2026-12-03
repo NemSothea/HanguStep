@@ -51,7 +51,7 @@ final class AccessibilityUITests: XCTestCase {
         _ = XCTWaiter.wait(for: [XCTestExpectation(description: "settle")], timeout: 1.0)
         let log = IssueLog()
         let bottomBarTop = app.windows.firstMatch.frame.maxY - 160
-        try app.performAccessibilityAudit { issue in
+        try app.performAccessibilityAudit { @Sendable issue in
             // iOS navigation-bar items do not scale with Dynamic Type (system
             // behaviour; long-press shows them enlarged), so those are not ours to fix.
             if issue.auditType == .dynamicType, let element = issue.element, Self.isToolbarItem(element) { return true }
