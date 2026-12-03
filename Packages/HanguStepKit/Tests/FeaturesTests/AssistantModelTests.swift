@@ -12,6 +12,7 @@ final class AssistantModelTests: XCTestCase {
             switch kind {
             case .mock: return MockAssistantProvider()
             case .claude: return NamedProvider(name: "claude:\(key ?? "")")
+            case .appleOnDevice: return NamedProvider(name: "on-device")
             }
         }
         let model = AssistantModel(store: store, secrets: secrets)
@@ -42,6 +43,36 @@ final class AssistantModelTests: XCTestCase {
         // A second model over the same stores sees the persisted choice.
         let reloaded = AssistantModel(store: store, secrets: secrets)
         XCTAssertEqual(reloaded.settings, AssistantSettings(isEnabled: true, provider: .claude))
+    }
+
+    func testOnDeviceProviderIsOfferedOnlyWhereTheModelExists() async throws {
+        let cases: [(OnDeviceModelStatus, offered: Bool, usable: Bool)] = [
+            (.unsupportedOS, false, false), (.deviceNotEligible, true, false), (.turnedOff, true, false),
+            (.notReady, true, false), (.koreanNotSupported, true, false), (.available, true, true),
+        ]
+        for (status, offered, usable) in cases {
+            let store = InMemoryAssistantSettingsStore(AssistantSettings(isEnabled: true, provider: .appleOnDevice))
+            let model = AssistantModel(store: store, secrets: InMemorySecretStore()) { status }
+            XCTAssertEqual(model.availableProviders.contains(.appleOnDevice), offered, "\(status)")
+            XCTAssertEqual(model.availableProviders.prefix(2), [.mock, .claude], "the other providers are always offered")
+            XCTAssertEqual(model.canReviewSpeaking, usable, "\(status)")
+            XCTAssertEqual(status.explanation == nil, status == .available, "every unavailable status explains itself")
+            XCTAssertTrue(model.isReady, "needs no key; an unavailable model falls back to the built-in provider")
+        }
+        let ignored = AssistantModel(store: InMemoryAssistantSettingsStore(), secrets: InMemorySecretStore())
+        XCTAssertFalse(ignored.availableProviders.contains(.appleOnDevice), "not offered unless the app says the model exists")
+
+        let off = AssistantModel(store: InMemoryAssistantSettingsStore(AssistantSettings(isEnabled: false, provider: .appleOnDevice)), secrets: InMemorySecretStore()) { .available }
+        XCTAssertFalse(off.canReviewSpeaking, "the assistant switch still applies")
+        let other = AssistantModel(store: InMemoryAssistantSettingsStore(AssistantSettings(isEnabled: true, provider: .mock)), secrets: InMemorySecretStore()) { .available }
+        XCTAssertFalse(other.canReviewSpeaking, "only when the learner chose the on-device provider")
+
+        let source = ConfiguredAssistantProviderSource(settings: InMemoryAssistantSettingsStore(AssistantSettings(isEnabled: true, provider: .appleOnDevice)), secrets: InMemorySecretStore()) { kind, key in
+            XCTAssertNil(key)
+            return NamedProvider(name: "\(kind)")
+        }
+        let provider = try await source.currentProvider()
+        XCTAssertEqual(provider.name, "appleOnDevice", "resolved without any credential")
     }
 
     func testUserDefaultsStoreRoundTrips() {

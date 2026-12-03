@@ -1,0 +1,1589 @@
+{
+  "tasks": [
+    {
+      "id": "s.3.001",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "주말에 보통 무엇을 합니까? 그 활동을 왜 좋아하는지도 이야기해 보세요.",
+      "translation": {
+        "en": "What do you usually do at the weekend? Also say why you like doing it.",
+        "km": "តើអ្នកធ្វើអ្វីជាធម្មតានៅចុងសប្តាហ៍? សូមនិយាយផងដែរថាហេតុអ្វីបានជាអ្នកចូលចិត្តសកម្មភាពនោះ។"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "주말",
+          "match": [
+            "주말"
+          ],
+          "en": "weekend",
+          "km": "ចុងសប្តាហ៍"
+        },
+        {
+          "ko": "쉬다",
+          "match": [
+            "쉬"
+          ],
+          "en": "to rest",
+          "km": "សម្រាក"
+        },
+        {
+          "ko": "스트레스를 풀다",
+          "match": [
+            "스트레스"
+          ],
+          "en": "to relieve stress",
+          "km": "បំបាត់ស្ត្រេស"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0303",
+        "pattern": "-기 때문에",
+        "match": [
+          "기때문에"
+        ]
+      },
+      "modelAnswer": "저는 주말에 보통 친구들과 축구를 합니다. 평일에는 회사 일이 많아서 운동할 시간이 없기 때문에 주말에 꼭 운동을 하려고 합니다. 축구를 하면 스트레스가 풀리고 기분도 좋아집니다. 운동이 끝난 후에는 집에서 푹 쉽니다.",
+      "tips": {
+        "en": "Answer both parts: what you do, then why. One reason with -기 때문에 is enough.",
+        "km": "ឆ្លើយទាំងពីរផ្នែក៖ អ្នកធ្វើអ្វី រួចហេតុអ្វី។ ហេតុផលមួយដោយប្រើ -기 때문에 គឺគ្រប់គ្រាន់។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.002",
+      "type": "completeConversation",
+      "level": 3,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: I heard a friend from your hometown is visiting Korea next month. Where will you take them?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ខ្ញុំឮថាមិត្តភក្តិពីស្រុកកំណើតរបស់អ្នកនឹងមកលេងកូរ៉េខែក្រោយ។ តើអ្នកនឹងនាំគាត់ទៅណា?"
+      },
+      "material": "여자: 다음 달에 고향 친구가 한국에 놀러 온다면서요? 어디에 데려갈 거예요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "구경하다",
+          "match": [
+            "구경"
+          ],
+          "en": "to sightsee",
+          "km": "ដើរទស្សនា"
+        },
+        {
+          "ko": "유명하다",
+          "match": [
+            "유명"
+          ],
+          "en": "to be famous",
+          "km": "ល្បីល្បាញ"
+        },
+        {
+          "ko": "맛집",
+          "match": [
+            "맛집"
+          ],
+          "en": "a good restaurant",
+          "km": "ភោជនីយដ្ឋានឆ្ងាញ់"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0113",
+        "pattern": "-(으)려고 하다",
+        "match": [
+          "려고"
+        ]
+      },
+      "modelAnswer": "네, 다음 달에 친구가 일주일 동안 옵니다. 먼저 경복궁에 데려가려고 합니다. 친구가 한국 역사에 관심이 많아서 좋아할 것 같습니다. 그리고 저녁에는 유명한 맛집에 가서 불고기를 먹고, 주말에는 같이 부산도 구경할 계획입니다.",
+      "tips": {
+        "en": "Give a plan with an order (먼저, 그리고) and one reason for a place you chose.",
+        "km": "ប្រាប់ផែនការតាមលំដាប់ (먼저, 그리고) និងហេតុផលមួយសម្រាប់កន្លែងដែលអ្នកជ្រើសរើស។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.003",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "기억에 남는 여행에 대해 이야기해 보세요. 어디에 갔고 무엇이 좋았습니까?",
+      "translation": {
+        "en": "Talk about a trip you remember well. Where did you go and what was good about it?",
+        "km": "សូមនិយាយអំពីដំណើរកម្សាន្តដែលគួរឱ្យចងចាំ។ តើអ្នកបានទៅណា ហើយអ្វីខ្លះដែលល្អ?"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "기억에 남다",
+          "match": [
+            "기억에남"
+          ],
+          "en": "to be memorable",
+          "km": "គួរឱ្យចងចាំ"
+        },
+        {
+          "ko": "경치",
+          "match": [
+            "경치"
+          ],
+          "en": "scenery",
+          "km": "ទេសភាព"
+        },
+        {
+          "ko": "다시",
+          "match": [
+            "다시"
+          ],
+          "en": "again",
+          "km": "ម្តងទៀត"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0121",
+        "pattern": "-(으)ㄴ 적이 있다",
+        "match": [
+          "적이있"
+        ]
+      },
+      "modelAnswer": "저는 작년 여름에 가족과 함께 제주도에 간 적이 있습니다. 그 여행이 가장 기억에 남습니다. 바다 경치가 정말 아름다웠고 음식도 맛있었습니다. 특히 한라산에 올라가서 본 풍경을 잊을 수 없습니다. 기회가 있으면 다시 가고 싶습니다.",
+      "tips": {
+        "en": "Say when, where and with whom first, then two things you liked.",
+        "km": "និយាយជាមុនថា ពេលណា ទីណា និងជាមួយអ្នកណា រួចប្រាប់រឿងពីរដែលអ្នកចូលចិត្ត។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.004",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "좋아하는 한국 음식은 무엇입니까? 그 음식을 언제 처음 먹어 봤는지도 이야기해 보세요.",
+      "translation": {
+        "en": "What Korean food do you like? Also say when you first tried it.",
+        "km": "តើអ្នកចូលចិត្តម្ហូបកូរ៉េអ្វី? សូមនិយាយផងដែរថាអ្នកបានសាកញ៉ាំវាលើកដំបូងនៅពេលណា។"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "맵다",
+          "match": [
+            "맵",
+            "매운",
+            "매워",
+            "매웠"
+          ],
+          "en": "to be spicy",
+          "km": "ហឹរ"
+        },
+        {
+          "ko": "처음",
+          "match": [
+            "처음"
+          ],
+          "en": "for the first time",
+          "km": "លើកដំបូង"
+        },
+        {
+          "ko": "맛있다",
+          "match": [
+            "맛있"
+          ],
+          "en": "to be delicious",
+          "km": "ឆ្ងាញ់"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0111",
+        "pattern": "-아/어 보다",
+        "match": [
+          "어봤",
+          "아봤",
+          "해봤",
+          "어보",
+          "아보",
+          "해보"
+        ]
+      },
+      "modelAnswer": "저는 한국 음식 중에서 김치찌개를 가장 좋아합니다. 3년 전에 한국 친구 집에서 처음 먹어 봤습니다. 처음에는 조금 매웠지만 정말 맛있었습니다. 요즘은 집에서 직접 만들어 먹기도 합니다.",
+      "tips": {
+        "en": "Name the food, say when and where you first tried it, then how it tasted.",
+        "km": "ប្រាប់ឈ្មោះម្ហូប និយាយថាបានសាកលើកដំបូងពេលណា និងនៅឯណា រួចប្រាប់ពីរសជាតិ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.005",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "한국어를 왜 배우기 시작했습니까? 그리고 어떻게 공부하고 있습니까?",
+      "translation": {
+        "en": "Why did you start learning Korean? And how are you studying?",
+        "km": "ហេតុអ្វីបានជាអ្នកចាប់ផ្តើមរៀនភាសាកូរ៉េ? ហើយតើអ្នកកំពុងរៀនដោយរបៀបណា?"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "관심",
+          "match": [
+            "관심"
+          ],
+          "en": "interest",
+          "km": "ចំណាប់អារម្មណ៍"
+        },
+        {
+          "ko": "드라마",
+          "match": [
+            "드라마"
+          ],
+          "en": "drama series",
+          "km": "រឿងភាគ"
+        },
+        {
+          "ko": "매일",
+          "match": [
+            "매일"
+          ],
+          "en": "every day",
+          "km": "រាល់ថ្ងៃ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0302",
+        "pattern": "-기 위해서",
+        "match": [
+          "기위해"
+        ]
+      },
+      "modelAnswer": "저는 한국 드라마를 보면서 한국 문화에 관심이 생겼습니다. 그리고 한국 회사에서 일하기 위해서 한국어를 배우기 시작했습니다. 요즘은 매일 저녁에 한 시간씩 단어를 외우고 주말에는 한국 친구와 이야기합니다.",
+      "tips": {
+        "en": "Give your reason with -기 위해서, then describe your study routine.",
+        "km": "ប្រាប់ហេតុផលដោយប្រើ -기 위해서 រួចរៀបរាប់ពីទម្លាប់រៀនរបស់អ្នក។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.006",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "스트레스를 받을 때 어떻게 합니까? 자신의 방법을 이야기해 보세요.",
+      "translation": {
+        "en": "What do you do when you are stressed? Talk about your own way.",
+        "km": "តើអ្នកធ្វើអ្វីនៅពេលមានស្ត្រេស? សូមនិយាយពីវិធីផ្ទាល់ខ្លួនរបស់អ្នក។"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "스트레스를 받다",
+          "match": [
+            "스트레스"
+          ],
+          "en": "to get stressed",
+          "km": "មានស្ត្រេស"
+        },
+        {
+          "ko": "산책",
+          "match": [
+            "산책"
+          ],
+          "en": "a walk",
+          "km": "ការដើរលេង"
+        },
+        {
+          "ko": "기분",
+          "match": [
+            "기분"
+          ],
+          "en": "mood",
+          "km": "អារម្មណ៍"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0104",
+        "pattern": "-(으)면",
+        "match": [
+          "으면",
+          "하면"
+        ]
+      },
+      "modelAnswer": "저는 스트레스를 받을 때 보통 공원에서 산책을 합니다. 천천히 걸으면 생각이 정리되고 기분이 좋아집니다. 그리고 집에 돌아와서 좋아하는 음악을 듣습니다. 그래도 힘들면 친한 친구에게 전화해서 이야기합니다.",
+      "tips": {
+        "en": "Say what you do, then what happens when you do it (-(으)면).",
+        "km": "និយាយថាអ្នកធ្វើអ្វី រួចប្រាប់ថាមានអ្វីកើតឡើងពេលអ្នកធ្វើវា (-(으)면)។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.007",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "고향은 어떤 곳입니까? 고향을 소개해 보세요.",
+      "translation": {
+        "en": "What is your hometown like? Introduce your hometown.",
+        "km": "តើស្រុកកំណើតរបស់អ្នកជាកន្លែងបែបណា? សូមណែនាំពីស្រុកកំណើតរបស់អ្នក។"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "유명하다",
+          "match": [
+            "유명"
+          ],
+          "en": "to be famous",
+          "km": "ល្បីល្បាញ"
+        },
+        {
+          "ko": "날씨",
+          "match": [
+            "날씨"
+          ],
+          "en": "weather",
+          "km": "អាកាសធាតុ"
+        },
+        {
+          "ko": "친절하다",
+          "match": [
+            "친절"
+          ],
+          "en": "to be kind",
+          "km": "រួសរាយរាក់ទាក់"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0304",
+        "pattern": "-(으)ㄴ/는데",
+        "match": [
+          "는데",
+          "은데",
+          "인데"
+        ]
+      },
+      "modelAnswer": "제 고향은 캄보디아의 시엠립입니다. 시엠립은 작은 도시인데 앙코르와트가 있어서 아주 유명합니다. 날씨는 일 년 내내 덥고 비가 자주 옵니다. 사람들이 친절하고 음식도 맛있어서 외국 관광객이 많이 찾아옵니다.",
+      "tips": {
+        "en": "Say where it is, what it is known for, then the weather and the people.",
+        "km": "និយាយថាវានៅឯណា ល្បីដោយសារអ្វី រួចនិយាយពីអាកាសធាតុ និងមនុស្ស។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.008",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "건강을 위해서 무엇을 하고 있습니까? 자신의 습관을 이야기해 보세요.",
+      "translation": {
+        "en": "What do you do for your health? Talk about your habits.",
+        "km": "តើអ្នកធ្វើអ្វីខ្លះដើម្បីសុខភាព? សូមនិយាយពីទម្លាប់របស់អ្នក។"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "운동하다",
+          "match": [
+            "운동"
+          ],
+          "en": "to exercise",
+          "km": "ហាត់ប្រាណ"
+        },
+        {
+          "ko": "규칙적으로",
+          "match": [
+            "규칙적"
+          ],
+          "en": "regularly",
+          "km": "ជាប្រចាំ"
+        },
+        {
+          "ko": "습관",
+          "match": [
+            "습관"
+          ],
+          "en": "habit",
+          "km": "ទម្លាប់"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0113",
+        "pattern": "-(으)려고 하다",
+        "match": [
+          "려고"
+        ]
+      },
+      "modelAnswer": "저는 건강을 위해서 일주일에 세 번 운동합니다. 그리고 규칙적으로 자고 일어나려고 노력합니다. 또 아침을 꼭 먹고 물을 많이 마시는 습관이 있습니다. 앞으로는 단 음식을 줄이려고 합니다.",
+      "tips": {
+        "en": "Give two or three habits, then one thing you plan to change (-(으)려고 하다).",
+        "km": "ប្រាប់ទម្លាប់ពីរឬបី រួចប្រាប់រឿងមួយដែលអ្នកមានបំណងផ្លាស់ប្តូរ (-(으)려고 하다)។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.009",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "가장 친한 친구는 어떤 사람입니까? 그 친구를 소개해 보세요.",
+      "translation": {
+        "en": "What is your closest friend like? Introduce that friend.",
+        "km": "តើមិត្តជិតស្និទ្ធបំផុតរបស់អ្នកជាមនុស្សបែបណា? សូមណែនាំពីមិត្តនោះ។"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "성격",
+          "match": [
+            "성격"
+          ],
+          "en": "personality",
+          "km": "ចរិតលក្ខណៈ"
+        },
+        {
+          "ko": "처음 만나다",
+          "match": [
+            "처음만"
+          ],
+          "en": "to meet for the first time",
+          "km": "ជួបលើកដំបូង"
+        },
+        {
+          "ko": "도와주다",
+          "match": [
+            "도와주",
+            "도와줬",
+            "도와줘"
+          ],
+          "en": "to help",
+          "km": "ជួយ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0102",
+        "pattern": "-아/어서",
+        "match": [
+          "어서",
+          "아서",
+          "해서"
+        ]
+      },
+      "modelAnswer": "제 가장 친한 친구는 대학교에서 처음 만난 민수 씨입니다. 민수 씨는 성격이 밝고 재미있어서 같이 있으면 항상 즐겁습니다. 제가 힘들 때마다 이야기를 들어 주고 많이 도와줍니다. 그래서 저도 좋은 친구가 되고 싶습니다.",
+      "tips": {
+        "en": "Say how you met, describe their personality, and give one example of what they do for you.",
+        "km": "និយាយថាអ្នកជួបគ្នាដោយរបៀបណា រៀបរាប់ពីចរិតរបស់គាត់ និងលើកឧទាហរណ៍មួយអំពីអ្វីដែលគាត់ធ្វើសម្រាប់អ្នក។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.010",
+      "type": "answerQuestion",
+      "level": 3,
+      "prompt": "하루 중에서 언제를 가장 좋아합니까? 그 시간에 보통 무엇을 합니까?",
+      "translation": {
+        "en": "Which time of day do you like best? What do you usually do then?",
+        "km": "តើអ្នកចូលចិត្តពេលណាជាងគេក្នុងមួយថ្ងៃ? តើជាធម្មតាអ្នកធ្វើអ្វីនៅពេលនោះ?"
+      },
+      "material": null,
+      "prepSeconds": 20,
+      "answerSeconds": 30,
+      "hints": [
+        {
+          "ko": "조용하다",
+          "match": [
+            "조용"
+          ],
+          "en": "to be quiet",
+          "km": "ស្ងាត់"
+        },
+        {
+          "ko": "여유",
+          "match": [
+            "여유"
+          ],
+          "en": "unhurried time",
+          "km": "ពេលទំនេរមិនប្រញាប់"
+        },
+        {
+          "ko": "하루",
+          "match": [
+            "하루"
+          ],
+          "en": "a day",
+          "km": "មួយថ្ងៃ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0118",
+        "pattern": "-(으)면서",
+        "match": [
+          "면서"
+        ]
+      },
+      "modelAnswer": "저는 하루 중에서 아침 시간을 가장 좋아합니다. 아침에는 집이 조용해서 마음이 편합니다. 저는 보통 커피를 마시면서 그날 할 일을 생각합니다. 이렇게 여유 있게 하루를 시작하면 기분이 좋습니다.",
+      "tips": {
+        "en": "Name the time, say why, then what you do, joining two actions with -(으)면서.",
+        "km": "ប្រាប់ពេលវេលា និយាយពីមូលហេតុ រួចប្រាប់ថាអ្នកធ្វើអ្វី ដោយភ្ជាប់សកម្មភាពពីរដោយ -(으)면서។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.011",
+      "type": "completeConversation",
+      "level": 3,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: Shall we go to see a film this weekend? What kind of films do you like?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ចុងសប្តាហ៍នេះ ទៅមើលកុនជាមួយគ្នាទេ? តើអ្នកចូលចិត្តកុនប្រភេទណា?"
+      },
+      "material": "여자: 이번 주말에 같이 영화 보러 갈까요? 어떤 영화를 좋아하세요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "예매하다",
+          "match": [
+            "예매"
+          ],
+          "en": "to book in advance",
+          "km": "កក់ទុកជាមុន"
+        },
+        {
+          "ko": "코미디",
+          "match": [
+            "코미디"
+          ],
+          "en": "comedy",
+          "km": "កំប្លែង"
+        },
+        {
+          "ko": "괜찮다",
+          "match": [
+            "괜찮"
+          ],
+          "en": "to be fine",
+          "km": "មិនអីទេ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0112",
+        "pattern": "-(으)ㄴ 후에",
+        "match": [
+          "후에"
+        ]
+      },
+      "modelAnswer": "좋습니다. 저는 코미디 영화를 좋아합니다. 요즘 일이 많아서 피곤했는데 웃으면서 스트레스를 풀고 싶습니다. 토요일 오후에 시간이 괜찮으면 제가 표를 예매하겠습니다. 영화가 끝난 후에 같이 저녁도 먹읍시다.",
+      "tips": {
+        "en": "Accept, say what you like and why, then suggest a time and offer to book.",
+        "km": "យល់ព្រម និយាយថាអ្នកចូលចិត្តអ្វី និងមូលហេតុ រួចស្នើពេលវេលា ហើយស្ម័គ្រចិត្តកក់សំបុត្រ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.012",
+      "type": "completeConversation",
+      "level": 3,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: Why didn't you come to the gathering yesterday? Everyone was waiting.",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ហេតុអ្វីម្សិលមិញអ្នកមិនបានមកជួបជុំ? គ្រប់គ្នាបានរង់ចាំអ្នក។"
+      },
+      "material": "여자: 어제 모임에 왜 안 왔어요? 다들 기다렸어요.\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "죄송하다",
+          "match": [
+            "죄송"
+          ],
+          "en": "to be sorry",
+          "km": "សុំទោស"
+        },
+        {
+          "ko": "갑자기",
+          "match": [
+            "갑자기"
+          ],
+          "en": "suddenly",
+          "km": "ភ្លាមៗ"
+        },
+        {
+          "ko": "연락하다",
+          "match": [
+            "연락"
+          ],
+          "en": "to contact",
+          "km": "ទាក់ទង"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0102",
+        "pattern": "-아/어서",
+        "match": [
+          "어서",
+          "아서",
+          "해서",
+          "겨서"
+        ]
+      },
+      "modelAnswer": "정말 죄송합니다. 어제 갑자기 회사에 급한 일이 생겨서 늦게까지 일했습니다. 미리 연락하려고 했는데 휴대폰 배터리가 없어서 못 했습니다. 다음 모임에는 꼭 가겠습니다. 다음에는 제가 커피를 사겠습니다.",
+      "tips": {
+        "en": "Apologise first, give the reason with -아/어서, then promise something for next time.",
+        "km": "សុំទោសជាមុន ប្រាប់មូលហេតុដោយប្រើ -아/어서 រួចសន្យាអ្វីមួយសម្រាប់លើកក្រោយ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.013",
+      "type": "completeConversation",
+      "level": 3,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: How is life in Korea? Is anything difficult?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ជីវិតនៅកូរ៉េយ៉ាងម៉េចដែរ? មានអ្វីពិបាកទេ?"
+      },
+      "material": "여자: 한국 생활은 어때요? 힘든 점은 없어요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "익숙해지다",
+          "match": [
+            "익숙"
+          ],
+          "en": "to get used to",
+          "km": "ស៊ាំ"
+        },
+        {
+          "ko": "말이 통하다",
+          "match": [
+            "통하"
+          ],
+          "en": "to be able to communicate",
+          "km": "និយាយគ្នាយល់"
+        },
+        {
+          "ko": "힘들다",
+          "match": [
+            "힘들"
+          ],
+          "en": "to be hard",
+          "km": "ពិបាក"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0420",
+        "pattern": "-아/어지다",
+        "match": [
+          "해졌",
+          "해지",
+          "아졌",
+          "어졌",
+          "워졌",
+          "아지",
+          "어지"
+        ]
+      },
+      "modelAnswer": "처음에는 말이 잘 통하지 않아서 조금 힘들었습니다. 그리고 음식이 매워서 잘 먹지 못했습니다. 하지만 지금은 많이 익숙해졌습니다. 한국 친구들이 친절하게 도와줘서 생활이 즐겁습니다. 다만 겨울 날씨는 아직도 너무 춥습니다.",
+      "tips": {
+        "en": "Compare the beginning with now: what was hard, and what has changed (-아/어지다).",
+        "km": "ប្រៀបធៀបពេលដំបូងនឹងពេលនេះ៖ អ្វីដែលពិបាក និងអ្វីដែលបានផ្លាស់ប្តូរ (-아/어지다)។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.014",
+      "type": "completeConversation",
+      "level": 3,
+      "prompt": "두 사람이 이야기하고 있습니다. 여자가 되어 남자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the man as the woman. Man: Do you know a good restaurant near here? I'm going to take my parents.",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងបុរសក្នុងនាមជាស្ត្រី។ បុរស៖ តើអ្នកស្គាល់ភោជនីយដ្ឋានឆ្ងាញ់នៅជិតនេះទេ? ខ្ញុំចង់នាំឪពុកម្តាយទៅ។"
+      },
+      "material": "남자: 이 근처에 맛있는 식당을 아세요? 부모님을 모시고 가려고 해요.\n여자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "추천하다",
+          "match": [
+            "추천"
+          ],
+          "en": "to recommend",
+          "km": "ណែនាំ"
+        },
+        {
+          "ko": "분위기",
+          "match": [
+            "분위기"
+          ],
+          "en": "atmosphere",
+          "km": "បរិយាកាស"
+        },
+        {
+          "ko": "예약하다",
+          "match": [
+            "예약"
+          ],
+          "en": "to reserve",
+          "km": "កក់ទុក"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0103",
+        "pattern": "-(으)니까",
+        "match": [
+          "니까"
+        ]
+      },
+      "modelAnswer": "네, 회사 앞에 있는 한식당을 추천합니다. 그 식당은 불고기가 유명하고 반찬도 맛있습니다. 분위기가 조용해서 부모님과 이야기하기에 좋습니다. 주말에는 손님이 많으니까 미리 예약하는 것이 좋습니다.",
+      "tips": {
+        "en": "Recommend one place, give two reasons, and add a piece of advice with -(으)니까.",
+        "km": "ណែនាំកន្លែងមួយ ផ្តល់ហេតុផលពីរ ហើយបន្ថែមដំបូន្មានមួយដោយប្រើ -(으)니까។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.3.015",
+      "type": "completeConversation",
+      "level": 3,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: You look very tired these days. Is something the matter?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ប៉ុន្មានថ្ងៃនេះអ្នកមើលទៅអស់កម្លាំងណាស់។ មានរឿងអ្វីឬ?"
+      },
+      "material": "여자: 요즘 많이 피곤해 보여요. 무슨 일 있어요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "시험",
+          "match": [
+            "시험"
+          ],
+          "en": "exam",
+          "km": "ការប្រឡង"
+        },
+        {
+          "ko": "걱정",
+          "match": [
+            "걱정"
+          ],
+          "en": "worry",
+          "km": "កង្វល់"
+        },
+        {
+          "ko": "잠",
+          "match": [
+            "잠"
+          ],
+          "en": "sleep",
+          "km": "ដំណេក"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0108",
+        "pattern": "-고 있다",
+        "match": [
+          "고있"
+        ]
+      },
+      "modelAnswer": "네, 요즘 잠을 잘 못 자서 피곤합니다. 다음 주에 중요한 시험이 있어서 밤늦게까지 공부하고 있습니다. 걱정이 많아서 그런지 누워도 잠이 오지 않습니다. 시험이 끝나면 푹 쉬려고 합니다.",
+      "tips": {
+        "en": "Say what is happening now with -고 있다, explain why, and say what you will do after.",
+        "km": "និយាយពីអ្វីដែលកំពុងកើតឡើងដោយប្រើ -고 있다 ពន្យល់មូលហេតុ ហើយប្រាប់ថាអ្នកនឹងធ្វើអ្វីបន្ទាប់។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.001",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "요즘 온라인 쇼핑을 하는 사람이 많습니다. 온라인 쇼핑의 좋은 점과 문제점은 무엇이라고 생각합니까? 자신의 의견을 말하십시오.",
+      "translation": {
+        "en": "Many people shop online these days. What do you think are the good points and the problems of online shopping? Give your opinion.",
+        "km": "សព្វថ្ងៃមានមនុស្សជាច្រើនទិញទំនិញតាមអនឡាញ។ តើអ្នកគិតថាចំណុចល្អ និងបញ្ហានៃការទិញទំនិញតាមអនឡាញមានអ្វីខ្លះ? សូមនិយាយពីគំនិតរបស់អ្នក។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "편리하다",
+          "match": [
+            "편리"
+          ],
+          "en": "to be convenient",
+          "km": "ងាយស្រួល"
+        },
+        {
+          "ko": "비교하다",
+          "match": [
+            "비교"
+          ],
+          "en": "to compare",
+          "km": "ប្រៀបធៀប"
+        },
+        {
+          "ko": "충동구매",
+          "match": [
+            "충동구매"
+          ],
+          "en": "impulse buying",
+          "km": "ការទិញដោយមិនបានគិតទុកជាមុន"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0419",
+        "pattern": "-(으)ㄴ/는 반면에",
+        "match": [
+          "반면"
+        ]
+      },
+      "modelAnswer": "저는 온라인 쇼핑에 좋은 점과 문제점이 모두 있다고 생각합니다. 먼저 좋은 점은 편리하다는 것입니다. 가게에 가지 않아도 언제든지 물건을 살 수 있고 여러 가게의 가격을 쉽게 비교할 수 있습니다. 반면에 문제점도 있습니다. 물건을 직접 볼 수 없기 때문에 사진과 다른 물건을 받을 수 있고, 너무 쉽게 살 수 있어서 충동구매를 하게 됩니다. 따라서 필요한 물건인지 한 번 더 생각하고 사는 습관이 필요하다고 생각합니다.",
+      "tips": {
+        "en": "Structure: your position, good points, 반면에 problems, then a closing sentence with 따라서.",
+        "km": "រចនាសម្ព័ន្ធ៖ ជំហររបស់អ្នក ចំណុចល្អ បញ្ហា (반면에) រួចប្រយោគបញ្ចប់ដោយ 따라서។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.002",
+      "type": "completeConversation",
+      "level": 4,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: I'm wondering whether to move near the office. The rent is high, but my commute would be shorter. What do you think?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ខ្ញុំកំពុងគិតថាគួរផ្លាស់ទៅនៅជិតក្រុមហ៊ុនឬអត់។ ថ្លៃឈ្នួលផ្ទះថ្លៃ ប៉ុន្តែពេលធ្វើដំណើរទៅធ្វើការនឹងខ្លីជាងមុន។ តើអ្នកគិតយ៉ាងណា?"
+      },
+      "material": "여자: 저는 회사 근처로 이사할까 고민 중이에요. 월세는 비싸지만 출퇴근 시간이 줄어들 것 같아서요. 어떻게 생각하세요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "출퇴근",
+          "match": [
+            "출퇴근"
+          ],
+          "en": "commuting",
+          "km": "ការធ្វើដំណើរទៅមកកន្លែងធ្វើការ"
+        },
+        {
+          "ko": "월세",
+          "match": [
+            "월세"
+          ],
+          "en": "monthly rent",
+          "km": "ថ្លៃឈ្នួលផ្ទះប្រចាំខែ"
+        },
+        {
+          "ko": "여유",
+          "match": [
+            "여유"
+          ],
+          "en": "spare time, breathing room",
+          "km": "ពេលទំនេរ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0459",
+        "pattern": "-(으)ㄹ 뿐만 아니라",
+        "match": [
+          "뿐만아니라"
+        ]
+      },
+      "modelAnswer": "저는 회사 근처로 이사하는 것이 좋다고 생각합니다. 출퇴근 시간이 줄어들면 아침에 여유가 생길 뿐만 아니라 저녁에 운동이나 공부를 할 시간도 생깁니다. 물론 월세가 비싼 것은 부담이 되지만 교통비가 줄어드니까 실제 차이는 크지 않을 수도 있습니다. 먼저 한 달 생활비를 계산해 보고 결정하는 것이 어떨까요?",
+      "tips": {
+        "en": "Give clear advice, support it with two benefits, admit the downside, and end with a suggestion.",
+        "km": "ផ្តល់ដំបូន្មានឱ្យច្បាស់ គាំទ្រដោយអត្ថប្រយោជន៍ពីរ ទទួលស្គាល់ចំណុចអវិជ្ជមាន ហើយបញ្ចប់ដោយសំណូមពរមួយ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.003",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "청소년의 스마트폰 사용 시간을 제한해야 한다는 의견이 있습니다. 이 의견에 대해 어떻게 생각합니까? 이유를 들어 말하십시오.",
+      "translation": {
+        "en": "Some people say teenagers' smartphone time should be limited. What do you think of this view? Give your reasons.",
+        "km": "មានមតិថាគួរកំណត់ពេលវេលាប្រើស្មាតហ្វូនរបស់យុវវ័យ។ តើអ្នកគិតយ៉ាងណាចំពោះមតិនេះ? សូមនិយាយដោយលើកហេតុផល។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "제한하다",
+          "match": [
+            "제한"
+          ],
+          "en": "to limit",
+          "km": "កំណត់"
+        },
+        {
+          "ko": "집중하다",
+          "match": [
+            "집중"
+          ],
+          "en": "to concentrate",
+          "km": "ផ្តោតអារម្មណ៍"
+        },
+        {
+          "ko": "스스로",
+          "match": [
+            "스스로"
+          ],
+          "en": "by oneself",
+          "km": "ដោយខ្លួនឯង"
+        }
+      ],
+      "grammar": {
+        "id": null,
+        "pattern": "-다고 생각하다",
+        "match": [
+          "다고생각"
+        ]
+      },
+      "modelAnswer": "저는 청소년의 스마트폰 사용 시간을 어느 정도 제한해야 한다고 생각합니다. 첫째, 스마트폰을 오래 사용하면 공부에 집중하기 어렵고 잠자는 시간도 줄어듭니다. 둘째, 청소년기는 친구들과 직접 만나서 관계를 배우는 중요한 시기입니다. 하지만 무조건 금지하는 것은 좋은 방법이 아닙니다. 부모와 아이가 함께 규칙을 정하고 청소년이 스스로 시간을 조절하는 힘을 기르도록 도와주어야 한다고 생각합니다.",
+      "tips": {
+        "en": "State your position in the first sentence, give two reasons with 첫째 and 둘째, then restate your view.",
+        "km": "បញ្ជាក់ជំហររបស់អ្នកក្នុងប្រយោគទីមួយ ផ្តល់ហេតុផលពីរដោយប្រើ 첫째 និង 둘째 រួចបញ្ជាក់ទស្សនៈរបស់អ្នកម្តងទៀត។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.004",
+      "type": "completeConversation",
+      "level": 4,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: I'm thinking of quitting my job and studying abroad. Isn't it too late at my age?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ខ្ញុំកំពុងគិតចង់លាឈប់ពីការងារ ហើយទៅសិក្សានៅបរទេស។ តើអាយុប៉ុណ្ណេះមិនយឺតពេលទេឬ?"
+      },
+      "material": "여자: 회사를 그만두고 유학을 갈까 생각 중이에요. 지금 나이에 너무 늦은 건 아닐까요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "분야",
+          "match": [
+            "분야"
+          ],
+          "en": "field",
+          "km": "វិស័យ"
+        },
+        {
+          "ko": "구체적",
+          "match": [
+            "구체적"
+          ],
+          "en": "concrete, specific",
+          "km": "ជាក់លាក់"
+        },
+        {
+          "ko": "계획",
+          "match": [
+            "계획"
+          ],
+          "en": "plan",
+          "km": "ផែនការ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0401",
+        "pattern": "-(으)ㄴ/는다면",
+        "match": [
+          "다면"
+        ]
+      },
+      "modelAnswer": "저는 늦지 않았다고 생각합니다. 공부하고 싶은 분야가 분명하다면 나이는 큰 문제가 아닙니다. 다만 유학 후의 계획을 미리 세우는 것이 중요합니다. 유학을 마친 후에 어떤 일을 할지 구체적으로 생각해 보십시오. 그리고 학비와 생활비도 충분히 준비해야 합니다.",
+      "tips": {
+        "en": "Give your view, set a condition with -(으)ㄴ/는다면, then two practical points to prepare.",
+        "km": "ផ្តល់ទស្សនៈរបស់អ្នក ដាក់លក្ខខណ្ឌដោយប្រើ -(으)ㄴ/는다면 រួចប្រាប់ចំណុចជាក់ស្តែងពីរដែលត្រូវរៀបចំ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.005",
+      "type": "completeConversation",
+      "level": 4,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: Lately my team members and I often disagree, so meetings are hard. What should I do?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ថ្មីៗនេះខ្ញុំ និងសមាជិកក្រុមមានមតិខុសគ្នាញឹកញាប់ ដូច្នេះការប្រជុំពិបាកណាស់។ តើខ្ញុំគួរធ្វើយ៉ាងណា?"
+      },
+      "material": "여자: 요즘 팀원들과 의견이 자주 달라서 회의가 힘들어요. 어떻게 하면 좋을까요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "상대방",
+          "match": [
+            "상대방"
+          ],
+          "en": "the other person",
+          "km": "ភាគីម្ខាងទៀត"
+        },
+        {
+          "ko": "설득하다",
+          "match": [
+            "설득"
+          ],
+          "en": "to persuade",
+          "km": "បញ្ចុះបញ្ចូល"
+        },
+        {
+          "ko": "양보하다",
+          "match": [
+            "양보"
+          ],
+          "en": "to give way",
+          "km": "បន្ធូរបន្ថយ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0474",
+        "pattern": "-기 쉽다",
+        "match": [
+          "기쉽",
+          "기쉬"
+        ]
+      },
+      "modelAnswer": "의견이 다른 것은 자연스러운 일이라고 생각합니다. 먼저 상대방의 말을 끝까지 듣고 그 이유를 물어보는 것이 좋습니다. 그리고 자신의 의견을 말할 때는 자료를 준비해서 설명하면 설득하기 쉽습니다. 서로 조금씩 양보하다 보면 더 좋은 결과가 나올 것입니다.",
+      "tips": {
+        "en": "Reassure first, then give two concrete steps and the result you expect.",
+        "km": "លើកទឹកចិត្តជាមុន រួចផ្តល់ជំហានជាក់ស្តែងពីរ និងលទ្ធផលដែលអ្នករំពឹងទុក។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.006",
+      "type": "completeConversation",
+      "level": 4,
+      "prompt": "두 사람이 이야기하고 있습니다. 여자가 되어 남자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the man as the woman. Man: When I buy things I always choose the cheapest. Buying expensive things seems like a waste.",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងបុរសក្នុងនាមជាស្ត្រី។ បុរស៖ ពេលទិញរបស់ ខ្ញុំតែងតែរើសរបស់ថោកបំផុត។ ការទិញរបស់ថ្លៃហាក់ដូចជាខ្ជះខ្ជាយ។"
+      },
+      "material": "남자: 저는 물건을 살 때 항상 가장 싼 것을 골라요. 비싼 물건을 사는 건 낭비 같아요.\n여자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "품질",
+          "match": [
+            "품질"
+          ],
+          "en": "quality",
+          "km": "គុណភាព"
+        },
+        {
+          "ko": "경제적",
+          "match": [
+            "경제적"
+          ],
+          "en": "economical",
+          "km": "សន្សំសំចៃ"
+        },
+        {
+          "ko": "고장 나다",
+          "match": [
+            "고장"
+          ],
+          "en": "to break down",
+          "km": "ខូច"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0423",
+        "pattern": "-기는 하지만",
+        "match": [
+          "기는하지만"
+        ]
+      },
+      "modelAnswer": "가격이 중요하기는 하지만 싼 것이 항상 좋은 선택은 아니라고 생각합니다. 싼 물건은 품질이 좋지 않아서 금방 고장 나는 경우가 많습니다. 그러면 다시 사야 하니까 결국 돈이 더 듭니다. 오래 사용할 물건이라면 조금 비싸도 품질이 좋은 것을 사는 것이 경제적입니다.",
+      "tips": {
+        "en": "Agree partly with -기는 하지만, then explain your different view with a reason and an example.",
+        "km": "យល់ស្របមួយផ្នែកដោយប្រើ -기는 하지만 រួចពន្យល់ទស្សនៈខុសគ្នារបស់អ្នកជាមួយហេតុផល និងឧទាហរណ៍។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.007",
+      "type": "completeConversation",
+      "level": 4,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: I can't decide whether to buy my child a smartphone. They say all their friends have one.",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ខ្ញុំពិបាកសម្រេចចិត្តថាគួរទិញស្មាតហ្វូនឱ្យកូនឬអត់។ កូនថាមិត្តភក្តិមានគ្រប់គ្នា។"
+      },
+      "material": "여자: 아이에게 스마트폰을 사 줘야 할지 고민이에요. 친구들은 다 가지고 있다고 해서요.\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "소외감",
+          "match": [
+            "소외감"
+          ],
+          "en": "feeling of being left out",
+          "km": "អារម្មណ៍ឯកោ"
+        },
+        {
+          "ko": "규칙",
+          "match": [
+            "규칙"
+          ],
+          "en": "rule",
+          "km": "ច្បាប់"
+        },
+        {
+          "ko": "약속하다",
+          "match": [
+            "약속"
+          ],
+          "en": "to promise",
+          "km": "សន្យា"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0473",
+        "pattern": "-(으)ㄹ 수도 있다",
+        "match": [
+          "수도있"
+        ]
+      },
+      "modelAnswer": "쉽지 않은 문제라고 생각합니다. 친구들이 모두 가지고 있는데 혼자만 없으면 아이가 소외감을 느낄 수도 있습니다. 그래서 사 주는 대신에 사용 규칙을 함께 정하는 것이 좋겠습니다. 예를 들어 하루에 한 시간만 사용하고 밤에는 거실에 두기로 약속하는 것입니다.",
+      "tips": {
+        "en": "Show you understand the worry, name a possible effect with -(으)ㄹ 수도 있다, then propose a solution with an example.",
+        "km": "បង្ហាញថាអ្នកយល់ពីកង្វល់ លើកផលប៉ះពាល់ដែលអាចកើតមានដោយប្រើ -(으)ㄹ 수도 있다 រួចស្នើដំណោះស្រាយជាមួយឧទាហរណ៍។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.008",
+      "type": "completeConversation",
+      "level": 4,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: Many companies now let people work from home. I wish ours would too. What do you think?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ សព្វថ្ងៃមានក្រុមហ៊ុនជាច្រើនឱ្យធ្វើការពីផ្ទះ។ ខ្ញុំចង់ឱ្យក្រុមហ៊ុនយើងធ្វើដែរ។ តើអ្នកគិតយ៉ាងណា?"
+      },
+      "material": "여자: 요즘은 재택근무를 하는 회사가 많아졌어요. 우리 회사도 하면 좋겠는데 어떻게 생각하세요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "재택근무",
+          "match": [
+            "재택근무"
+          ],
+          "en": "working from home",
+          "km": "ការធ្វើការពីផ្ទះ"
+        },
+        {
+          "ko": "찬성하다",
+          "match": [
+            "찬성"
+          ],
+          "en": "to be in favour",
+          "km": "គាំទ្រ"
+        },
+        {
+          "ko": "소통",
+          "match": [
+            "소통"
+          ],
+          "en": "communication",
+          "km": "ការប្រាស្រ័យទាក់ទង"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0409",
+        "pattern": "-(으)ㄴ/는 만큼",
+        "match": [
+          "만큼"
+        ]
+      },
+      "modelAnswer": "저도 재택근무에 찬성합니다. 출퇴근 시간이 없어지는 만큼 개인 시간이 늘어나고 일에 더 집중할 수 있습니다. 하지만 동료들과 직접 만나지 못하면 소통이 어려워질 수 있습니다. 그래서 일주일에 이틀 정도만 재택근무를 하는 방법이 가장 좋을 것 같습니다.",
+      "tips": {
+        "en": "State whether you agree, give a benefit and a drawback, and finish with a balanced proposal.",
+        "km": "បញ្ជាក់ថាអ្នកយល់ស្របឬអត់ ផ្តល់អត្ថប្រយោជន៍មួយ និងចំណុចខ្សោយមួយ ហើយបញ្ចប់ដោយសំណើដែលមានតុល្យភាព។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.009",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "대학교에 꼭 가야 한다고 생각합니까? 자신의 의견을 이유와 함께 말하십시오.",
+      "translation": {
+        "en": "Do you think everyone must go to university? Give your opinion with reasons.",
+        "km": "តើអ្នកគិតថាមនុស្សគ្រប់រូបត្រូវតែចូលរៀនសាកលវិទ្យាល័យឬទេ? សូមនិយាយពីគំនិតរបស់អ្នកជាមួយហេតុផល។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "전문 지식",
+          "match": [
+            "전문지식"
+          ],
+          "en": "specialised knowledge",
+          "km": "ចំណេះដឹងឯកទេស"
+        },
+        {
+          "ko": "기술",
+          "match": [
+            "기술"
+          ],
+          "en": "a skill, a trade",
+          "km": "ជំនាញ"
+        },
+        {
+          "ko": "목표",
+          "match": [
+            "목표"
+          ],
+          "en": "goal",
+          "km": "គោលដៅ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0320",
+        "pattern": "-더라도",
+        "match": [
+          "더라도"
+        ]
+      },
+      "modelAnswer": "저는 모든 사람이 대학교에 꼭 가야 한다고 생각하지 않습니다. 물론 대학교에서는 전문 지식을 배우고 다양한 사람을 만날 수 있습니다. 그러나 대학교에 가지 않더라도 기술을 배워서 성공하는 사람이 많습니다. 중요한 것은 자신이 하고 싶은 일이 무엇인지 아는 것입니다. 따라서 목표에 따라 대학교 진학을 선택하면 된다고 생각합니다.",
+      "tips": {
+        "en": "Position, the other side (물론), your counter-argument with -더라도, then a conclusion with 따라서.",
+        "km": "ជំហរ ទស្សនៈម្ខាងទៀត (물론) អំណះអំណាងតបរបស់អ្នកដោយប្រើ -더라도 រួចសេចក្តីសន្និដ្ឋានដោយ 따라서។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.010",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "환경을 보호하기 위해서 개인이 할 수 있는 일은 무엇이라고 생각합니까?",
+      "translation": {
+        "en": "What do you think individuals can do to protect the environment?",
+        "km": "តើអ្នកគិតថាបុគ្គលម្នាក់ៗអាចធ្វើអ្វីខ្លះដើម្បីការពារបរិស្ថាន?"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "일회용품",
+          "match": [
+            "일회용품"
+          ],
+          "en": "disposable products",
+          "km": "របស់ប្រើតែម្តងបោះចោល"
+        },
+        {
+          "ko": "대중교통",
+          "match": [
+            "대중교통"
+          ],
+          "en": "public transport",
+          "km": "មធ្យោបាយធ្វើដំណើរសាធារណៈ"
+        },
+        {
+          "ko": "실천하다",
+          "match": [
+            "실천"
+          ],
+          "en": "to put into practice",
+          "km": "អនុវត្ត"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0302",
+        "pattern": "-기 위해서",
+        "match": [
+          "기위해"
+        ]
+      },
+      "modelAnswer": "저는 환경을 보호하기 위해서 개인의 작은 실천이 중요하다고 생각합니다. 먼저 일회용품 사용을 줄여야 합니다. 예를 들어 카페에 갈 때 개인 컵을 가지고 가는 것입니다. 또한 가까운 거리는 걸어 다니고 대중교통을 이용하면 공기 오염을 줄일 수 있습니다. 한 사람의 노력은 작지만 많은 사람이 함께 실천하면 큰 변화를 만들 수 있습니다.",
+      "tips": {
+        "en": "Give your main idea, two actions with an example each, and close with the effect of many people acting.",
+        "km": "ផ្តល់គំនិតចម្បង សកម្មភាពពីរជាមួយឧទាហរណ៍រៀងខ្លួន ហើយបញ្ចប់ដោយឥទ្ធិពលនៃការចូលរួមរបស់មនុស្សជាច្រើន។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.011",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "돈과 시간 중에서 무엇이 더 중요하다고 생각합니까? 이유를 들어 말하십시오.",
+      "translation": {
+        "en": "Which do you think is more important, money or time? Give your reasons.",
+        "km": "តើអ្នកគិតថាលុយ ឬពេលវេលា មួយណាសំខាន់ជាង? សូមនិយាយដោយលើកហេតុផល។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "벌다",
+          "match": [
+            "벌"
+          ],
+          "en": "to earn",
+          "km": "រកលុយ"
+        },
+        {
+          "ko": "소중하다",
+          "match": [
+            "소중"
+          ],
+          "en": "to be precious",
+          "km": "មានតម្លៃ"
+        },
+        {
+          "ko": "행복하다",
+          "match": [
+            "행복"
+          ],
+          "en": "to be happy",
+          "km": "មានសុភមង្គល"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0419",
+        "pattern": "-(으)ㄴ/는 반면에",
+        "match": [
+          "반면"
+        ]
+      },
+      "modelAnswer": "저는 돈보다 시간이 더 중요하다고 생각합니다. 돈은 열심히 일하면 다시 벌 수 있는 반면에 지나간 시간은 다시 돌아오지 않습니다. 또한 돈이 아무리 많아도 가족이나 친구와 보낼 시간이 없으면 행복하기 어렵습니다. 물론 생활하려면 돈이 필요합니다. 하지만 돈을 벌기 위해서 소중한 시간을 모두 쓰는 것은 좋지 않다고 생각합니다.",
+      "tips": {
+        "en": "Choose one side, contrast the two with -는 반면에, admit the other side with 물론, then restate.",
+        "km": "ជ្រើសរើសម្ខាង ប្រៀបធៀបទាំងពីរដោយប្រើ -는 반면에 ទទួលស្គាល់ទស្សនៈម្ខាងទៀតដោយ 물론 រួចបញ្ជាក់ម្តងទៀត។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.012",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "외국어를 잘하려면 무엇이 가장 중요하다고 생각합니까? 자신의 경험을 바탕으로 말하십시오.",
+      "translation": {
+        "en": "What do you think matters most for becoming good at a foreign language? Speak from your own experience.",
+        "km": "តើអ្នកគិតថាអ្វីសំខាន់បំផុតដើម្បីពូកែភាសាបរទេស? សូមនិយាយដោយផ្អែកលើបទពិសោធន៍ផ្ទាល់ខ្លួន។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "꾸준히",
+          "match": [
+            "꾸준"
+          ],
+          "en": "steadily",
+          "km": "ជាប់លាប់"
+        },
+        {
+          "ko": "자신감",
+          "match": [
+            "자신감"
+          ],
+          "en": "confidence",
+          "km": "ទំនុកចិត្ត"
+        },
+        {
+          "ko": "실수",
+          "match": [
+            "실수"
+          ],
+          "en": "mistake",
+          "km": "កំហុស"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0312",
+        "pattern": "-(으)려면",
+        "match": [
+          "려면"
+        ]
+      },
+      "modelAnswer": "저는 외국어를 잘하려면 매일 꾸준히 연습하는 것이 가장 중요하다고 생각합니다. 저는 처음에 단어만 외웠기 때문에 실제로 말할 때 입이 열리지 않았습니다. 그래서 틀리더라도 자신감을 가지고 한국 사람들과 이야기하기 시작했습니다. 그 결과 듣기와 말하기 실력이 많이 늘었습니다. 실수를 두려워하지 않는 태도가 필요하다고 생각합니다.",
+      "tips": {
+        "en": "State what matters most with -(으)려면, tell a short experience that shows it, and end with the lesson.",
+        "km": "បញ្ជាក់ពីអ្វីដែលសំខាន់បំផុតដោយប្រើ -(으)려면 រៀបរាប់បទពិសោធន៍ខ្លីមួយដែលបង្ហាញពីរឿងនោះ ហើយបញ្ចប់ដោយមេរៀនដែលទទួលបាន។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.013",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "도시에서 사는 것과 시골에서 사는 것 중에서 어느 쪽이 더 좋다고 생각합니까?",
+      "translation": {
+        "en": "Which do you think is better, living in a city or living in the countryside?",
+        "km": "តើអ្នកគិតថាការរស់នៅទីក្រុង ឬការរស់នៅជនបទ មួយណាល្អជាង?"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "교통",
+          "match": [
+            "교통"
+          ],
+          "en": "transport",
+          "km": "គមនាគមន៍"
+        },
+        {
+          "ko": "시설",
+          "match": [
+            "시설"
+          ],
+          "en": "facilities",
+          "km": "បរិក្ខារសាធារណៈ"
+        },
+        {
+          "ko": "일자리",
+          "match": [
+            "일자리"
+          ],
+          "en": "jobs",
+          "km": "ការងារ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0459",
+        "pattern": "-(으)ㄹ 뿐만 아니라",
+        "match": [
+          "뿐만아니라"
+        ]
+      },
+      "modelAnswer": "저는 도시에서 사는 것이 더 좋다고 생각합니다. 도시는 교통이 편리할 뿐만 아니라 병원이나 문화 시설도 많습니다. 그리고 일자리가 많아서 원하는 일을 찾기 쉽습니다. 시골은 공기가 맑고 조용하지만 젊은 사람이 일할 곳이 부족합니다. 그래서 일을 하는 동안에는 도시에서 살고 나이가 들면 시골로 가고 싶습니다.",
+      "tips": {
+        "en": "Choose one, give two advantages with -(으)ㄹ 뿐만 아니라, compare with the other, and close.",
+        "km": "ជ្រើសរើសមួយ ផ្តល់អត្ថប្រយោជន៍ពីរដោយប្រើ -(으)ㄹ 뿐만 아니라 ប្រៀបធៀបជាមួយជម្រើសម្ខាងទៀត រួចបញ្ចប់។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.014",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "요즘 혼자 사는 사람이 늘고 있습니다. 혼자 사는 것의 장점과 단점에 대해 말하십시오.",
+      "translation": {
+        "en": "More and more people live alone these days. Talk about the advantages and disadvantages of living alone.",
+        "km": "សព្វថ្ងៃមនុស្សរស់នៅម្នាក់ឯងកាន់តែច្រើនឡើង។ សូមនិយាយពីគុណសម្បត្តិ និងគុណវិបត្តិនៃការរស់នៅម្នាក់ឯង។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "자유롭다",
+          "match": [
+            "자유"
+          ],
+          "en": "to be free",
+          "km": "មានសេរីភាព"
+        },
+        {
+          "ko": "외로움",
+          "match": [
+            "외로"
+          ],
+          "en": "loneliness",
+          "km": "ភាពឯកោ"
+        },
+        {
+          "ko": "부담",
+          "match": [
+            "부담"
+          ],
+          "en": "burden",
+          "km": "បន្ទុក"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0424",
+        "pattern": "-는 대로",
+        "match": [
+          "는대로"
+        ]
+      },
+      "modelAnswer": "혼자 사는 것에는 장점과 단점이 모두 있다고 생각합니다. 가장 큰 장점은 자유롭다는 것입니다. 다른 사람을 신경 쓰지 않고 원하는 대로 생활할 수 있습니다. 반면에 아플 때 도와줄 사람이 없어서 외로움을 느끼기 쉽습니다. 또 생활비를 혼자 내야 하기 때문에 경제적인 부담도 큽니다. 그래서 가족이나 친구와 자주 연락하는 것이 중요합니다.",
+      "tips": {
+        "en": "One clear advantage, two disadvantages after 반면에, then a practical conclusion.",
+        "km": "គុណសម្បត្តិច្បាស់លាស់មួយ គុណវិបត្តិពីរបន្ទាប់ពី 반면에 រួចសេចក្តីសន្និដ្ឋានជាក់ស្តែង។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.4.015",
+      "type": "giveOpinion",
+      "level": 4,
+      "prompt": "성공하기 위해서 가장 필요한 것은 무엇이라고 생각합니까? 능력, 노력, 운 중에서 하나를 골라 말하십시오.",
+      "translation": {
+        "en": "What do you think is most needed to succeed? Choose one of ability, effort and luck, and explain.",
+        "km": "តើអ្នកគិតថាអ្វីចាំបាច់បំផុតដើម្បីជោគជ័យ? សូមជ្រើសរើសមួយក្នុងចំណោម សមត្ថភាព ការខិតខំ និងសំណាង ហើយនិយាយ។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "노력",
+          "match": [
+            "노력"
+          ],
+          "en": "effort",
+          "km": "ការខិតខំ"
+        },
+        {
+          "ko": "포기하다",
+          "match": [
+            "포기"
+          ],
+          "en": "to give up",
+          "km": "បោះបង់"
+        },
+        {
+          "ko": "기회",
+          "match": [
+            "기회"
+          ],
+          "en": "opportunity",
+          "km": "ឱកាស"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0432",
+        "pattern": "-기 마련이다",
+        "match": [
+          "기마련"
+        ]
+      },
+      "modelAnswer": "저는 성공하기 위해서 노력이 가장 필요하다고 생각합니다. 능력이 뛰어난 사람이라도 노력하지 않으면 발전하기 어렵습니다. 반대로 능력이 부족해도 포기하지 않고 계속 노력하면 실력이 늘기 마련입니다. 물론 운도 필요하지만 운은 준비된 사람에게만 기회가 됩니다. 그래서 매일 조금씩 노력하는 습관이 가장 중요하다고 생각합니다.",
+      "tips": {
+        "en": "Pick one, show why the others are not enough, and end with what you do yourself.",
+        "km": "ជ្រើសរើសមួយ បង្ហាញថាហេតុអ្វីបានជាជម្រើសផ្សេងទៀតមិនគ្រប់គ្រាន់ ហើយបញ្ចប់ដោយអ្វីដែលអ្នកធ្វើដោយខ្លួនឯង។"
+      },
+      "review": "pending"
+    }
+  ]
+}

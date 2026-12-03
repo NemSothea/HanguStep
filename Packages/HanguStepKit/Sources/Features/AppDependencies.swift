@@ -32,6 +32,13 @@ public struct AppDependencies: Sendable {
     public let reviewWriting: any ReviewWritingUseCase
     public let writingAttempts: any WritingAttemptRepository
     public let listeningAudio: any ListeningAudioSource
+    public let speakingTasks: any SpeakingTaskRepository
+    public let pickSpeakingTask: any PickSpeakingTaskUseCase
+    public let saveSpeakingAttempt: any SaveSpeakingAttemptUseCase
+    public let reviewSpeaking: any ReviewSpeakingUseCase
+    public let speakingAttempts: any SpeakingAttemptRepository
+    public let speechRecorder: any SpeechRecorder
+    public let speechTranscriber: any SpeechTranscriber
 
     public init(
         loadDashboardSummary: any LoadDashboardSummaryUseCase,
@@ -62,7 +69,14 @@ public struct AppDependencies: Sendable {
         saveWritingAttempt: any SaveWritingAttemptUseCase = NoWriting(),
         reviewWriting: any ReviewWritingUseCase = UnavailableAssistant(),
         writingAttempts: any WritingAttemptRepository = NoWriting(),
-        listeningAudio: any ListeningAudioSource = NoListeningAudio()
+        listeningAudio: any ListeningAudioSource = NoListeningAudio(),
+        speakingTasks: any SpeakingTaskRepository = NoSpeaking(),
+        pickSpeakingTask: any PickSpeakingTaskUseCase = NoSpeaking(),
+        saveSpeakingAttempt: any SaveSpeakingAttemptUseCase = NoSpeaking(),
+        reviewSpeaking: any ReviewSpeakingUseCase = UnavailableAssistant(),
+        speakingAttempts: any SpeakingAttemptRepository = NoSpeaking(),
+        speechRecorder: any SpeechRecorder = NoSpeechCapture(),
+        speechTranscriber: any SpeechTranscriber = NoSpeechCapture()
     ) {
         self.loadDashboardSummary = loadDashboardSummary
         self.loadProgressReport = loadProgressReport
@@ -93,11 +107,18 @@ public struct AppDependencies: Sendable {
         self.reviewWriting = reviewWriting
         self.writingAttempts = writingAttempts
         self.listeningAudio = listeningAudio
+        self.speakingTasks = speakingTasks
+        self.pickSpeakingTask = pickSpeakingTask
+        self.saveSpeakingAttempt = saveSpeakingAttempt
+        self.reviewSpeaking = reviewSpeaking
+        self.speakingAttempts = speakingAttempts
+        self.speechRecorder = speechRecorder
+        self.speechTranscriber = speechTranscriber
     }
 }
 
 /// Default for tests and previews that do not exercise the assistant.
-public struct UnavailableAssistant: ExplainAnswerUseCase, GeneratePracticeQuestionsUseCase, ReviewWritingUseCase {
+public struct UnavailableAssistant: ExplainAnswerUseCase, GeneratePracticeQuestionsUseCase, ReviewWritingUseCase, ReviewSpeakingUseCase {
     public init() {}
     public func execute(question: Question, selectedOptionID: OptionID, language: GlossLanguage) async throws -> AssistantExplanation {
         throw AssistantError.disabled
@@ -108,6 +129,24 @@ public struct UnavailableAssistant: ExplainAnswerUseCase, GeneratePracticeQuesti
     public func execute(attempt: WritingAttempt, task: WritingTask, language: GlossLanguage) async throws -> WritingAttempt {
         throw AssistantError.disabled
     }
+    public func execute(attempt: SpeakingAttempt, task: SpeakingTask, language: GlossLanguage) async throws -> SpeakingAttempt {
+        throw AssistantError.disabled
+    }
+}
+
+/// Speaking practice not wired (tests, previews).
+public struct NoSpeaking: SpeakingTaskRepository, PickSpeakingTaskUseCase, SaveSpeakingAttemptUseCase, SpeakingAttemptRepository {
+    public init() {}
+    public func tasks() async throws -> [SpeakingTask] { [] }
+    public func execute(level: TOPIKLevel, type: SpeakingTaskType?, recent: [SpeakingTaskID]) async throws -> SpeakingTask {
+        throw DomainError.emptyPool
+    }
+    public func execute(task: SpeakingTask, transcript: String, transcriptEdited: Bool, speakingSeconds: Double, language: GlossLanguage, unclearPhrases: [String]?, revising: SpeakingAttempt?) async throws -> SpeakingAttempt {
+        throw DomainError.storage(description: "speaking practice is not available")
+    }
+    public func save(_ attempt: SpeakingAttempt) async throws {}
+    public func attempts(for taskID: SpeakingTaskID) async throws -> [SpeakingAttempt] { [] }
+    public func allAttempts() async throws -> [SpeakingAttempt] { [] }
 }
 
 /// Writing practice not wired (tests, previews).

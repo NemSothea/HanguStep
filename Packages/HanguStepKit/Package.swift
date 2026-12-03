@@ -11,6 +11,7 @@ let package = Package(
         .library(name: "DesignSystem", targets: ["DesignSystem"]),
         .library(name: "Features", targets: ["Features"]),
         .library(name: "Assistant", targets: ["Assistant"]),
+        .library(name: "OnDeviceAssistant", targets: ["OnDeviceAssistant"]),
     ],
     targets: [
         // Pure business rules. No UI, no persistence framework.
@@ -28,12 +29,16 @@ let package = Package(
         // Network-backed assistant providers (Phase 8). Depends on Domain only; the app
         // composes it, Features never imports it.
         .target(name: "Assistant", dependencies: ["Domain"]),
+        // Apple's on-device model as an assistant provider (ADR-014). Depends on Domain only;
+        // compiles to a stub where the FoundationModels framework does not exist.
+        .target(name: "OnDeviceAssistant", dependencies: ["Domain"]),
         // Content authoring tool: validates the bundled JSON and generates meaning questions.
         .executableTarget(name: "content-lint", dependencies: ["Domain", "Persistence"], path: "Sources/ContentLint"),
 
         .testTarget(name: "DomainTests", dependencies: ["Domain", "Persistence"]),
         .testTarget(name: "PersistenceTests", dependencies: ["Persistence"], resources: [.copy("Fixtures")]),
         .testTarget(name: "AssistantTests", dependencies: ["Assistant", "Persistence"]),
+        .testTarget(name: "OnDeviceAssistantTests", dependencies: ["OnDeviceAssistant"]),
         .testTarget(name: "DesignSystemTests", dependencies: ["DesignSystem"]),
         .testTarget(name: "FeaturesTests", dependencies: ["Features", "Persistence"]),
     ],

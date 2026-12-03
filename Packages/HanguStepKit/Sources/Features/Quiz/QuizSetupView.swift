@@ -96,6 +96,25 @@ struct QuizSetupView: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("writing.open")
+
+                    SectionHeader("Speaking")
+                    NavigationLink {
+                        SpeakingHomeView(dependencies: dependencies)
+                    } label: {
+                        HSCard {
+                            HStack(spacing: Spacing.sm) {
+                                Image(systemName: "mic.fill").foregroundStyle(HSColor.accent).accessibilityHidden(true)
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("Speaking practice").font(Typography.headline)
+                                    Text("Random level 3-4 topics, recorded and checked on this device").font(Typography.caption).foregroundStyle(HSColor.textSecondary)
+                                }
+                                Spacer()
+                                Image(systemName: "chevron.right").foregroundStyle(HSColor.textSecondary).accessibilityHidden(true)
+                            }
+                        }
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("speaking.open")
                 }
                 .padding(Spacing.md)
                 .frame(maxWidth: Layout.readableWidth)

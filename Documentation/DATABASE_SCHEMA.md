@@ -142,6 +142,15 @@ erDiagram
         date createdAt
         string feedbackJSON
     }
+    CDSpeakingAttempt {
+        string id PK
+        string taskID
+        string transcript
+        bool transcriptEdited
+        double speakingSeconds
+        date createdAt
+        string feedbackJSON
+    }
     CDLearnerSettings {
         string id PK
         string glossLanguage
@@ -202,6 +211,7 @@ Managed objects never leave the Persistence target. Each repository maps rows to
 | `LearnerNote` (new) | `CDLearnerNote` |
 | `LearnerSettings` (new) | `CDLearnerSettings` |
 | `WritingAttempt` (v2, ADR-012) | `CDWritingAttempt` (feedback stored as JSON text: shown, never queried) |
+| `SpeakingAttempt` (v3, ADR-014) | `CDSpeakingAttempt` (recognised text and feedback JSON; audio is never stored in Core Data) |
 | `ContentSource` | `sourceName`, `sourceLicense` columns |
 
 New domain types added in Phase 3: `StudySession`, `StudyMode`, `LearnerNote`, `LearnerSettings`, plus `StudySessionRepository`, `LearnerNoteRepository`, `LearnerSettingsRepository` protocols.
@@ -228,6 +238,7 @@ Content import: at launch `BundledContent.load()` decodes and validates the bund
 - **Content store migration is skipped entirely**: on model version change the content store file is deleted and re-imported from the bundle. Cheap, and it has no user data.
 - **Learner store** always migrates. CloudKit-mirrored entities may only add optional or defaulted attributes and new entities. Never rename or delete attributes after Phase 6 ships (CloudKit schema is additive forever).
 - `HanguStep v2` (2026-11-14, ADR-012): adds `CDWritingAttempt` to the Learner configuration. Additive only, so lightweight migration; `MigrationTests` opens the v1 fixture with v2 and writes a writing attempt, and `Learner-v2.sqlite` is the new fixture.
+- `HanguStep v3` (2026-12-03, ADR-014): adds `CDSpeakingAttempt` to the Learner configuration. Additive only, so lightweight migration; `MigrationTests` opens the v1 and v2 fixtures with v3 and writes a speaking attempt, and `Learner-v3.sqlite` is the new fixture. Recordings are files outside the store and are not synced.
 - Migration tests: `Tests/PersistenceTests/Fixtures/` keeps a copy of `Learner.sqlite` written by each released model version. A test opens each fixture with the current model and asserts row counts and a sample record. CI runs it on every pull request.
 
 ## 8. Test plan for Phase 3

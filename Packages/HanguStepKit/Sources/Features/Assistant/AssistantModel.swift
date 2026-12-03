@@ -104,6 +104,9 @@ public struct ConfiguredAssistantProviderSource: AssistantProviderSource {
                 throw AssistantError.notConfigured(.claude)
             }
             return try factory(.claude, key)
+        case .appleOnDevice:
+            // No credential. The factory hands back the built-in provider when the model is unavailable.
+            return try factory(.appleOnDevice, nil)
         }
     }
 }
@@ -119,10 +122,14 @@ public final class AssistantModel {
 
     private let store: any AssistantSettingsStore
     private let secrets: any SecretStore
+    private let onDevice: @Sendable () -> OnDeviceModelStatus
 
-    public init(store: any AssistantSettingsStore, secrets: any SecretStore) {
+    /// - Parameter onDeviceStatus: asked whenever Settings needs it, since the model can
+    ///   finish downloading or be switched off while the app runs.
+    public init(store: any AssistantSettingsStore, secrets: any SecretStore, onDeviceStatus: @escaping @Sendable () -> OnDeviceModelStatus = { .unsupportedOS }) {
         self.store = store
         self.secrets = secrets
+        onDevice = onDeviceStatus
         settings = store.load()
         hasClaudeKey = ((try? secrets.secret(for: AssistantSecretKey.claudeAPIKey)) ?? nil).map { !$0.isEmpty } ?? false
     }
@@ -136,7 +143,24 @@ public final class AssistantModel {
 
     /// True when a request would get past `currentProvider()`.
     public var isReady: Bool {
-        settings.isEnabled && (settings.provider == .mock || hasClaudeKey)
+        guard settings.isEnabled else { return false }
+        switch settings.provider {
+        case .mock, .appleOnDevice: return true
+        case .claude: return hasClaudeKey
+        }
+    }
+
+    public var onDeviceStatus: OnDeviceModelStatus { onDevice() }
+
+    /// The providers Settings offers. The on-device option is left out where the OS has
+    /// no such model, and listed (with a reason, unusable) where it exists but is unavailable.
+    public var availableProviders: [AssistantProviderKind] {
+        AssistantProviderKind.allCases.filter { $0 != .appleOnDevice || onDeviceStatus != .unsupportedOS }
+    }
+
+    /// True when the selected provider can rewrite a spoken answer right now.
+    public var canReviewSpeaking: Bool {
+        settings.isEnabled && settings.provider == .appleOnDevice && onDeviceStatus == .available
     }
 
     public func setEnabled(_ enabled: Bool) {

@@ -28,6 +28,15 @@ final class FixtureWriter: XCTestCase {
             createdAt: Date(timeIntervalSince1970: 1_700_000_000),
             feedback: WritingFeedback(providerName: "fixture", estimatedScore: 20, maxScore: 30, criteria: [], corrections: [], summary: "fixture", language: .english)
         ))
+        // v3: speaking attempt with feedback (ADR-014).
+        try await CoreDataSpeakingAttemptRepository(controller: controller).save(SpeakingAttempt(
+            id: UUID(uuidString: "00000000-0000-0000-0000-000000000003")!, taskID: SpeakingTaskID("s.3.001"), transcript: "fixture 발화",
+            transcriptEdited: true, speakingSeconds: 24.5, createdAt: Date(timeIntervalSince1970: 1_700_000_000),
+            feedback: SpeakingFeedback(
+                providerName: "fixture", language: .english, checks: [.init(name: "Time used", passed: true, comment: "fixture")],
+                criteria: [], verdict: .atTarget, corrections: [], improvedAnswer: nil, summary: "fixture"
+            )
+        ))
         // Checkpoint the WAL so the fixture is a single file.
         let coordinator = controller.container.persistentStoreCoordinator
         for store in coordinator.persistentStores {

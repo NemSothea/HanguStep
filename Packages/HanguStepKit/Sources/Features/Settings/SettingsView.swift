@@ -11,6 +11,7 @@ struct SettingsView: View {
     @State private var errorMessage: String?
     @State private var claudeKeyDraft = ""
     @State private var generatedCount: Int?
+    @State private var recordingsMessage: String?
 
     var body: some View {
         Form {
@@ -68,6 +69,27 @@ struct SettingsView: View {
                 }
             }
             assistantSection
+            Section {
+                Button("Delete speaking recordings", role: .destructive) {
+                    Task {
+                        do {
+                            let removed = try await dependencies.speechRecorder.deleteAll()
+                            recordingsMessage = removed == 0 ? "No recordings to delete." : "Deleted \(removed) recording\(removed == 1 ? "" : "s")."
+                        } catch {
+                            recordingsMessage = error.localizedDescription
+                        }
+                    }
+                }
+                .accessibilityIdentifier("speaking.deleteRecordings")
+                if let recordingsMessage {
+                    Text(recordingsMessage).font(Typography.caption).foregroundStyle(HSColor.textSecondary)
+                }
+            } header: {
+                Text("Speaking")
+            } footer: {
+                Text("Recordings stay on this device: the latest one per topic, never synced or backed up. Deleting them keeps your transcripts and feedback.")
+                    .font(Typography.caption)
+            }
             Section("Content") {
                 LabeledContent("Content version", value: dependencies.contentInfo.version.formatted())
                 LabeledContent("Library", value: "\(dependencies.contentInfo.vocabularyCount) words · \(dependencies.contentInfo.grammarCount) patterns · \(dependencies.contentInfo.questionCount) questions")
@@ -108,9 +130,15 @@ struct SettingsView: View {
                 .accessibilityIdentifier("assistant.enabled")
             if assistant.isEnabled {
                 Picker("Provider", selection: Binding(get: { assistant.settings.provider }, set: { assistant.setProvider($0) })) {
-                    ForEach(AssistantProviderKind.allCases, id: \.self) { kind in
+                    ForEach(assistant.availableProviders, id: \.self) { kind in
                         Text(kind.displayName).tag(kind)
                     }
+                }
+                if assistant.settings.provider == .appleOnDevice, let reason = assistant.onDeviceStatus.explanation {
+                    Text("\(reason) Until then the built-in assistant is used.")
+                        .font(Typography.caption)
+                        .foregroundStyle(HSColor.warning)
+                        .accessibilityIdentifier("assistant.onDeviceUnavailable")
                 }
                 if assistant.settings.provider == .claude {
                     if assistant.hasClaudeKey {
@@ -143,10 +171,22 @@ struct SettingsView: View {
         } header: {
             Text("Assistant")
         } footer: {
-            Text(assistant.settings.provider == .claude && assistant.isEnabled
-                 ? "Explanations and practice questions are requested from Anthropic using your key, which stays in this device's Keychain and is never synced. Question text and your answer are sent; your progress is not."
-                 : "Explains answers and writes extra practice questions. The built-in assistant works offline using the bundled examples.")
+            Text(assistantFooter)
                 .font(Typography.caption)
+        }
+    }
+
+    private var assistantFooter: String {
+        guard assistant.isEnabled else {
+            return "Explains answers and writes extra practice questions. The built-in assistant works offline using the bundled examples."
+        }
+        switch assistant.settings.provider {
+        case .claude:
+            return "Explanations and practice questions are requested from Anthropic using your key, which stays in this device's Keychain and is never synced. Question text and your answer are sent; your progress is not."
+        case .appleOnDevice:
+            return "Free and offline. Apple's on-device model suggests a corrected version of your spoken answers in Speaking practice; nothing leaves this device. It can miss mistakes or be wrong. Explanations, practice questions and writing checks use the built-in assistant."
+        case .mock:
+            return "Explains answers and writes extra practice questions. The built-in assistant works offline using the bundled examples."
         }
     }
 
