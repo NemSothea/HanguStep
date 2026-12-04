@@ -1,0 +1,885 @@
+{
+  "grammar": [
+    {
+      "id": "grammar.0601",
+      "pattern": "-(으)ㄹ지언정",
+      "level": 6,
+      "category": "concession",
+      "explanation": {
+        "en": "Even if I have to A, I will never B. Accepts an extreme first case in order to reject the second one firmly.",
+        "km": "ទោះបីត្រូវ...ក៏ដោយ ក៏មិន...ជាដាច់ខាត។ ទទួលយកករណីទីមួយដែលធ្ងន់ធ្ងរ ដើម្បីបដិសេធករណីទីពីរយ៉ាងម៉ឺងម៉ាត់។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ지언정; noun + 일지언정.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ지언정; នាម + 일지언정។"
+      },
+      "examples": [
+        {
+          "ko": "굶어 죽을지언정 남의 것을 훔치지는 않겠다.",
+          "en": "Even if I starve to death, I will not steal what belongs to others.",
+          "km": "ទោះបីត្រូវអត់ឃ្លានរហូតស្លាប់ក៏ដោយ ខ្ញុំក៏មិនលួចរបស់អ្នកដទៃដែរ។"
+        },
+        {
+          "ko": "그는 나이는 어릴지언정 생각은 누구보다 깊다.",
+          "en": "He may be young, but his thinking is deeper than anyone's.",
+          "km": "ទោះបីគាត់អាយុនៅក្មេងក៏ដោយ គំនិតរបស់គាត់ជ្រៅជាងអ្នកណាទាំងអស់។"
+        }
+      ],
+      "related": [
+        "grammar.0512",
+        "grammar.0602"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0602",
+      "pattern": "-(으)ㄹ망정",
+      "level": 6,
+      "category": "concession",
+      "explanation": {
+        "en": "Even though A, at least B. Admits that the first thing is lacking or bad, but insists on the second.",
+        "km": "ទោះបីជា...ក៏ដោយ យ៉ាងហោចណាស់...។ ទទួលស្គាល់ថារឿងទីមួយខ្វះខាត ឬមិនល្អ ប៉ុន្តែអះអាងរឿងទីពីរ។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ망정; noun + 일망정. Often -지는 못할망정.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ망정; នាម + 일망정។ ច្រើនប្រើជា -지는 못할망정។"
+      },
+      "examples": [
+        {
+          "ko": "가진 것은 없을망정 마음만은 부자다.",
+          "en": "Though I own nothing, I am rich at heart.",
+          "km": "ទោះបីគ្មានទ្រព្យអ្វីក៏ដោយ ចិត្តខ្ញុំជាអ្នកមាន។"
+        },
+        {
+          "ko": "도와주지는 못할망정 방해는 하지 말아야지.",
+          "en": "Even if you cannot help, you should at least not get in the way.",
+          "km": "ទោះបីជួយមិនបានក៏ដោយ យ៉ាងហោចណាស់កុំរំខាន។"
+        }
+      ],
+      "related": [
+        "grammar.0601"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0603",
+      "pattern": "-(으)련만",
+      "level": 6,
+      "category": "concession",
+      "explanation": {
+        "en": "It would be ... but. States what would be good or expected, then the disappointing reality. -(으)련마는 is the full form; often follows -(으)면.",
+        "km": "គួរតែ... ប៉ុន្តែ...។ និយាយពីអ្វីដែលល្អ ឬគួររំពឹង រួចបង្ហាញការពិតដែលគួរឱ្យខកចិត្ត។ -(으)련마는 ជាទម្រង់ពេញ; ច្រើនមកបន្ទាប់ពី -(으)면។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)련만; past -았/었으련만.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)련만; អតីតកាល -았/었으련만។"
+      },
+      "examples": [
+        {
+          "ko": "비가 조금만 오면 좋으련만 하늘은 맑기만 하다.",
+          "en": "It would be good if it rained just a little, but the sky stays clear.",
+          "km": "បើភ្លៀងធ្លាក់បន្តិចគួរតែល្អ ប៉ុន្តែមេឃនៅតែស្រឡះ។"
+        },
+        {
+          "ko": "이제 그만 포기할 만도 하련만 그는 다시 도전했다.",
+          "en": "One would expect him to give up by now, but he tried again.",
+          "km": "មកដល់ពេលនេះគួរតែបោះបង់ហើយ ប៉ុន្តែគាត់ព្យាយាមម្តងទៀត។"
+        }
+      ],
+      "related": [
+        "grammar.0513"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0604",
+      "pattern": "-(으)ㄹ세라",
+      "level": 6,
+      "category": "purpose",
+      "explanation": {
+        "en": "For fear that, lest. Acting carefully because one worries that something might happen.",
+        "km": "ខ្លាចក្រែង...។ ធ្វើសកម្មភាពដោយប្រុងប្រយ័ត្ន ព្រោះបារម្ភថារឿងអ្វីមួយអាចកើតឡើង។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ세라.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ세라។"
+      },
+      "examples": [
+        {
+          "ko": "아기가 깰세라 조용히 문을 닫았다.",
+          "en": "I closed the door quietly for fear the baby would wake.",
+          "km": "ខ្ញុំបិទទ្វារស្ងាត់ៗ ខ្លាចក្រែងទារកភ្ញាក់។"
+        },
+        {
+          "ko": "약속 시간에 늦을세라 서둘러 집을 나섰다.",
+          "en": "I hurried out of the house lest I be late for the appointment.",
+          "km": "ខ្ញុំប្រញាប់ចេញពីផ្ទះ ខ្លាចក្រែងទៅយឺតពេលណាត់។"
+        }
+      ],
+      "related": [
+        "grammar.0416"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0605",
+      "pattern": "-(으)랴 -(으)랴",
+      "level": 6,
+      "category": "connective",
+      "explanation": {
+        "en": "What with doing A and doing B. Lists several tasks that keep someone very busy.",
+        "km": "ទាំង...ផង ទាំង...ផង។ រៀបរាប់កិច្ចការជាច្រើនដែលធ្វើឱ្យនរណាម្នាក់រវល់ខ្លាំង។"
+      },
+      "formation": {
+        "en": "Verb stem + (으)랴, repeated two or more times, followed by 바쁘다, 정신이 없다 and the like.",
+        "km": "ឫសកិរិយាស័ព្ទ + (으)랴 ប្រើពីរដង ឬច្រើនជាង បន្តដោយ 바쁘다, 정신이 없다 ជាដើម។"
+      },
+      "examples": [
+        {
+          "ko": "일하랴 아이 돌보랴 하루가 어떻게 가는지 모르겠다.",
+          "en": "What with working and looking after the child, I do not know where the day goes.",
+          "km": "ទាំងធ្វើការផង ទាំងមើលថែកូនផង ខ្ញុំមិនដឹងថាមួយថ្ងៃកន្លងទៅយ៉ាងណាទេ។"
+        },
+        {
+          "ko": "시험 공부하랴 아르바이트하랴 쉴 틈이 없어요.",
+          "en": "What with studying for exams and a part-time job, I have no time to rest.",
+          "km": "ទាំងរៀនត្រៀមប្រឡងផង ទាំងធ្វើការក្រៅម៉ោងផង ខ្ញុំគ្មានពេលសម្រាកទេ។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0606",
+      "pattern": "-(으)ㄹ라치면",
+      "level": 6,
+      "category": "condition",
+      "explanation": {
+        "en": "Whenever I try to, every time I am about to. From experience, each time one means to do A, B gets in the way.",
+        "km": "រាល់ពេលដែលចង់...។ តាមបទពិសោធន៍ រាល់ពេលមានបំណងធ្វើ A តែងមាន B មករារាំង។"
+      },
+      "formation": {
+        "en": "Verb stem + (으)ㄹ라치면.",
+        "km": "ឫសកិរិយាស័ព្ទ + (으)ㄹ라치면។"
+      },
+      "examples": [
+        {
+          "ko": "모처럼 쉴라치면 꼭 급한 전화가 온다.",
+          "en": "Whenever I finally try to rest, an urgent call always comes.",
+          "km": "រាល់ពេលដែលចង់សម្រាកម្តង តែងតែមានទូរស័ព្ទបន្ទាន់ចូលមក។"
+        },
+        {
+          "ko": "공부 좀 할라치면 친구들이 놀러 가자고 한다.",
+          "en": "Every time I try to study, my friends ask me to go out.",
+          "km": "រាល់ពេលដែលចង់រៀនបន្តិច មិត្តភក្តិតែងបបួលទៅដើរលេង។"
+        }
+      ],
+      "related": [
+        "grammar.0312"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0607",
+      "pattern": "-기가 무섭게",
+      "level": 6,
+      "category": "connective",
+      "explanation": {
+        "en": "As soon as, the very moment. Emphasises that the second action follows instantly.",
+        "km": "ភ្លាមៗពេលដែល...។ សង្កត់ធ្ងន់ថាសកម្មភាពទីពីរកើតឡើងភ្លាមៗ។"
+      },
+      "formation": {
+        "en": "Verb stem + 기가 무섭게.",
+        "km": "ឫសកិរិយាស័ព្ទ + 기가 무섭게។"
+      },
+      "examples": [
+        {
+          "ko": "수업이 끝나기가 무섭게 학생들이 교실을 뛰쳐나갔다.",
+          "en": "The moment class ended, the students rushed out of the room.",
+          "km": "ភ្លាមៗពេលចប់ម៉ោងរៀន សិស្សរត់ចេញពីថ្នាក់។"
+        },
+        {
+          "ko": "신제품은 매장에 나오기가 무섭게 다 팔렸다.",
+          "en": "The new product sold out the moment it reached the shop.",
+          "km": "ផលិតផលថ្មីលក់អស់ភ្លាមៗពេលដាក់លក់ក្នុងហាង។"
+        }
+      ],
+      "related": [
+        "grammar.0441"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0608",
+      "pattern": "-기(가) 이를 데 없다",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "Extremely, beyond words. Literally 'there is nowhere further to go in saying it'. Formal, used with adjectives.",
+        "km": "ខ្លាំងណាស់ រកអ្វីប្រៀបមិនបាន។ ន័យត្រង់ 'គ្មានកន្លែងណាទៅដល់ទៀត'។ ជាភាសាផ្លូវការ ប្រើជាមួយគុណនាម។"
+      },
+      "formation": {
+        "en": "Adjective stem + 기(가) 이를 데 없다.",
+        "km": "ឫសគុណនាម + 기(가) 이를 데 없다។"
+      },
+      "examples": [
+        {
+          "ko": "부모님을 다시 뵙게 되어 기쁘기 이를 데 없습니다.",
+          "en": "I am happy beyond words to see my parents again.",
+          "km": "ខ្ញុំរីករាយឥតឧបមា ដែលបានជួបឪពុកម្តាយម្តងទៀត។"
+        },
+        {
+          "ko": "그 마을의 풍경은 아름답기가 이를 데 없었다.",
+          "en": "The scenery of that village was beautiful beyond description.",
+          "km": "ទេសភាពភូមិនោះស្រស់ស្អាតរកអ្វីប្រៀបមិនបាន។"
+        }
+      ],
+      "related": [
+        "grammar.0609"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0609",
+      "pattern": "-기 그지없다",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "Boundless, could not be more. 그지 means 'limit'. Used with adjectives of feeling or judgement; formal.",
+        "km": "ឥតព្រំដែន, ...បំផុត។ 그지 មានន័យ 'ដែនកំណត់'។ ប្រើជាមួយគុណនាមបង្ហាញអារម្មណ៍ ឬការវាយតម្លៃ; ជាភាសាផ្លូវការ។"
+      },
+      "formation": {
+        "en": "Adjective stem + 기 그지없다.",
+        "km": "ឫសគុណនាម + 기 그지없다។"
+      },
+      "examples": [
+        {
+          "ko": "이렇게 찾아와 주시니 고맙기 그지없습니다.",
+          "en": "I am endlessly grateful that you came to see me.",
+          "km": "ខ្ញុំអរគុណឥតព្រំដែន ដែលអ្នកបានអញ្ជើញមកបែបនេះ។"
+        },
+        {
+          "ko": "그 소식을 듣고 안타깝기 그지없었다.",
+          "en": "On hearing the news I could not have felt more sorry.",
+          "km": "ពេលឮដំណឹងនោះ ខ្ញុំសោកស្តាយបំផុត។"
+        }
+      ],
+      "related": [
+        "grammar.0608"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0610",
+      "pattern": "-(으)ㄹ 턱이 없다",
+      "level": 6,
+      "category": "modality",
+      "explanation": {
+        "en": "There is no way that, it cannot possibly be. A strong denial based on reason; more emphatic than -(으)ㄹ 리가 없다.",
+        "km": "គ្មានផ្លូវណាដែល..., មិនអាច...បានឡើយ។ ជាការបដិសេធខ្លាំងដោយផ្អែកលើហេតុផល; ខ្លាំងជាង -(으)ㄹ 리가 없다។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ 턱이 없다; past -았/었을 턱이 없다.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ 턱이 없다; អតីតកាល -았/었을 턱이 없다។"
+      },
+      "examples": [
+        {
+          "ko": "연습도 안 했는데 잘할 턱이 없다.",
+          "en": "There is no way I could do well without even practising.",
+          "km": "មិនបានហាត់សោះ គ្មានផ្លូវណាធ្វើបានល្អទេ។"
+        },
+        {
+          "ko": "그렇게 성실한 사람이 거짓말을 했을 턱이 없어요.",
+          "en": "Such an honest person cannot possibly have lied.",
+          "km": "មនុស្សស្មោះត្រង់បែបនោះ មិនអាចនិយាយកុហកបានឡើយ។"
+        }
+      ],
+      "related": [
+        "grammar.0431"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0611",
+      "pattern": "-(으)ㅁ직하다",
+      "level": 6,
+      "category": "modality",
+      "explanation": {
+        "en": "Worth doing; likely to be so. Says something has enough value to do, or seems plausible. 먹음직하다 (appetising) and 믿음직하다 (reliable) are fixed words.",
+        "km": "សមនឹង..., ទំនងជា...។ និយាយថារឿងមួយមានតម្លៃគ្រប់គ្រាន់នឹងធ្វើ ឬទំនងជាពិត។ 먹음직하다 (គួរឱ្យចង់ញ៉ាំ) និង 믿음직하다 (គួរឱ្យទុកចិត្ត) ជាពាក្យថេរ។"
+      },
+      "formation": {
+        "en": "Verb stem + (으)ㅁ직하다; past -았/었음직하다.",
+        "km": "ឫសកិរិយាស័ព្ទ + (으)ㅁ직하다; អតីតកាល -았/었음직하다។"
+      },
+      "examples": [
+        {
+          "ko": "이 책은 청소년들이 한번 읽음직한 책이다.",
+          "en": "This is a book worth reading once for young people.",
+          "km": "នេះជាសៀវភៅដែលយុវវ័យសមនឹងអានម្តង។"
+        },
+        {
+          "ko": "그 사람이라면 그런 말을 했음직하다.",
+          "en": "If it was him, he may well have said such a thing.",
+          "km": "បើជាគាត់ ទំនងជាបាននិយាយបែបនោះមែន។"
+        }
+      ],
+      "related": [
+        "grammar.0429",
+        "grammar.0516"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0612",
+      "pattern": "-(으)ㄹ 성싶다",
+      "level": 6,
+      "category": "modality",
+      "explanation": {
+        "en": "It seems that, it looks as though. A soft, intuitive guess.",
+        "km": "ហាក់ដូចជា..., មើលទៅដូចជា...។ ជាការស្មានស្រាលៗតាមអារម្មណ៍។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ 성싶다 (future guess); verb stem + 는 성싶다, adjective stem + (으)ㄴ 성싶다 (present).",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ 성싶다 (ស្មានអនាគត); ឫសកិរិយាស័ព្ទ + 는 성싶다, ឫសគុណនាម + (으)ㄴ 성싶다 (បច្ចុប្បន្ន)។"
+      },
+      "examples": [
+        {
+          "ko": "하늘을 보니 곧 비가 올 성싶다.",
+          "en": "Looking at the sky, it seems it will rain soon.",
+          "km": "មើលមេឃទៅ ហាក់ដូចជាភ្លៀងនឹងធ្លាក់ឆាប់ៗ។"
+        },
+        {
+          "ko": "이 정도면 혼자서도 할 수 있을 성싶어요.",
+          "en": "At this level I think I could manage it alone.",
+          "km": "ប៉ុណ្ណេះ ហាក់ដូចជាខ្ញុំអាចធ្វើម្នាក់ឯងបាន។"
+        }
+      ],
+      "related": [
+        "grammar.0454"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0613",
+      "pattern": "-는 둥 마는 둥",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "Half-heartedly, barely doing. Doing something so carelessly that it is hard to say it was done at all.",
+        "km": "ធ្វើបែបមិនពិតប្រាកដ, ធ្វើៗមិនធ្វើៗ។ ធ្វើអ្វីមួយដោយធ្វេសប្រហែស រហូតពិបាកនិយាយថាបានធ្វើ។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 둥 마는 둥 (하다); done: -(으)ㄴ 둥 만 둥.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 둥 마는 둥 (하다); ធ្វើរួច: -(으)ㄴ 둥 만 둥។"
+      },
+      "examples": [
+        {
+          "ko": "늦잠을 자서 아침을 먹는 둥 마는 둥 하고 집을 나섰다.",
+          "en": "I overslept, so I barely touched breakfast and left the house.",
+          "km": "ខ្ញុំគេងជ្រុល ដូច្នេះញ៉ាំអាហារពេលព្រឹកបែបញ៉ាំៗមិនញ៉ាំៗ រួចចេញពីផ្ទះ។"
+        },
+        {
+          "ko": "그는 내 말을 듣는 둥 마는 둥 하며 휴대폰만 봤다.",
+          "en": "He only half listened to me and kept looking at his phone.",
+          "km": "គាត់ស្តាប់ខ្ញុំបែបស្តាប់ៗមិនស្តាប់ៗ ហើយមើលតែទូរស័ព្ទ។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0614",
+      "pattern": "-(으)ㄴ/는 양",
+      "level": 6,
+      "category": "comparison",
+      "explanation": {
+        "en": "As if, as though. Acting or looking like something that is not actually so. Mostly written.",
+        "km": "ហាក់ដូចជា..., ធ្វើដូចជា...។ ធ្វើ ឬមើលទៅដូចជារឿងដែលមិនមែនជាការពិត។ ភាគច្រើនជាភាសាសរសេរ។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 양; done: + (으)ㄴ 양; adjective stem + (으)ㄴ 양; noun + 인 양.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 양; ធ្វើរួច: + (으)ㄴ 양; ឫសគុណនាម + (으)ㄴ 양; នាម + 인 양។"
+      },
+      "examples": [
+        {
+          "ko": "그는 모든 것을 다 아는 양 이야기했다.",
+          "en": "He talked as if he knew everything.",
+          "km": "គាត់និយាយហាក់ដូចជាដឹងអ្វីៗទាំងអស់។"
+        },
+        {
+          "ko": "아이는 자는 양 눈을 감고 누워 있었다.",
+          "en": "The child lay with eyes closed as though asleep.",
+          "km": "ក្មេងដេកបិទភ្នែក ធ្វើដូចជាកំពុងគេង។"
+        }
+      ],
+      "related": [
+        "grammar.0430",
+        "grammar.0518"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0615",
+      "pattern": "-자니",
+      "level": 6,
+      "category": "connective",
+      "explanation": {
+        "en": "When I think of doing A, there is a problem. Shows hesitation between options, often in pairs: A-자니 ... B-자니 .... Short for -자고 하니.",
+        "km": "បើគិតថានឹង... ក៏មានបញ្ហា។ បង្ហាញការស្ទាក់ស្ទើររវាងជម្រើស ច្រើនប្រើជាគូ: A-자니 ... B-자니 ...។ ជាទម្រង់កាត់របស់ -자고 하니។"
+      },
+      "formation": {
+        "en": "Verb stem + 자니.",
+        "km": "ឫសកិរិយាស័ព្ទ + 자니។"
+      },
+      "examples": [
+        {
+          "ko": "버리자니 아깝고 두자니 자리만 차지한다.",
+          "en": "It feels wasteful to throw it away, yet if I keep it, it only takes up space.",
+          "km": "បើបោះចោលក៏ស្តាយ បើទុកក៏ចង្អៀតកន្លែង។"
+        },
+        {
+          "ko": "혼자 가자니 심심하고 같이 가자니 불편하다.",
+          "en": "Going alone would be dull, but going together would be awkward.",
+          "km": "បើទៅម្នាក់ឯងក៏អផ្សុក បើទៅជាមួយគ្នាក៏មិនស្រួល។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0616",
+      "pattern": "-(으)ㄴ/는답시고",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "On the pretext of, claiming to. The speaker finds the stated reason unconvincing or the result poor; sarcastic. In the first person it is modest.",
+        "km": "យកលេសថា..., អួតថា...។ អ្នកនិយាយយល់ថាហេតុផលដែលលើកឡើងមិនគួរឱ្យជឿ ឬលទ្ធផលមិនល្អ; មានន័យចំអក។ ចំពោះខ្លួនឯង វាមានន័យបន្ទាបខ្លួន។"
+      },
+      "formation": {
+        "en": "Verb stem + ㄴ/는답시고; adjective stem + 답시고; noun + (이)랍시고.",
+        "km": "ឫសកិរិយាស័ព្ទ + ㄴ/는답시고; ឫសគុណនាម + 답시고; នាម + (이)랍시고។"
+      },
+      "examples": [
+        {
+          "ko": "동생은 요리를 한답시고 부엌을 엉망으로 만들어 놓았다.",
+          "en": "My younger sibling, claiming to cook, left the kitchen in a mess.",
+          "km": "ប្អូនអួតថាធ្វើម្ហូប តែធ្វើឱ្យផ្ទះបាយរញ៉េរញ៉ៃអស់។"
+        },
+        {
+          "ko": "도와준답시고 한 일이 오히려 방해가 되었다.",
+          "en": "What I did meaning to help only got in the way.",
+          "km": "អ្វីដែលខ្ញុំធ្វើដោយគិតថាជួយ បែរជារំខានទៅវិញ។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0617",
+      "pattern": "-노라면",
+      "level": 6,
+      "category": "condition",
+      "explanation": {
+        "en": "If you keep doing, as one goes on doing. Continuing an action over time naturally brings a result. Literary.",
+        "km": "បើបន្តធ្វើ...ទៅ, ពេលកំពុង...ទៅ។ ការបន្តសកម្មភាពយូរៗទៅ នាំមកនូវលទ្ធផលដោយធម្មជាតិ។ ជាភាសាអក្សរសាស្ត្រ។"
+      },
+      "formation": {
+        "en": "Verb stem + 노라면.",
+        "km": "ឫសកិរិយាស័ព្ទ + 노라면។"
+      },
+      "examples": [
+        {
+          "ko": "열심히 살아가노라면 좋은 날도 올 것이다.",
+          "en": "If you keep living earnestly, good days will come too.",
+          "km": "បើបន្តរស់នៅដោយខិតខំ ថ្ងៃល្អក៏នឹងមកដល់ដែរ។"
+        },
+        {
+          "ko": "숲길을 걷노라면 마음이 저절로 편안해진다.",
+          "en": "As you walk along the forest path, your mind grows calm by itself.",
+          "km": "ពេលដើរតាមផ្លូវព្រៃទៅ ចិត្តក៏ស្ងប់ដោយឯកឯង។"
+        }
+      ],
+      "related": [
+        "grammar.0426"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0618",
+      "pattern": "-(으)ㄴ/는지라",
+      "level": 6,
+      "category": "cause",
+      "explanation": {
+        "en": "Because, since. States a reason that is already the case. Slightly old-fashioned; written or formal speech.",
+        "km": "ដោយសារតែ, ព្រោះ។ បង្ហាញហេតុផលដែលជាការពិតស្រាប់។ ជាទម្រង់បុរាណបន្តិច; ប្រើក្នុងការសរសេរ ឬការនិយាយផ្លូវការ។"
+      },
+      "formation": {
+        "en": "Verb stem + 는지라; adjective stem + (으)ㄴ지라; past -았/었는지라; noun + 인지라.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는지라; ឫសគុណនាម + (으)ㄴ지라; អតីតកាល -았/었는지라; នាម + 인지라។"
+      },
+      "examples": [
+        {
+          "ko": "워낙 급한 일인지라 미리 연락을 드리지 못했습니다.",
+          "en": "As it was such an urgent matter, I could not contact you beforehand.",
+          "km": "ដោយសារជារឿងបន្ទាន់ខ្លាំង ខ្ញុំមិនបានទាក់ទងជាមុនទេ។"
+        },
+        {
+          "ko": "밤새 눈이 내렸는지라 길이 몹시 미끄러웠다.",
+          "en": "Since it had snowed all night, the road was very slippery.",
+          "km": "ដោយសារព្រិលធ្លាក់ពេញមួយយប់ ផ្លូវរអិលខ្លាំងណាស់។"
+        }
+      ],
+      "related": [
+        "grammar.0451"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0619",
+      "pattern": "-(으)ㄴ/는 터라",
+      "level": 6,
+      "category": "cause",
+      "explanation": {
+        "en": "Since, given that (one is in such a situation). Gives the circumstances as the reason. 터 means 'situation'.",
+        "km": "ដោយសារ (កំពុងស្ថិតក្នុងស្ថានភាពបែបនោះ)។ យកកាលៈទេសៈជាហេតុផល។ 터 មានន័យ 'ស្ថានភាព'។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 터라, + 던 터라, + (으)ㄴ 터라; adjective stem + (으)ㄴ 터라.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 터라, + 던 터라, + (으)ㄴ 터라; ឫសគុណនាម + (으)ㄴ 터라។"
+      },
+      "examples": [
+        {
+          "ko": "마침 배가 고프던 터라 음식을 남김없이 먹었다.",
+          "en": "As I happened to be hungry, I ate the food without leaving any.",
+          "km": "ដោយសារកំពុងឃ្លានល្មម ខ្ញុំញ៉ាំម្ហូបអស់គ្មានសល់។"
+        },
+        {
+          "ko": "시험이 얼마 남지 않은 터라 모두 긴장하고 있다.",
+          "en": "With the exam not far off, everyone is tense.",
+          "km": "ដោយសារជិតដល់ថ្ងៃប្រឡង អ្នកទាំងអស់គ្នាកំពុងតានតឹង។"
+        }
+      ],
+      "related": [
+        "grammar.0618"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0620",
+      "pattern": "-기로서니",
+      "level": 6,
+      "category": "concession",
+      "explanation": {
+        "en": "Even granting that, just because. Admits the first fact but says it does not justify the second; usually followed by a rhetorical question or criticism. Often with 아무리.",
+        "km": "ទោះបីជា...មែន ក៏មិនគួរ...។ ទទួលស្គាល់ហេតុការណ៍ទីមួយ ប៉ុន្តែនិយាយថាវាមិនអាចយកជាលេសសម្រាប់រឿងទីពីរបានទេ; ជាធម្មតាបន្តដោយសំណួរដែលមិនត្រូវការចម្លើយ ឬការរិះគន់។ ច្រើនប្រើជាមួយ 아무리។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + 기로서니; past -았/었기로서니; noun + (이)기로서니.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + 기로서니; អតីតកាល -았/었기로서니; នាម + (이)기로서니។"
+      },
+      "examples": [
+        {
+          "ko": "아무리 화가 났기로서니 그런 말을 하면 안 되지요.",
+          "en": "However angry you were, you should not say such a thing.",
+          "km": "ទោះបីខឹងប៉ុណ្ណាក៏ដោយ ក៏មិនគួរនិយាយបែបនោះដែរ។"
+        },
+        {
+          "ko": "바쁘기로서니 전화 한 통 할 시간이 없겠어요?",
+          "en": "Busy as you may be, do you not have time for a single call?",
+          "km": "ទោះបីរវល់មែន តើគ្មានពេលទូរស័ព្ទមួយដងទេឬ?"
+        }
+      ],
+      "related": [
+        "grammar.0511",
+        "grammar.0320"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0621",
+      "pattern": "-(으)ㄴ/는 마당에",
+      "level": 6,
+      "category": "connective",
+      "explanation": {
+        "en": "In a situation where, now that things have come to this. The circumstances, usually hard ones, make the second clause pointless, unreasonable or necessary.",
+        "km": "ក្នុងស្ថានភាពដែល..., មកដល់ថ្នាក់នេះហើយ។ កាលៈទេសៈ ជាធម្មតាលំបាក ធ្វើឱ្យឃ្លាទីពីរគ្មានប្រយោជន៍ មិនសមហេតុផល ឬចាំបាច់។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 마당에; done: + (으)ㄴ 마당에; adjective stem + (으)ㄴ 마당에.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 마당에; ធ្វើរួច: + (으)ㄴ 마당에; ឫសគុណនាម + (으)ㄴ 마당에។"
+      },
+      "examples": [
+        {
+          "ko": "당장 먹을 것도 없는 마당에 여행 이야기가 나오겠어요?",
+          "en": "When there is not even anything to eat right now, how can we talk of travel?",
+          "km": "ក្នុងស្ថានភាពដែលគ្មានសូម្បីអ្វីញ៉ាំ តើអាចនិយាយរឿងដើរលេងបានឬ?"
+        },
+        {
+          "ko": "회사가 문을 닫게 된 마당에 승진이 무슨 의미가 있겠습니까?",
+          "en": "Now that the company is closing, what does promotion mean?",
+          "km": "មកដល់ថ្នាក់ក្រុមហ៊ុនត្រូវបិទទ្វារហើយ តើការឡើងតំណែងមានន័យអ្វី?"
+        }
+      ],
+      "related": [
+        "grammar.0508"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0622",
+      "pattern": "-(으)ㄹ 대로 -(으)ㄴ/-아/어서",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "As ... as can be, to the utmost. The same verb is repeated to show that a state has reached its limit.",
+        "km": "...ដល់កម្រិតបំផុត។ កិរិយាស័ព្ទដដែលត្រូវបានប្រើពីរដង ដើម្បីបង្ហាញថាស្ថានភាពបានដល់ដែនកំណត់។"
+      },
+      "formation": {
+        "en": "Verb stem + (으)ㄹ 대로 + the same verb: 지칠 대로 지친, 오를 대로 올라서.",
+        "km": "ឫសកិរិយាស័ព្ទ + (으)ㄹ 대로 + កិរិយាស័ព្ទដដែល: 지칠 대로 지친, 오를 대로 올라서។"
+      },
+      "examples": [
+        {
+          "ko": "지칠 대로 지친 몸을 이끌고 집에 돌아왔다.",
+          "en": "I dragged my utterly exhausted body home.",
+          "km": "ខ្ញុំអូសខ្លួនដែលហត់នឿយដល់កម្រិតបំផុតត្រឡប់មកផ្ទះ។"
+        },
+        {
+          "ko": "물가가 오를 대로 올라서 장을 보기가 겁난다.",
+          "en": "Prices have risen as far as they can go, so I dread shopping for food.",
+          "km": "តម្លៃទំនិញឡើងដល់កម្រិតបំផុត រហូតខ្ញុំខ្លាចទៅផ្សារ។"
+        }
+      ],
+      "related": [
+        "grammar.0424"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0623",
+      "pattern": "-다손 치더라도",
+      "level": 6,
+      "category": "concession",
+      "explanation": {
+        "en": "Even supposing that, granted that. Concedes a point for the sake of argument, then says the conclusion still holds.",
+        "km": "ទោះបីសន្មតថា...ក៏ដោយ។ ទទួលយកចំណុចមួយសម្រាប់ការជជែក រួចនិយាយថាការសន្និដ្ឋាននៅតែដដែល។"
+      },
+      "formation": {
+        "en": "Verb stem + ㄴ/는다손 치더라도; adjective stem + 다손 치더라도; past -았/었다손 치더라도; noun + (이)라손 치더라도.",
+        "km": "ឫសកិរិយាស័ព្ទ + ㄴ/는다손 치더라도; ឫសគុណនាម + 다손 치더라도; អតីតកាល -았/었다손 치더라도; នាម + (이)라손 치더라도។"
+      },
+      "examples": [
+        {
+          "ko": "그 말이 사실이라손 치더라도 이제 와서 달라질 것은 없다.",
+          "en": "Even supposing that is true, nothing will change now.",
+          "km": "ទោះបីសន្មតថាពាក្យនោះជាការពិតក៏ដោយ មកដល់ពេលនេះគ្មានអ្វីប្រែប្រួលទេ។"
+        },
+        {
+          "ko": "아무리 바쁘다손 치더라도 식사는 거르지 마세요.",
+          "en": "However busy you may be, do not skip meals.",
+          "km": "ទោះបីរវល់ប៉ុណ្ណាក៏ដោយ សូមកុំរំលងអាហារ។"
+        }
+      ],
+      "related": [
+        "grammar.0470",
+        "grammar.0512"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0624",
+      "pattern": "-(으)리라(고)",
+      "level": 6,
+      "category": "modality",
+      "explanation": {
+        "en": "Will; I am sure that. A firm resolve (first person) or a confident guess, in literary style or inside thoughts: -(으)리라고 생각하다 / 믿다 / 다짐하다.",
+        "km": "នឹង...; ជឿជាក់ថា...។ ជាការតាំងចិត្តម៉ឺងម៉ាត់ (បុរសទីមួយ) ឬការស្មានដោយទំនុកចិត្ត ក្នុងភាសាអក្សរសាស្ត្រ ឬក្នុងគំនិត: -(으)리라고 생각하다 / 믿다 / 다짐하다។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)리라(고); past -았/었으리라(고).",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)리라(고); អតីតកាល -았/었으리라(고)។"
+      },
+      "examples": [
+        {
+          "ko": "반드시 꿈을 이루리라고 다짐했다.",
+          "en": "I vowed that I would achieve my dream without fail.",
+          "km": "ខ្ញុំបានតាំងចិត្តថានឹងសម្រេចក្តីសុបិនឱ្យបាន។"
+        },
+        {
+          "ko": "그가 약속을 지키리라 믿었다.",
+          "en": "I believed he would keep his promise.",
+          "km": "ខ្ញុំជឿថាគាត់នឹងគោរពសន្យា។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0625",
+      "pattern": "-고말고(요)",
+      "level": 6,
+      "category": "sentence ending",
+      "explanation": {
+        "en": "Of course, certainly. Strong agreement in reply to a question or request.",
+        "km": "ពិតណាស់, ប្រាកដណាស់។ ជាការយល់ព្រមយ៉ាងខ្លាំង ក្នុងការឆ្លើយសំណួរ ឬសំណើ។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + 고말고(요); past -았/었고말고(요).",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + 고말고(요); អតីតកាល -았/었고말고(요)។"
+      },
+      "examples": [
+        {
+          "ko": "가: 내일 도와줄 수 있어요? 나: 그럼요, 도와주고말고요.",
+          "en": "A: Can you help tomorrow? B: Of course I will help.",
+          "km": "ក: ស្អែកអាចជួយបានទេ? ខ: បាទ/ចាស ជួយប្រាកដណាស់។"
+        },
+        {
+          "ko": "그럼요, 기억하고말고요. 어떻게 잊겠어요?",
+          "en": "Yes, of course I remember. How could I forget?",
+          "km": "បាទ/ចាស ចាំប្រាកដណាស់។ តើភ្លេចយ៉ាងម៉េចបាន?"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0626",
+      "pattern": "N(으)로 하여금",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "Marks the person who is made or allowed to act in a causative sentence (-게 하다, -도록 하다). Formal and written.",
+        "km": "សម្គាល់អ្នកដែលត្រូវគេធ្វើឱ្យ ឬអនុញ្ញាតឱ្យធ្វើសកម្មភាព ក្នុងប្រយោគបង្គាប់ឱ្យធ្វើ (-게 하다, -도록 하다)។ ជាភាសាផ្លូវការ និងសរសេរ។"
+      },
+      "formation": {
+        "en": "Noun + (으)로 하여금 ... -게 하다 / -도록 하다 / -게 만들다.",
+        "km": "នាម + (으)로 하여금 ... -게 하다 / -도록 하다 / -게 만들다។"
+      },
+      "examples": [
+        {
+          "ko": "그 영화는 관객으로 하여금 가족의 의미를 다시 생각하게 한다.",
+          "en": "The film makes the audience think again about the meaning of family.",
+          "km": "ភាពយន្តនោះធ្វើឱ្យទស្សនិកជនគិតឡើងវិញអំពីអត្ថន័យនៃគ្រួសារ។"
+        },
+        {
+          "ko": "선생님은 학생들로 하여금 스스로 답을 찾도록 했다.",
+          "en": "The teacher had the students find the answer for themselves.",
+          "km": "គ្រូបានឱ្យសិស្សស្វែងរកចម្លើយដោយខ្លួនឯង។"
+        }
+      ],
+      "related": [
+        "grammar.0466"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0627",
+      "pattern": "N을/를 막론하고",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "Regardless of, whatever the. Says that no distinction is made. Often with paired opposites or question words: 남녀노소를 막론하고, 이유를 막론하고.",
+        "km": "មិនថា...ណាក៏ដោយ, ដោយមិនប្រកាន់...។ និយាយថាគ្មានការបែងចែក។ ច្រើនប្រើជាមួយពាក្យគូផ្ទុយ ឬពាក្យសំណួរ: 남녀노소를 막론하고, 이유를 막론하고។"
+      },
+      "formation": {
+        "en": "Noun + 을/를 막론하고.",
+        "km": "នាម + 을/를 막론하고។"
+      },
+      "examples": [
+        {
+          "ko": "이 노래는 남녀노소를 막론하고 누구나 좋아한다.",
+          "en": "Everyone likes this song, regardless of age or sex.",
+          "km": "បទចម្រៀងនេះ មិនថាប្រុសស្រី ចាស់ក្មេង អ្នកណាក៏ចូលចិត្ត។"
+        },
+        {
+          "ko": "이유를 막론하고 폭력은 용납될 수 없다.",
+          "en": "Whatever the reason, violence cannot be tolerated.",
+          "km": "មិនថាដោយហេតុផលអ្វីក៏ដោយ អំពើហិង្សាមិនអាចទទួលយកបានទេ។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0628",
+      "pattern": "N을/를 무릅쓰고",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "Braving, in spite of (danger, hardship, opposition, embarrassment). The subject knowingly pushes through a difficulty.",
+        "km": "ដោយមិនខ្លាច..., ប្រឈមនឹង... (គ្រោះថ្នាក់ ការលំបាក ការជំទាស់ ភាពអៀនខ្មាស)។ ប្រធានដឹងខ្លួន ហើយនៅតែឆ្លងកាត់ការលំបាក។"
+      },
+      "formation": {
+        "en": "Noun + 을/를 무릅쓰고.",
+        "km": "នាម + 을/를 무릅쓰고។"
+      },
+      "examples": [
+        {
+          "ko": "소방관들은 위험을 무릅쓰고 불 속으로 뛰어들었다.",
+          "en": "The firefighters braved the danger and ran into the flames.",
+          "km": "អ្នកពន្លត់អគ្គិភ័យមិនខ្លាចគ្រោះថ្នាក់ ហើយរត់ចូលក្នុងភ្លើង។"
+        },
+        {
+          "ko": "부모님의 반대를 무릅쓰고 유학을 떠났다.",
+          "en": "I left to study abroad in spite of my parents' opposition.",
+          "km": "ខ្ញុំចេញទៅសិក្សានៅបរទេស ទោះបីឪពុកម្តាយជំទាស់ក៏ដោយ។"
+        }
+      ],
+      "related": [
+        "grammar.0501"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0629",
+      "pattern": "N에 즈음하여",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "On the occasion of, at the time of. Used in formal greetings, speeches and announcements.",
+        "km": "ក្នុងឱកាស..., នៅពេល...។ ប្រើក្នុងពាក្យជូនពរ សុន្ទរកថា និងសេចក្តីប្រកាសផ្លូវការ។"
+      },
+      "formation": {
+        "en": "Noun + 에 즈음하여 / 즈음해서. After a verb: -(으)ㅁ에 즈음하여.",
+        "km": "នាម + 에 즈음하여 / 즈음해서។ បន្ទាប់ពីកិរិយាស័ព្ទ: -(으)ㅁ에 즈음하여។"
+      },
+      "examples": [
+        {
+          "ko": "창립 30주년에 즈음하여 기념 행사를 엽니다.",
+          "en": "On the occasion of our 30th anniversary, we are holding a commemorative event.",
+          "km": "ក្នុងឱកាសខួប ៣០ ឆ្នាំនៃការបង្កើត យើងរៀបចំកម្មវិធីរំលឹក។"
+        },
+        {
+          "ko": "새해에 즈음하여 여러분의 가정에 행복이 가득하기를 빕니다.",
+          "en": "On the occasion of the New Year, I wish your families every happiness.",
+          "km": "ក្នុងឱកាសឆ្នាំថ្មី សូមជូនពរឱ្យគ្រួសាររបស់អ្នកទាំងអស់គ្នាពោរពេញដោយសុភមង្គល។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0630",
+      "pattern": "N은/는 고사하고",
+      "level": 6,
+      "category": "expression",
+      "explanation": {
+        "en": "Let alone, far from. The first thing is out of the question; even the lesser second thing is not achieved. Close to N은/는커녕.",
+        "km": "កុំថាឡើយ...។ រឿងទីមួយមិនអាចទៅរួចទាល់តែសោះ; សូម្បីតែរឿងទីពីរដែលតូចជាងក៏មិនបានសម្រេច។ ស្រដៀងនឹង N은/는커녕។"
+      },
+      "formation": {
+        "en": "Noun + 은/는 고사하고; verb stem + 기는 고사하고. Usually followed by N도/조차 + negative.",
+        "km": "នាម + 은/는 고사하고; ឫសកិរិយាស័ព្ទ + 기는 고사하고។ ជាធម្មតាបន្តដោយ N도/조차 + បដិសេធ។"
+      },
+      "examples": [
+        {
+          "ko": "우승은 고사하고 예선도 통과하지 못했다.",
+          "en": "Far from winning, we did not even get through the preliminary round.",
+          "km": "កុំថាឡើយឈ្នះជើងឯក សូម្បីតែវគ្គជម្រុះក៏មិនឆ្លងផុត។"
+        },
+        {
+          "ko": "너무 바빠서 휴가는 고사하고 주말에도 쉬지 못한다.",
+          "en": "I am so busy that, never mind a holiday, I cannot rest even at weekends.",
+          "km": "ខ្ញុំរវល់ខ្លាំងណាស់ កុំថាឡើយវិស្សមកាល សូម្បីតែចុងសប្តាហ៍ក៏មិនបានសម្រាក។"
+        }
+      ],
+      "related": [
+        "grammar.0533"
+      ],
+      "review": "pending"
+    }
+  ]
+}

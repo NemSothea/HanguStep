@@ -15,6 +15,8 @@ public struct SpeakingHistoryItem: Identifiable, Hashable, Sendable {
 @Observable
 public final class SpeakingHomeViewModel {
     public private(set) var history: [SpeakingHistoryItem] = []
+    /// Levels that have at least one topic, lowest first (ADR-015).
+    public private(set) var levels: [TOPIKLevel] = []
     public private(set) var errorMessage: String?
 
     private let tasks: any SpeakingTaskRepository
@@ -28,7 +30,9 @@ public final class SpeakingHomeViewModel {
     /// The latest attempts whose topic still ships with the app.
     public func load() async {
         do {
-            let byID = Dictionary(try await tasks.tasks().map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+            let all = try await tasks.tasks()
+            levels = Set(all.map(\.level)).sorted()
+            let byID = Dictionary(all.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
             history = try await attempts.allAttempts().prefix(20).compactMap { attempt in
                 byID[attempt.taskID].map { SpeakingHistoryItem(attempt: attempt, task: $0) }
             }

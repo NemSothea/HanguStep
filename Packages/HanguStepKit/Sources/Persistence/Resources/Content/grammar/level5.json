@@ -1,0 +1,1205 @@
+{
+  "grammar": [
+    {
+      "id": "grammar.0501",
+      "pattern": "-(으)ㅁ에도 불구하고 / N에도 불구하고",
+      "level": 5,
+      "category": "concession",
+      "explanation": {
+        "en": "Despite, in spite of. Formal and written; the result goes against what the first fact would lead you to expect.",
+        "km": "ទោះបីជា...ក៏ដោយ, បើទោះជា។ ប្រើក្នុងភាសាផ្លូវការ និងការសរសេរ; លទ្ធផលផ្ទុយពីអ្វីដែលគេរំពឹងពីហេតុការណ៍ទីមួយ។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㅁ에도 불구하고; past -았/었음에도 불구하고; noun + 에도 불구하고. Also -(으)ㄴ/는데도 불구하고.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㅁ에도 불구하고; អតីតកាល -았/었음에도 불구하고; នាម + 에도 불구하고។ ក៏មាន -(으)ㄴ/는데도 불구하고។"
+      },
+      "examples": [
+        {
+          "ko": "경기 침체에도 불구하고 그 기업의 매출은 꾸준히 늘었다.",
+          "en": "Despite the recession, the company's sales rose steadily.",
+          "km": "ទោះបីជាសេដ្ឋកិច្ចធ្លាក់ចុះក៏ដោយ ការលក់របស់ក្រុមហ៊ុននោះបានកើនឡើងជាលំដាប់។"
+        },
+        {
+          "ko": "여러 번 경고했음에도 불구하고 같은 실수가 반복되었다.",
+          "en": "Although warnings were given several times, the same mistake was repeated.",
+          "km": "ទោះបីជាបានព្រមានច្រើនដងក៏ដោយ កំហុសដដែលបានកើតឡើងម្តងទៀត។"
+        }
+      ],
+      "related": [
+        "grammar.0464"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0502",
+      "pattern": "-(으)ㄴ/는 가운데",
+      "level": 5,
+      "category": "connective",
+      "explanation": {
+        "en": "While, amid, in the midst of. Gives the background situation in which something else happens. Common in news and formal writing.",
+        "km": "ខណៈពេលដែល, ក្នុងពេលដែល។ បង្ហាញស្ថានភាពផ្ទៃខាងក្រោយដែលរឿងមួយទៀតកើតឡើង។ ប្រើញឹកញាប់ក្នុងព័ត៌មាន និងការសរសេរផ្លូវការ។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 가운데; adjective stem + (으)ㄴ 가운데; completed action: verb stem + (으)ㄴ 가운데.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 가운데; ឫសគុណនាម + (으)ㄴ 가운데; សកម្មភាពដែលចប់ហើយ: ឫសកិរិយាស័ព្ទ + (으)ㄴ 가운데។"
+      },
+      "examples": [
+        {
+          "ko": "많은 시민이 지켜보는 가운데 개막식이 열렸다.",
+          "en": "The opening ceremony was held as many citizens looked on.",
+          "km": "ពិធីបើកត្រូវបានប្រារព្ធឡើង ខណៈពេលដែលប្រជាពលរដ្ឋជាច្រើនកំពុងទស្សនា។"
+        },
+        {
+          "ko": "바쁘신 가운데 참석해 주셔서 감사합니다.",
+          "en": "Thank you for attending despite being busy.",
+          "km": "សូមអរគុណដែលបានចូលរួម ទាំងដែលកំពុងមមាញឹក។"
+        }
+      ],
+      "related": [
+        "grammar.0442"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0503",
+      "pattern": "-기 십상이다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "It is very likely to, it is easy to end up. Almost always about a bad result. Stronger and more written than -기 쉽다.",
+        "km": "ងាយនឹង...ណាស់, ទំនងជានឹង...។ ស្ទើរតែតែងតែនិយាយពីលទ្ធផលអាក្រក់។ ខ្លាំងជាង និងជាភាសាសរសេរជាង -기 쉽다។"
+      },
+      "formation": {
+        "en": "Verb stem + 기 십상이다.",
+        "km": "ឫសកិរិយាស័ព្ទ + 기 십상이다។"
+      },
+      "examples": [
+        {
+          "ko": "준비 없이 사업을 시작하면 실패하기 십상이다.",
+          "en": "If you start a business unprepared, you are very likely to fail.",
+          "km": "ប្រសិនបើចាប់ផ្តើមអាជីវកម្មដោយគ្មានការរៀបចំ ងាយនឹងបរាជ័យណាស់។"
+        },
+        {
+          "ko": "말을 함부로 하면 오해를 사기 십상이다.",
+          "en": "If you speak carelessly, you are bound to be misunderstood.",
+          "km": "ប្រសិនបើនិយាយមិនប្រយ័ត្ន ងាយនឹងធ្វើឱ្យគេយល់ច្រឡំណាស់។"
+        }
+      ],
+      "related": [
+        "grammar.0474",
+        "grammar.0432"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0504",
+      "pattern": "-(으)ㄹ 따름이다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "Only, nothing but, I can only. Formal equivalent of -(으)ㄹ 뿐이다; often used to express thanks, regret or modesty.",
+        "km": "គ្រាន់តែ..., មានតែ...ប៉ុណ្ណោះ។ ជាទម្រង់ផ្លូវការរបស់ -(으)ㄹ 뿐이다; ច្រើនប្រើដើម្បីបង្ហាញការអរគុណ ការសោកស្តាយ ឬការបន្ទាបខ្លួន។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ 따름이다; past -았/었을 따름이다.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ 따름이다; អតីតកាល -았/었을 따름이다។"
+      },
+      "examples": [
+        {
+          "ko": "도와주신 모든 분들께 감사할 따름입니다.",
+          "en": "I can only be grateful to everyone who helped.",
+          "km": "ខ្ញុំមានតែការដឹងគុណចំពោះអ្នកទាំងអស់ដែលបានជួយ។"
+        },
+        {
+          "ko": "저는 맡은 일을 했을 따름입니다.",
+          "en": "I merely did the job I was given.",
+          "km": "ខ្ញុំគ្រាន់តែបានធ្វើការងារដែលខ្ញុំទទួលបន្ទុកប៉ុណ្ណោះ។"
+        }
+      ],
+      "related": [
+        "grammar.0410"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0505",
+      "pattern": "-는가 하면",
+      "level": 5,
+      "category": "contrast",
+      "explanation": {
+        "en": "While some..., others...; sometimes..., and at other times.... Sets two contrasting cases side by side.",
+        "km": "ខ្លះ... ខ្លះទៀត...; ពេលខ្លះ... ពេលខ្លះទៀត...។ ដាក់ករណីពីរដែលផ្ទុយគ្នានៅទន្ទឹមគ្នា។"
+      },
+      "formation": {
+        "en": "Verb stem + 는가 하면; adjective stem + (으)ㄴ가 하면; past -았/었는가 하면.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는가 하면; ឫសគុណនាម + (으)ㄴ가 하면; អតីតកាល -았/었는가 하면។"
+      },
+      "examples": [
+        {
+          "ko": "아침을 꼭 먹는 사람이 있는가 하면 전혀 먹지 않는 사람도 있다.",
+          "en": "Some people always eat breakfast, while others never do.",
+          "km": "មានមនុស្សដែលតែងតែញ៉ាំអាហារពេលព្រឹក ហើយក៏មានមនុស្សដែលមិនញ៉ាំសោះដែរ។"
+        },
+        {
+          "ko": "그 아이는 금방 웃는가 하면 갑자기 울기도 한다.",
+          "en": "That child laughs one moment and suddenly cries the next.",
+          "km": "ក្មេងនោះទើបតែសើចភ្លាម ស្រាប់តែយំភ្លាម។"
+        }
+      ],
+      "related": [
+        "grammar.0419"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0506",
+      "pattern": "-(으)ㄹ뿐더러",
+      "level": 5,
+      "category": "addition",
+      "explanation": {
+        "en": "Not only... but also. Written, slightly stiff equivalent of -(으)ㄹ 뿐만 아니라. Both parts point the same way (both good or both bad).",
+        "km": "មិនត្រឹមតែ...ប៉ុណ្ណោះទេ ថែមទាំង...ទៀតផង។ ជាទម្រង់សរសេររបស់ -(으)ㄹ 뿐만 아니라។ ផ្នែកទាំងពីរមានទិសដៅដូចគ្នា (ល្អទាំងពីរ ឬអាក្រក់ទាំងពីរ)។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ뿐더러 (written as one word); noun + 일뿐더러; past -았/었을뿐더러.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ뿐더러 (សរសេរជាប់គ្នា); នាម + 일뿐더러; អតីតកាល -았/었을뿐더러។"
+      },
+      "examples": [
+        {
+          "ko": "이 방법은 시간이 많이 걸릴뿐더러 비용도 많이 든다.",
+          "en": "This method not only takes a long time but also costs a lot.",
+          "km": "វិធីនេះមិនត្រឹមតែចំណាយពេលច្រើនប៉ុណ្ណោះទេ ថែមទាំងចំណាយប្រាក់ច្រើនទៀតផង។"
+        },
+        {
+          "ko": "그는 성실할뿐더러 책임감도 강하다.",
+          "en": "He is not only diligent but also has a strong sense of responsibility.",
+          "km": "គាត់មិនត្រឹមតែឧស្សាហ៍ប៉ុណ្ណោះទេ ថែមទាំងមានទំនួលខុសត្រូវខ្ពស់ទៀតផង។"
+        }
+      ],
+      "related": [
+        "grammar.0459",
+        "grammar.0507"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0507",
+      "pattern": "-거니와",
+      "level": 5,
+      "category": "addition",
+      "explanation": {
+        "en": "Not only..., and what is more. Acknowledges the first fact and adds a second one of the same kind. Formal and written.",
+        "km": "មិនត្រឹមតែ... ហើយលើសពីនេះ...។ ទទួលស្គាល់ហេតុការណ៍ទីមួយ រួចបន្ថែមហេតុការណ៍ទីពីរដែលស្រដៀងគ្នា។ ជាភាសាផ្លូវការ និងសរសេរ។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + 거니와; past -았/었거니와; noun + (이)거니와.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + 거니와; អតីតកាល -았/었거니와; នាម + (이)거니와។"
+      },
+      "examples": [
+        {
+          "ko": "그 식당은 음식 맛도 좋거니와 분위기도 훌륭하다.",
+          "en": "That restaurant's food is good, and its atmosphere is excellent too.",
+          "km": "ភោជនីយដ្ឋាននោះ មិនត្រឹមតែម្ហូបឆ្ងាញ់ទេ បរិយាកាសក៏ល្អឥតខ្ចោះដែរ។"
+        },
+        {
+          "ko": "돈도 없거니와 시간도 없어서 여행을 갈 수 없다.",
+          "en": "I have no money, and no time either, so I cannot travel.",
+          "km": "ខ្ញុំគ្មានលុយផង គ្មានពេលផង ដូច្នេះមិនអាចទៅដើរលេងបានទេ។"
+        }
+      ],
+      "related": [
+        "grammar.0506",
+        "grammar.0459"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0508",
+      "pattern": "-(으)ㄴ/는 이상",
+      "level": 5,
+      "category": "condition",
+      "explanation": {
+        "en": "Now that, as long as, given that. The first clause is a settled fact, so the second clause follows as a duty or a natural consequence.",
+        "km": "ដោយសារតែ...រួចហើយ, ដរាបណា។ ឃ្លាទីមួយជាការពិតដែលបានកំណត់រួច ដូច្នេះឃ្លាទីពីរជាកាតព្វកិច្ច ឬលទ្ធផលធម្មតា។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 이상 (ongoing) or + (으)ㄴ 이상 (done); adjective stem + (으)ㄴ 이상; noun + 인 이상.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 이상 (កំពុងបន្ត) ឬ + (으)ㄴ 이상 (ធ្វើរួច); ឫសគុណនាម + (으)ㄴ 이상; នាម + 인 이상។"
+      },
+      "examples": [
+        {
+          "ko": "약속을 한 이상 반드시 지켜야 한다.",
+          "en": "Now that you have made a promise, you must keep it.",
+          "km": "ដោយសារបានសន្យារួចហើយ ត្រូវតែគោរពសន្យាឱ្យបាន។"
+        },
+        {
+          "ko": "이 회사에 다니는 이상 회사의 규칙을 따라야 한다.",
+          "en": "As long as you work at this company, you must follow its rules.",
+          "km": "ដរាបណានៅធ្វើការនៅក្រុមហ៊ុននេះ ត្រូវតែគោរពបទបញ្ជារបស់ក្រុមហ៊ុន។"
+        }
+      ],
+      "related": [
+        "grammar.0450"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0509",
+      "pattern": "-(으)ㄹ 바에(야)",
+      "level": 5,
+      "category": "comparison",
+      "explanation": {
+        "en": "If I have to..., I would rather.... The first option is disliked; the second, though not ideal, is better. Often followed by 차라리.",
+        "km": "បើត្រូវ... ស៊ូ...វិញប្រសើរជាង។ ជម្រើសទីមួយមិនពេញចិត្ត; ជម្រើសទីពីរ ទោះមិនល្អឥតខ្ចោះ ក៏ប្រសើរជាង។ ច្រើនប្រើជាមួយ 차라리។"
+      },
+      "formation": {
+        "en": "Verb stem + (으)ㄹ 바에 / 바에야 / 바에는.",
+        "km": "ឫសកិរិយាស័ព្ទ + (으)ㄹ 바에 / 바에야 / 바에는។"
+      },
+      "examples": [
+        {
+          "ko": "이렇게 불안하게 살 바에야 차라리 직장을 옮기겠다.",
+          "en": "Rather than live this anxiously, I would sooner change jobs.",
+          "km": "បើត្រូវរស់នៅដោយអន្ទះសាបែបនេះ ខ្ញុំស៊ូប្តូរការងារវិញប្រសើរជាង។"
+        },
+        {
+          "ko": "대충 할 바에는 처음부터 하지 않는 것이 낫다.",
+          "en": "If you are going to do it carelessly, it is better not to do it at all.",
+          "km": "បើធ្វើដោយធ្វេសប្រហែស មិនធ្វើតាំងពីដំបូងវិញប្រសើរជាង។"
+        }
+      ],
+      "related": [
+        "grammar.0510"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0510",
+      "pattern": "-느니",
+      "level": 5,
+      "category": "comparison",
+      "explanation": {
+        "en": "Rather than doing A, (I would) do B. Both options are unattractive, but the speaker picks B. Often with 차라리.",
+        "km": "ជាជាង...ស៊ូ...វិញ។ ជម្រើសទាំងពីរមិនល្អទេ ប៉ុន្តែអ្នកនិយាយជ្រើសរើសជម្រើសទីពីរ។ ច្រើនប្រើជាមួយ 차라리។"
+      },
+      "formation": {
+        "en": "Verb stem + 느니. No tense marker before it.",
+        "km": "ឫសកិរិយាស័ព្ទ + 느니។ គ្មានសញ្ញាកាលនៅពីមុខទេ។"
+      },
+      "examples": [
+        {
+          "ko": "막히는 길에서 택시를 타느니 걸어가는 게 빠르겠다.",
+          "en": "Rather than take a taxi in this traffic, it would be faster to walk.",
+          "km": "ជាជាងជិះតាក់ស៊ីលើផ្លូវស្ទះ ដើរទៅវិញលឿនជាង។"
+        },
+        {
+          "ko": "변명을 하느니 차라리 솔직하게 사과하겠다.",
+          "en": "Rather than make excuses, I would sooner apologise honestly.",
+          "km": "ជាជាងដោះសា ខ្ញុំស៊ូសុំទោសដោយស្មោះត្រង់វិញ។"
+        }
+      ],
+      "related": [
+        "grammar.0509"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0511",
+      "pattern": "-(으)ㄴ들",
+      "level": 5,
+      "category": "concession",
+      "explanation": {
+        "en": "Even if, granted that. Supposes something and says it would make no difference. Often followed by a rhetorical question.",
+        "km": "ទោះបីជា...ក៏ដោយ (ក៏គ្មានប្រយោជន៍)។ សន្មតរឿងមួយ ហើយនិយាយថាវានឹងមិនផ្លាស់ប្តូរអ្វីទេ។ ច្រើនបន្តដោយសំណួរដែលមិនត្រូវការចម្លើយ។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄴ들; noun + 인들.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄴ들; នាម + 인들។"
+      },
+      "examples": [
+        {
+          "ko": "지금 후회한들 무슨 소용이 있겠습니까?",
+          "en": "What use is it to regret it now?",
+          "km": "ទោះបីស្តាយក្រោយឥឡូវនេះ តើមានប្រយោជន៍អ្វី?"
+        },
+        {
+          "ko": "아무리 돈이 많은들 건강을 잃으면 행복할 수 없다.",
+          "en": "However much money you have, you cannot be happy if you lose your health.",
+          "km": "ទោះបីមានលុយច្រើនប៉ុណ្ណាក៏ដោយ បើបាត់បង់សុខភាព ក៏មិនអាចមានសុភមង្គលបានដែរ។"
+        }
+      ],
+      "related": [
+        "grammar.0320",
+        "grammar.0512"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0512",
+      "pattern": "-(으)ㄹ지라도",
+      "level": 5,
+      "category": "concession",
+      "explanation": {
+        "en": "Even if, even though. Admits or supposes the first clause, then insists on the second. More emphatic and formal than -더라도.",
+        "km": "ទោះបីជា...ក៏ដោយ។ ទទួលស្គាល់ ឬសន្មតឃ្លាទីមួយ រួចអះអាងឃ្លាទីពីរ។ សង្កត់ធ្ងន់ និងផ្លូវការជាង -더라도។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ지라도; past -았/었을지라도; noun + 일지라도.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ지라도; អតីតកាល -았/었을지라도; នាម + 일지라도។"
+      },
+      "examples": [
+        {
+          "ko": "결과가 좋지 않을지라도 최선을 다해야 한다.",
+          "en": "Even if the result is not good, you must do your best.",
+          "km": "ទោះបីលទ្ធផលមិនល្អក៏ដោយ ត្រូវតែខិតខំឱ្យអស់ពីសមត្ថភាព។"
+        },
+        {
+          "ko": "비록 나이는 어릴지라도 생각은 어른스럽다.",
+          "en": "Though young in age, they think like an adult.",
+          "km": "ទោះបីអាយុនៅក្មេងក៏ដោយ គំនិតមានភាពចាស់ទុំ។"
+        }
+      ],
+      "related": [
+        "grammar.0320",
+        "grammar.0511"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0513",
+      "pattern": "-건만",
+      "level": 5,
+      "category": "concession",
+      "explanation": {
+        "en": "Although, and yet. The second clause is the opposite of what the first leads you to expect; often carries disappointment. -건마는 is the full form.",
+        "km": "ទោះបីជា... ប៉ុន្តែ...។ ឃ្លាទីពីរផ្ទុយពីអ្វីដែលរំពឹងពីឃ្លាទីមួយ; ច្រើនបង្ហាញការខកចិត្ត។ -건마는 ជាទម្រង់ពេញ។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + 건만; past -았/었건만; noun + (이)건만.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + 건만; អតីតកាល -았/었건만; នាម + (이)건만។"
+      },
+      "examples": [
+        {
+          "ko": "여러 번 설명했건만 그는 아직도 이해하지 못한다.",
+          "en": "I explained many times, yet he still does not understand.",
+          "km": "ខ្ញុំបានពន្យល់ច្រើនដងហើយ ប៉ុន្តែគាត់នៅតែមិនយល់។"
+        },
+        {
+          "ko": "봄이 왔건만 날씨는 여전히 쌀쌀하다.",
+          "en": "Spring has come, yet the weather is still chilly.",
+          "km": "រដូវផ្ការីកមកដល់ហើយ ប៉ុន្តែអាកាសធាតុនៅតែត្រជាក់។"
+        }
+      ],
+      "related": [
+        "grammar.0464"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0514",
+      "pattern": "-(으)ㄴ/는 셈 치다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "To treat it as if, to suppose that. You know it is not literally so, but decide to regard it that way.",
+        "km": "ចាត់ទុកថាដូចជា...។ ដឹងថាមិនមែនជាការពិតទេ ប៉ុន្តែសម្រេចចិត្តចាត់ទុកបែបនោះ។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 셈 치다 (ongoing) or + (으)ㄴ 셈 치다 (done). Often -(으)ㄴ/는 셈 치고.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 셈 치다 (កំពុងបន្ត) ឬ + (으)ㄴ 셈 치다 (ធ្វើរួច)។ ច្រើនប្រើជា -(으)ㄴ/는 셈 치고។"
+      },
+      "examples": [
+        {
+          "ko": "잃어버린 돈은 좋은 일에 기부한 셈 치기로 했다.",
+          "en": "I decided to think of the lost money as a donation to a good cause.",
+          "km": "ខ្ញុំសម្រេចចិត្តចាត់ទុកលុយដែលបាត់ ដូចជាបានបរិច្ចាគសម្រាប់ការងារល្អ។"
+        },
+        {
+          "ko": "속는 셈 치고 한 번만 더 믿어 보세요.",
+          "en": "Even if you feel you are being fooled, trust me just once more.",
+          "km": "ចាត់ទុកថាដូចជាត្រូវគេបោក ហើយសូមជឿម្តងទៀត។"
+        }
+      ],
+      "related": [
+        "grammar.0452"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0515",
+      "pattern": "-기 일쑤이다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "To do something (bad) all the time, to be prone to. Describes a negative thing that happens habitually.",
+        "km": "ច្រើនតែ..., ជាញឹកញាប់ (រឿងមិនល្អ)។ ពិពណ៌នារឿងអវិជ្ជមានដែលកើតឡើងជាទម្លាប់។"
+      },
+      "formation": {
+        "en": "Verb stem + 기 일쑤이다 (often shortened to 일쑤다).",
+        "km": "ឫសកិរិយាស័ព្ទ + 기 일쑤이다 (ច្រើនកាត់ជា 일쑤다)។"
+      },
+      "examples": [
+        {
+          "ko": "그는 아침잠이 많아서 회사에 지각하기 일쑤이다.",
+          "en": "He is a heavy sleeper, so he is late for work all the time.",
+          "km": "គាត់ចូលចិត្តគេងពេលព្រឹក ដូច្នេះច្រើនតែទៅធ្វើការយឺត។"
+        },
+        {
+          "ko": "요즘은 너무 바빠서 끼니를 거르기 일쑤예요.",
+          "en": "These days I am so busy that I keep skipping meals.",
+          "km": "សព្វថ្ងៃនេះខ្ញុំរវល់ពេក ច្រើនតែរំលងអាហារ។"
+        }
+      ],
+      "related": [
+        "grammar.0503",
+        "grammar.0443"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0516",
+      "pattern": "-(으)ㄹ 법하다",
+      "level": 5,
+      "category": "modality",
+      "explanation": {
+        "en": "It is plausible that, it could well be, one would expect. Judges that something is reasonable or likely given the situation.",
+        "km": "ទំនងជា..., សមហេតុផលដែល...។ វិនិច្ឆ័យថារឿងមួយសមហេតុផល ឬអាចកើតឡើង តាមស្ថានភាព។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ 법하다; past -았/었을 법하다.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ 법하다; អតីតកាល -았/었을 법하다។"
+      },
+      "examples": [
+        {
+          "ko": "그 정도 실력이면 대회에서 우승할 법하다.",
+          "en": "With that level of skill, they could well win the competition.",
+          "km": "បើមានសមត្ថភាពកម្រិតនោះ ទំនងជាអាចឈ្នះការប្រកួតបាន។"
+        },
+        {
+          "ko": "이 이야기는 실제로 있을 법한 일을 바탕으로 만들어졌다.",
+          "en": "This story is based on something that could plausibly happen in real life.",
+          "km": "រឿងនេះត្រូវបានបង្កើតឡើងដោយផ្អែកលើហេតុការណ៍ដែលអាចកើតមានពិតប្រាកដ។"
+        }
+      ],
+      "related": [
+        "grammar.0429"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0517",
+      "pattern": "-(으)ㄹ 게 뻔하다",
+      "level": 5,
+      "category": "modality",
+      "explanation": {
+        "en": "It is obvious that ... will. A confident prediction from experience, usually of something unwelcome.",
+        "km": "ច្បាស់ណាស់ថានឹង...។ ការទស្សន៍ទាយដោយទំនុកចិត្តពីបទពិសោធន៍ ជាធម្មតាចំពោះរឿងមិនល្អ។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄹ 게 뻔하다; past -았/었을 게 뻔하다. 게 is short for 것이.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄹ 게 뻔하다; អតីតកាល -았/었을 게 뻔하다។ 게 ជាទម្រង់កាត់របស់ 것이។"
+      },
+      "examples": [
+        {
+          "ko": "지금 출발하면 약속 시간에 늦을 게 뻔하다.",
+          "en": "If we leave now, we will obviously be late for the appointment.",
+          "km": "បើចេញដំណើរឥឡូវនេះ ច្បាស់ណាស់ថានឹងទៅយឺតពេលណាត់។"
+        },
+        {
+          "ko": "사실대로 말하면 부모님이 반대하실 게 뻔해요.",
+          "en": "If I tell the truth, my parents will obviously object.",
+          "km": "បើនិយាយការពិត ច្បាស់ណាស់ថាឪពុកម្តាយនឹងជំទាស់។"
+        }
+      ],
+      "related": [
+        "grammar.0431"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0518",
+      "pattern": "-듯(이) / -(으)ㄴ/는 듯이",
+      "level": 5,
+      "category": "comparison",
+      "explanation": {
+        "en": "As if, like, just as. Compares one action or state to another. -듯이 on a bare stem means 'just as'; -(으)ㄴ/는 듯이 means 'as though'.",
+        "km": "ដូចជា..., ហាក់ដូចជា...។ ប្រៀបធៀបសកម្មភាព ឬស្ថានភាពមួយទៅនឹងមួយទៀត។ -듯이 ភ្ជាប់នឹងឫសផ្ទាល់ មានន័យ 'ដូចដែល'; -(으)ㄴ/는 듯이 មានន័យ 'ហាក់ដូចជា'។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + 듯(이); verb stem + 는 듯이, done + (으)ㄴ 듯이; adjective stem + (으)ㄴ 듯이.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + 듯(이); ឫសកិរិយាស័ព្ទ + 는 듯이, ធ្វើរួច + (으)ㄴ 듯이; ឫសគុណនាម + (으)ㄴ 듯이។"
+      },
+      "examples": [
+        {
+          "ko": "사람마다 얼굴이 다르듯이 생각도 서로 다르다.",
+          "en": "Just as every person's face is different, their thoughts differ too.",
+          "km": "ដូចដែលមនុស្សម្នាក់ៗមានមុខខុសគ្នា គំនិតក៏ខុសគ្នាដែរ។"
+        },
+        {
+          "ko": "그는 아무 일도 없었다는 듯이 웃으며 들어왔다.",
+          "en": "He came in smiling as if nothing had happened.",
+          "km": "គាត់ដើរចូលមកទាំងញញឹម ហាក់ដូចជាគ្មានរឿងអ្វីកើតឡើង។"
+        }
+      ],
+      "related": [
+        "grammar.0454"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0519",
+      "pattern": "-다 못해",
+      "level": 5,
+      "category": "connective",
+      "explanation": {
+        "en": "Unable to go on ...ing; so ... that it goes beyond. With a verb: could no longer bear to do it. With an adjective: the degree is past the limit.",
+        "km": "ទ្រាំ...លែងបាន; ...ហួសកម្រិតរហូតដល់...។ ជាមួយកិរិយាស័ព្ទ: មិនអាចបន្តធ្វើបានទៀត។ ជាមួយគុណនាម: កម្រិតហួសព្រំដែន។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + 다 못해. No tense marker before it.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + 다 못해។ គ្មានសញ្ញាកាលនៅពីមុខទេ។"
+      },
+      "examples": [
+        {
+          "ko": "아이의 울음소리를 참다 못해 이웃집 문을 두드렸다.",
+          "en": "Unable to stand the child's crying any longer, I knocked on the neighbour's door.",
+          "km": "ទ្រាំនឹងសំឡេងយំរបស់ក្មេងលែងបាន ខ្ញុំក៏ទៅគោះទ្វារផ្ទះអ្នកជិតខាង។"
+        },
+        {
+          "ko": "겨울 바람이 차갑다 못해 아플 정도였다.",
+          "en": "The winter wind was so cold that it actually hurt.",
+          "km": "ខ្យល់រដូវរងាត្រជាក់ហួស រហូតដល់ឈឺ។"
+        }
+      ],
+      "related": [
+        "grammar.0520"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0520",
+      "pattern": "-(으)ㄴ 나머지",
+      "level": 5,
+      "category": "cause",
+      "explanation": {
+        "en": "As a result of too much..., so ... that. An excessive state or action leads to an (often unwanted) result.",
+        "km": "ដោយសារតែ...ខ្លាំងពេក ទើប...។ ស្ថានភាព ឬសកម្មភាពហួសហេតុ នាំឱ្យមានលទ្ធផល (ច្រើនជាលទ្ធផលមិនចង់បាន)។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + (으)ㄴ 나머지.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + (으)ㄴ 나머지។"
+      },
+      "examples": [
+        {
+          "ko": "너무 긴장한 나머지 준비한 말을 다 잊어버렸다.",
+          "en": "I was so nervous that I forgot everything I had prepared to say.",
+          "km": "ដោយសារភ័យខ្លាំងពេក ខ្ញុំភ្លេចអស់នូវពាក្យដែលបានរៀបចំ។"
+        },
+        {
+          "ko": "기쁜 나머지 눈물을 흘리고 말았다.",
+          "en": "I was so happy that I ended up in tears.",
+          "km": "ដោយសារសប្បាយចិត្តខ្លាំងពេក ខ្ញុំក៏ស្រក់ទឹកភ្នែក។"
+        }
+      ],
+      "related": [
+        "grammar.0434",
+        "grammar.0519"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0521",
+      "pattern": "-는 통에",
+      "level": 5,
+      "category": "cause",
+      "explanation": {
+        "en": "Because of (a noisy, chaotic or hectic situation). The cause is disruptive and the result is bad.",
+        "km": "ដោយសារតែ (ស្ថានភាពអ៊ូអរ ច្របូកច្របល់ ឬប្រញាប់ប្រញាល់)។ មូលហេតុរំខាន ហើយលទ្ធផលមិនល្អ។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 통에. Also noun + 통에 (난리 통에).",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 통에។ ក៏មាន នាម + 통에 (난리 통에)។"
+      },
+      "examples": [
+        {
+          "ko": "옆집에서 밤새 떠드는 통에 한숨도 못 잤다.",
+          "en": "Because the neighbours were noisy all night, I could not sleep a wink.",
+          "km": "ដោយសារអ្នកជិតខាងនិយាយឡូឡាពេញមួយយប់ ខ្ញុំគេងមិនបានសូម្បីតែបន្តិច។"
+        },
+        {
+          "ko": "아이들이 뛰어다니는 통에 정신이 하나도 없었다.",
+          "en": "With the children running around, I could not think straight.",
+          "km": "ដោយសារក្មេងៗរត់ទៅរត់មក ខ្ញុំវិលមុខអស់។"
+        }
+      ],
+      "related": [
+        "grammar.0421"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0522",
+      "pattern": "N(으)로 말미암아",
+      "level": 5,
+      "category": "cause",
+      "explanation": {
+        "en": "Owing to, on account of. A formal, written way to give the cause of a result, similar to N(으)로 인해.",
+        "km": "ដោយសារតែ, បណ្តាលមកពី។ ជារបៀបផ្លូវការ និងសរសេរ ដើម្បីបង្ហាញមូលហេតុនៃលទ្ធផល ស្រដៀងនឹង N(으)로 인해។"
+      },
+      "formation": {
+        "en": "Noun + (으)로 말미암아. After a clause: -(으)ㅁ으로 말미암아.",
+        "km": "នាម + (으)로 말미암아។ បន្ទាប់ពីឃ្លា: -(으)ㅁ으로 말미암아។"
+      },
+      "examples": [
+        {
+          "ko": "오랜 가뭄으로 말미암아 농작물 피해가 크게 늘었다.",
+          "en": "Owing to the long drought, crop damage increased greatly.",
+          "km": "ដោយសារគ្រោះរាំងស្ងួតយូរ ការខូចខាតដំណាំបានកើនឡើងយ៉ាងខ្លាំង។"
+        },
+        {
+          "ko": "한 사람의 부주의로 말미암아 큰 사고가 일어났다.",
+          "en": "A serious accident occurred on account of one person's carelessness.",
+          "km": "គ្រោះថ្នាក់ធំមួយបានកើតឡើង ដោយសារការធ្វេសប្រហែសរបស់មនុស្សម្នាក់។"
+        }
+      ],
+      "related": [
+        "grammar.0314"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0523",
+      "pattern": "-기에 망정이지",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "It is a good thing that..., otherwise.... Relief that something bad was avoided thanks to the first clause. The second clause usually ends in -(으)ㄹ 뻔했다 or -았/었을 것이다.",
+        "km": "សំណាងល្អដែល... បើមិនដូច្នោះទេ...។ បង្ហាញការធូរចិត្តដែលបានជៀសផុតរឿងអាក្រក់ ដោយសារឃ្លាទីមួយ។ ឃ្លាទីពីរជាធម្មតាបញ្ចប់ដោយ -(으)ㄹ 뻔했다 ឬ -았/었을 것이다។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + 기에 망정이지; past -았/었기에 망정이지; noun + (이)기에 망정이지. Also -(으)니(까) 망정이지.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + 기에 망정이지; អតីតកាល -았/었기에 망정이지; នាម + (이)기에 망정이지។ ក៏មាន -(으)니(까) 망정이지។"
+      },
+      "examples": [
+        {
+          "ko": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했다.",
+          "en": "Good thing I brought an umbrella, or I would have been soaked.",
+          "km": "សំណាងល្អដែលខ្ញុំបានយកឆ័ត្រមក បើមិនដូច្នោះទេ ខ្ញុំស្ទើរតែទទឹកភ្លៀងអស់។"
+        },
+        {
+          "ko": "일찍 출발했기에 망정이지 비행기를 놓쳤을 것이다.",
+          "en": "It is lucky we left early; otherwise we would have missed the plane.",
+          "km": "សំណាងល្អដែលចេញដំណើរពីព្រលឹម បើមិនដូច្នោះទេ ប្រហែលជាខកយន្តហោះហើយ។"
+        }
+      ],
+      "related": [
+        "grammar.0425"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0524",
+      "pattern": "-(으)ㄹ 지경이다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "To be at the point of, to be so ... that one could almost. Shows that a state has reached an extreme.",
+        "km": "ដល់កម្រិតដែលស្ទើរតែ...។ បង្ហាញថាស្ថានភាពមួយបានឈានដល់កម្រិតធ្ងន់ធ្ងរបំផុត។"
+      },
+      "formation": {
+        "en": "Verb stem + (으)ㄹ 지경이다. Also -(으)ㄹ 지경에 이르다 (to reach the point of).",
+        "km": "ឫសកិរិយាស័ព្ទ + (으)ㄹ 지경이다។ ក៏មាន -(으)ㄹ 지경에 이르다 (ឈានដល់កម្រិត)។"
+      },
+      "examples": [
+        {
+          "ko": "하루 종일 서서 일했더니 다리가 아파서 쓰러질 지경이다.",
+          "en": "After working on my feet all day, my legs hurt so much I could collapse.",
+          "km": "ឈរធ្វើការពេញមួយថ្ងៃ ឈឺជើងរហូតដល់ស្ទើរតែដួល។"
+        },
+        {
+          "ko": "너무 바빠서 밥 먹을 시간도 없을 지경이에요.",
+          "en": "I am so busy that I hardly even have time to eat.",
+          "km": "ខ្ញុំរវល់ខ្លាំងណាស់ រហូតដល់ស្ទើរតែគ្មានពេលញ៉ាំបាយ។"
+        }
+      ],
+      "related": [
+        "grammar.0440"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0525",
+      "pattern": "-(으)ㄴ/는 바",
+      "level": 5,
+      "category": "modifier",
+      "explanation": {
+        "en": "What, that which. A formal noun meaning 'the thing that', used in reports, speeches and official writing. As a connective (-(으)ㄴ 바) it introduces background before the main point.",
+        "km": "អ្វីដែល..., ដូចដែល...។ ជានាមផ្លូវការមានន័យថា 'រឿងដែល' ប្រើក្នុងរបាយការណ៍ សុន្ទរកថា និងឯកសារផ្លូវការ។ ជាពាក្យភ្ជាប់ (-(으)ㄴ 바) វាណែនាំផ្ទៃខាងក្រោយមុនចំណុចសំខាន់។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 바 (present), + (으)ㄴ 바 (past), + (으)ㄹ 바 (future). Set phrases: 아는 바와 같이, 어찌할 바를 모르다.",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 바 (បច្ចុប្បន្ន), + (으)ㄴ 바 (អតីតកាល), + (으)ㄹ 바 (អនាគត)។ ឃ្លាថេរ: 아는 바와 같이, 어찌할 바를 모르다។"
+      },
+      "examples": [
+        {
+          "ko": "조사한 바에 따르면 응답자의 절반 이상이 그 제도에 찬성했다.",
+          "en": "According to what was surveyed, more than half of the respondents supported the system.",
+          "km": "យោងតាមអ្វីដែលបានស្ទង់មតិ អ្នកឆ្លើយជាងពាក់កណ្តាលបានគាំទ្រប្រព័ន្ធនោះ។"
+        },
+        {
+          "ko": "갑작스러운 질문에 어찌할 바를 몰랐다.",
+          "en": "At the sudden question I did not know what to do.",
+          "km": "ពេលត្រូវគេសួរភ្លាមៗ ខ្ញុំមិនដឹងថាត្រូវធ្វើយ៉ាងណាទេ។"
+        }
+      ],
+      "related": [
+        "grammar.0311"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0526",
+      "pattern": "-(으)ㄹ 나위(가) 없다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "There is no room to..., it could not be more.... 더할 나위 없이 means 'perfectly, as ... as can be'. 말할 나위도 없다 means 'it goes without saying'.",
+        "km": "គ្មានអ្វីត្រូវ...ទៀតទេ។ 더할 나위 없이 មានន័យថា 'ល្អឥតខ្ចោះ, បំផុត'។ 말할 나위도 없다 មានន័យថា 'មិនបាច់និយាយក៏ដឹង'។"
+      },
+      "formation": {
+        "en": "Verb stem + (으)ㄹ 나위(가/도) 없다. Mostly with 더하다, 말하다, 의심하다.",
+        "km": "ឫសកិរិយាស័ព្ទ + (으)ㄹ 나위(가/도) 없다។ ភាគច្រើនប្រើជាមួយ 더하다, 말하다, 의심하다។"
+      },
+      "examples": [
+        {
+          "ko": "날씨도 좋고 경치도 아름다워서 더할 나위 없이 행복했다.",
+          "en": "The weather was fine and the scenery beautiful, so I could not have been happier.",
+          "km": "អាកាសធាតុល្អ ទេសភាពក៏ស្អាត ដូច្នេះខ្ញុំសប្បាយចិត្តបំផុតគ្មានអ្វីប្រៀបបាន។"
+        },
+        {
+          "ko": "건강이 무엇보다 중요하다는 것은 말할 나위도 없다.",
+          "en": "It goes without saying that health matters more than anything.",
+          "km": "មិនបាច់និយាយក៏ដឹងថា សុខភាពសំខាន់ជាងអ្វីៗទាំងអស់។"
+        }
+      ],
+      "related": [
+        "grammar.0528"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0527",
+      "pattern": "-기 나름이다 / N 나름이다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "It depends on (how one does it). The result is decided by the way the action is done or by the person.",
+        "km": "អាស្រ័យលើ (របៀបដែលធ្វើ)។ លទ្ធផលត្រូវបានកំណត់ដោយរបៀបធ្វើសកម្មភាព ឬដោយបុគ្គលនោះ។"
+      },
+      "formation": {
+        "en": "Verb stem + 기 나름이다; noun + 나름이다.",
+        "km": "ឫសកិរិយាស័ព្ទ + 기 나름이다; នាម + 나름이다។"
+      },
+      "examples": [
+        {
+          "ko": "같은 일도 생각하기 나름이다.",
+          "en": "Even the same matter depends on how you think about it.",
+          "km": "សូម្បីតែរឿងដដែល ក៏អាស្រ័យលើរបៀបគិតដែរ។"
+        },
+        {
+          "ko": "성공과 실패는 자기가 노력하기 나름입니다.",
+          "en": "Success and failure depend on how much effort you make.",
+          "km": "ជោគជ័យ និងបរាជ័យ អាស្រ័យលើការខិតខំរបស់ខ្លួន។"
+        }
+      ],
+      "related": [
+        "grammar.0537"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0528",
+      "pattern": "-(으)ㄹ 여지가 없다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "There is no room for, it is beyond. Says something is so clear or fixed that the action is impossible. 의심할 여지가 없다 = beyond doubt.",
+        "km": "គ្មានចន្លោះសម្រាប់..., មិនអាច...បានឡើយ។ និយាយថារឿងមួយច្បាស់ ឬថេរខ្លាំង រហូតសកម្មភាពនោះមិនអាចធ្វើបាន។ 의심할 여지가 없다 = គ្មានអ្វីត្រូវសង្ស័យ។"
+      },
+      "formation": {
+        "en": "Verb stem + (으)ㄹ 여지가 없다. Positive: -(으)ㄹ 여지가 있다 (there is room to).",
+        "km": "ឫសកិរិយាស័ព្ទ + (으)ㄹ 여지가 없다។ ទម្រង់វិជ្ជមាន: -(으)ㄹ 여지가 있다 (នៅមានចន្លោះសម្រាប់)។"
+      },
+      "examples": [
+        {
+          "ko": "그가 범인이라는 것은 의심할 여지가 없다.",
+          "en": "There is no room for doubt that he is the culprit.",
+          "km": "គ្មានអ្វីត្រូវសង្ស័យទេថា គាត់ជាជនល្មើស។"
+        },
+        {
+          "ko": "이 계획은 아직 개선할 여지가 많이 있다.",
+          "en": "This plan still has plenty of room for improvement.",
+          "km": "ផែនការនេះនៅមានចន្លោះច្រើនសម្រាប់កែលម្អ។"
+        }
+      ],
+      "related": [
+        "grammar.0526",
+        "grammar.0433"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0529",
+      "pattern": "N은/는 물론(이고)",
+      "level": 5,
+      "category": "addition",
+      "explanation": {
+        "en": "Not to mention, as well as. The first noun is taken for granted; the second is added on top.",
+        "km": "មិនបាច់និយាយពី... សូម្បីតែ...ក៏...។ នាមទីមួយជារឿងជាក់ស្តែងស្រាប់; នាមទីពីរត្រូវបានបន្ថែមពីលើ។"
+      },
+      "formation": {
+        "en": "Noun + 은/는 물론(이고), usually followed by noun + 도/까지. After a clause: -는 것은 물론이고.",
+        "km": "នាម + 은/는 물론(이고) ជាធម្មតាបន្តដោយ នាម + 도/까지។ បន្ទាប់ពីឃ្លា: -는 것은 물론이고។"
+      },
+      "examples": [
+        {
+          "ko": "그 가수는 국내는 물론이고 해외에서도 인기가 많다.",
+          "en": "That singer is popular abroad as well as at home.",
+          "km": "តារាចម្រៀងនោះល្បីល្បាញ មិនត្រឹមតែក្នុងប្រទេសទេ សូម្បីតែនៅបរទេសក៏ដូចគ្នា។"
+        },
+        {
+          "ko": "그는 영어는 물론 중국어까지 유창하게 한다.",
+          "en": "He speaks fluent Chinese, not to mention English.",
+          "km": "គាត់និយាយភាសាចិនបានស្ទាត់ មិនបាច់និយាយពីភាសាអង់គ្លេសទេ។"
+        }
+      ],
+      "related": [
+        "grammar.0459"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0530",
+      "pattern": "N(이)야말로",
+      "level": 5,
+      "category": "particle",
+      "explanation": {
+        "en": "It is precisely N that..., N above all. Singles out a noun as the truest or best example.",
+        "km": "គឺ...នេះហើយដែល...។ ជ្រើសនាមមួយថាជាឧទាហរណ៍ពិត ឬល្អបំផុត។"
+      },
+      "formation": {
+        "en": "Noun ending in a consonant + 이야말로; noun ending in a vowel + 야말로.",
+        "km": "នាមបញ្ចប់ដោយព្យញ្ជនៈ + 이야말로; នាមបញ្ចប់ដោយស្រៈ + 야말로។"
+      },
+      "examples": [
+        {
+          "ko": "건강이야말로 무엇과도 바꿀 수 없는 재산이다.",
+          "en": "Health, above all, is a fortune that cannot be exchanged for anything.",
+          "km": "សុខភាពនេះហើយ ជាទ្រព្យសម្បត្តិដែលមិនអាចប្តូរនឹងអ្វីបានឡើយ។"
+        },
+        {
+          "ko": "지금이야말로 변화를 시작할 때입니다.",
+          "en": "Now is precisely the time to begin change.",
+          "km": "ឥឡូវនេះហើយ ជាពេលដែលត្រូវចាប់ផ្តើមផ្លាស់ប្តូរ។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0531",
+      "pattern": "N조차",
+      "level": 5,
+      "category": "particle",
+      "explanation": {
+        "en": "Even (not even). Points to the most basic or least expected thing, usually in a negative or unwelcome situation.",
+        "km": "សូម្បីតែ...ក៏ (មិន)។ ចង្អុលទៅរឿងមូលដ្ឋានបំផុត ឬមិននឹកស្មានបំផុត ជាធម្មតាក្នុងស្ថានភាពអវិជ្ជមាន។"
+      },
+      "formation": {
+        "en": "Noun + 조차. After a verb: -(으)ㄹ 수조차 없다, -는 것조차.",
+        "km": "នាម + 조차។ បន្ទាប់ពីកិរិយាស័ព្ទ: -(으)ㄹ 수조차 없다, -는 것조차។"
+      },
+      "examples": [
+        {
+          "ko": "너무 바빠서 물 마실 시간조차 없었다.",
+          "en": "I was so busy that I did not even have time to drink water.",
+          "km": "ខ្ញុំរវល់ខ្លាំងណាស់ សូម្បីតែពេលផឹកទឹកក៏គ្មាន។"
+        },
+        {
+          "ko": "그는 가족에게조차 그 사실을 알리지 않았다.",
+          "en": "He did not tell even his family about it.",
+          "km": "គាត់មិនបានប្រាប់រឿងនោះ សូម្បីតែដល់គ្រួសារ។"
+        }
+      ],
+      "related": [
+        "grammar.0532"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0532",
+      "pattern": "N마저",
+      "level": 5,
+      "category": "particle",
+      "explanation": {
+        "en": "Even, as well (the last one left). The final remaining thing is also included, usually something unwelcome.",
+        "km": "សូម្បីតែ...ក៏ (ជាចុងក្រោយ)។ របស់ដែលនៅសល់ចុងក្រោយក៏ត្រូវរាប់បញ្ចូលដែរ ជាធម្មតាជារឿងមិនចង់បាន។"
+      },
+      "formation": {
+        "en": "Noun + 마저.",
+        "km": "នាម + 마저។"
+      },
+      "examples": [
+        {
+          "ko": "믿었던 친구마저 내 곁을 떠났다.",
+          "en": "Even the friend I trusted left my side.",
+          "km": "សូម្បីតែមិត្តដែលខ្ញុំទុកចិត្ត ក៏ចាកចេញពីខ្ញុំដែរ។"
+        },
+        {
+          "ko": "날씨도 추운데 바람마저 세게 불었다.",
+          "en": "It was cold, and on top of that even the wind blew hard.",
+          "km": "អាកាសធាតុត្រជាក់ហើយ សូម្បីតែខ្យល់ក៏បក់ខ្លាំងទៀត។"
+        }
+      ],
+      "related": [
+        "grammar.0531"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0533",
+      "pattern": "N은/는커녕 / -기는커녕",
+      "level": 5,
+      "category": "particle",
+      "explanation": {
+        "en": "Far from, let alone. Rejects the first thing completely and says that even something easier or lesser is not true.",
+        "km": "កុំថាឡើយ..., មិនត្រឹមតែមិន... ថែមទាំង...។ បដិសេធរឿងទីមួយទាំងស្រុង ហើយនិយាយថា សូម្បីតែរឿងងាយជាង ឬតូចជាងក៏មិនពិតដែរ។"
+      },
+      "formation": {
+        "en": "Noun + 은/는커녕; verb or adjective stem + 기는커녕. Written with no space. Often followed by N도/조차 + negative.",
+        "km": "នាម + 은/는커녕; ឫសកិរិយាស័ព្ទ ឬគុណនាម + 기는커녕។ សរសេរជាប់គ្នា។ ច្រើនបន្តដោយ N도/조차 + បដិសេធ។"
+      },
+      "examples": [
+        {
+          "ko": "저축은커녕 생활비도 부족하다.",
+          "en": "Far from saving, I do not even have enough for living costs.",
+          "km": "កុំថាឡើយសន្សំប្រាក់ សូម្បីតែថ្លៃរស់នៅក៏មិនគ្រប់ផង។"
+        },
+        {
+          "ko": "그는 사과하기는커녕 오히려 화를 냈다.",
+          "en": "Far from apologising, he got angry instead.",
+          "km": "គាត់មិនត្រឹមតែមិនសុំទោសទេ ថែមទាំងខឹងវិញទៀត។"
+        }
+      ],
+      "related": [
+        "grammar.0531"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0534",
+      "pattern": "N(이)나마",
+      "level": 5,
+      "category": "particle",
+      "explanation": {
+        "en": "Even if only, at least. The thing is not enough or not ideal, but it is accepted as better than nothing.",
+        "km": "ទោះបីគ្រាន់តែ...ក៏ដោយ, យ៉ាងហោចណាស់។ របស់នោះមិនគ្រប់គ្រាន់ ឬមិនល្អឥតខ្ចោះ ប៉ុន្តែទទួលយកថាប្រសើរជាងគ្មាន។"
+      },
+      "formation": {
+        "en": "Noun ending in a consonant + 이나마; noun ending in a vowel + 나마. Also after adverbs and particles: 잠시나마, 조금이나마, 전화로나마.",
+        "km": "នាមបញ្ចប់ដោយព្យញ្ជនៈ + 이나마; នាមបញ្ចប់ដោយស្រៈ + 나마។ ក៏ប្រើបន្ទាប់ពីគុណកិរិយា និងនិបាត: 잠시나마, 조금이나마, 전화로나마។"
+      },
+      "examples": [
+        {
+          "ko": "작은 도움이나마 드릴 수 있어서 기쁩니다.",
+          "en": "I am glad I could give you at least a little help.",
+          "km": "ខ្ញុំរីករាយដែលអាចជួយបាន ទោះបីគ្រាន់តែជាជំនួយតូចក៏ដោយ។"
+        },
+        {
+          "ko": "음악을 들으며 잠시나마 걱정을 잊을 수 있었다.",
+          "en": "Listening to music, I could forget my worries, if only for a moment.",
+          "km": "ពេលស្តាប់តន្ត្រី ខ្ញុំអាចភ្លេចកង្វល់បាន ទោះបីគ្រាន់តែមួយភ្លែតក៏ដោយ។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0535",
+      "pattern": "N을/를 비롯해(서)",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "Including, starting with. Names the main example first and then covers the rest of the group.",
+        "km": "រួមទាំង..., ចាប់ពី...ជាដើម។ លើកឧទាហរណ៍សំខាន់ជាមុន រួចគ្របដណ្តប់សមាជិកដទៃទៀតនៃក្រុម។"
+      },
+      "formation": {
+        "en": "Noun + 을/를 비롯해(서) / 비롯하여; before a noun: N을/를 비롯한 N.",
+        "km": "នាម + 을/를 비롯해(서) / 비롯하여; នៅមុខនាម: N을/를 비롯한 N។"
+      },
+      "examples": [
+        {
+          "ko": "서울을 비롯해서 전국 대부분 지역에 비가 내리겠습니다.",
+          "en": "It will rain in most parts of the country, including Seoul.",
+          "km": "នឹងមានភ្លៀងធ្លាក់នៅតំបន់ភាគច្រើនទូទាំងប្រទេស រួមទាំងទីក្រុងសេអ៊ូល។"
+        },
+        {
+          "ko": "회의에는 사장을 비롯한 임원들이 모두 참석했다.",
+          "en": "All the executives, starting with the president, attended the meeting.",
+          "km": "ថ្នាក់ដឹកនាំទាំងអស់ រួមទាំងប្រធានក្រុមហ៊ុន បានចូលរួមកិច្ចប្រជុំ។"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0536",
+      "pattern": "N에 불과하다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "To be no more than, to be merely. Says that an amount or status is small or less important than it seems.",
+        "km": "គ្រាន់តែជា...ប៉ុណ្ណោះ, មិនលើសពី...។ និយាយថាចំនួន ឬឋានៈ តូច ឬមិនសំខាន់ដូចដែលមើលទៅ។"
+      },
+      "formation": {
+        "en": "Noun + 에 불과하다. After a clause: -(으)ㄴ/는 것에 불과하다.",
+        "km": "នាម + 에 불과하다។ បន្ទាប់ពីឃ្លា: -(으)ㄴ/는 것에 불과하다។"
+      },
+      "examples": [
+        {
+          "ko": "이번 조사에 참여한 사람은 전체의 10%에 불과했다.",
+          "en": "Those who took part in this survey were no more than 10% of the total.",
+          "km": "អ្នកចូលរួមក្នុងការស្ទង់មតិនេះ មានត្រឹមតែ ១០% នៃចំនួនសរុបប៉ុណ្ណោះ។"
+        },
+        {
+          "ko": "그것은 하나의 예에 불과합니다.",
+          "en": "That is merely one example.",
+          "km": "នោះគ្រាន់តែជាឧទាហរណ៍មួយប៉ុណ្ណោះ។"
+        }
+      ],
+      "related": [
+        "grammar.0410"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0537",
+      "pattern": "N에 달려 있다",
+      "level": 5,
+      "category": "expression",
+      "explanation": {
+        "en": "To depend on, to be up to. The outcome is decided by the noun or by the question before it.",
+        "km": "អាស្រ័យលើ..., ស្ថិតនៅលើ...។ លទ្ធផលត្រូវបានកំណត់ដោយនាម ឬសំណួរដែលនៅពីមុខ។"
+      },
+      "formation": {
+        "en": "Noun + 에 달려 있다; -느냐에 달려 있다; -는지에 달려 있다.",
+        "km": "នាម + 에 달려 있다; -느냐에 달려 있다; -는지에 달려 있다។"
+      },
+      "examples": [
+        {
+          "ko": "이 일의 성공은 여러분의 협조에 달려 있습니다.",
+          "en": "The success of this work depends on your cooperation.",
+          "km": "ជោគជ័យនៃការងារនេះ អាស្រ័យលើកិច្ចសហការរបស់អ្នកទាំងអស់គ្នា។"
+        },
+        {
+          "ko": "행복은 무엇을 가졌느냐가 아니라 어떻게 생각하느냐에 달려 있다.",
+          "en": "Happiness depends not on what you have but on how you think.",
+          "km": "សុភមង្គលមិនអាស្រ័យលើអ្វីដែលមានទេ ប៉ុន្តែអាស្រ័យលើរបៀបគិត។"
+        }
+      ],
+      "related": [
+        "grammar.0527"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0538",
+      "pattern": "-고도",
+      "level": 5,
+      "category": "concession",
+      "explanation": {
+        "en": "Even after doing, and yet. The second clause is surprising or contradictory given that the first action was done. Also joins two contrasting qualities (길고도 짧은).",
+        "km": "ទោះបីបាន...ហើយ ក៏នៅតែ...។ ឃ្លាទីពីរគួរឱ្យភ្ញាក់ផ្អើល ឬផ្ទុយគ្នា ទោះសកម្មភាពទីមួយបានធ្វើរួច។ ក៏ភ្ជាប់គុណលក្ខណៈផ្ទុយគ្នាពីរដែរ (길고도 짧은)។"
+      },
+      "formation": {
+        "en": "Verb or adjective stem + 고도. No tense marker before it.",
+        "km": "ឫសកិរិយាស័ព្ទ ឬគុណនាម + 고도។ គ្មានសញ្ញាកាលនៅពីមុខទេ។"
+      },
+      "examples": [
+        {
+          "ko": "그는 그 소식을 듣고도 아무 말도 하지 않았다.",
+          "en": "Even after hearing the news, he said nothing.",
+          "km": "ទោះបីបានឮដំណឹងនោះហើយ គាត់ក៏មិននិយាយអ្វីសោះ។"
+        },
+        {
+          "ko": "밥을 두 그릇이나 먹고도 배가 고프다고 한다.",
+          "en": "Even after eating two whole bowls of rice, he says he is hungry.",
+          "km": "ទោះបីញ៉ាំបាយដល់ទៅពីរចានហើយ គាត់នៅតែថាឃ្លាន។"
+        }
+      ],
+      "related": [
+        "grammar.0464"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0539",
+      "pattern": "-(으)ㄴ/는 한편",
+      "level": 5,
+      "category": "connective",
+      "explanation": {
+        "en": "While, at the same time, on the other hand. Two actions or sides go on together; common in formal reports.",
+        "km": "ខណៈដែល... ក៏...ដំណាលគ្នា; ម្យ៉ាងវិញទៀត។ សកម្មភាព ឬទិដ្ឋភាពពីរដំណើរការជាមួយគ្នា; ប្រើញឹកញាប់ក្នុងរបាយការណ៍ផ្លូវការ។"
+      },
+      "formation": {
+        "en": "Verb stem + 는 한편; adjective stem + (으)ㄴ 한편. Also sentence-initial 한편 (meanwhile).",
+        "km": "ឫសកិរិយាស័ព្ទ + 는 한편; ឫសគុណនាម + (으)ㄴ 한편។ ក៏មាន 한편 នៅដើមប្រយោគ (ក្នុងពេលជាមួយគ្នានោះ)។"
+      },
+      "examples": [
+        {
+          "ko": "정부는 일자리를 늘리는 한편 물가 안정에도 힘쓰고 있다.",
+          "en": "The government is increasing jobs while also working to stabilise prices.",
+          "km": "រដ្ឋាភិបាលកំពុងបង្កើនការងារ ខណៈដែលខិតខំរក្សាស្ថិរភាពតម្លៃផងដែរ។"
+        },
+        {
+          "ko": "그는 회사에 다니는 한편 밤에는 대학원에서 공부한다.",
+          "en": "He works at a company and, at the same time, studies at graduate school at night.",
+          "km": "គាត់ធ្វើការនៅក្រុមហ៊ុន ហើយដំណាលគ្នានោះ ពេលយប់រៀននៅថ្នាក់ក្រោយឧត្តម។"
+        }
+      ],
+      "related": [
+        "grammar.0419",
+        "grammar.0502"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "grammar.0540",
+      "pattern": "-다(가)는",
+      "level": 5,
+      "category": "condition",
+      "explanation": {
+        "en": "If you keep ...ing (something bad will happen). A warning: continuing the present action will lead to a bad result.",
+        "km": "បើនៅតែបន្ត... (នឹងមានរឿងអាក្រក់កើតឡើង)។ ជាការព្រមាន: ការបន្តសកម្មភាពបច្ចុប្បន្ននឹងនាំទៅរកលទ្ធផលអាក្រក់។"
+      },
+      "formation": {
+        "en": "Verb stem + 다가는 / 다간. Past: -았/었다가는 (if you were to do it even once).",
+        "km": "ឫសកិរិយាស័ព្ទ + 다가는 / 다간។ អតីតកាល: -았/었다가는 (បើធ្វើសូម្បីតែម្តង)។"
+      },
+      "examples": [
+        {
+          "ko": "그렇게 매일 야근을 하다가는 건강을 해칠 거예요.",
+          "en": "If you keep working late every day like that, you will ruin your health.",
+          "km": "បើនៅតែធ្វើការថែមម៉ោងរាល់ថ្ងៃបែបនេះ អ្នកនឹងខូចសុខភាព។"
+        },
+        {
+          "ko": "이렇게 돈을 쓰다가는 월말에 한 푼도 남지 않겠다.",
+          "en": "If I keep spending like this, I will not have a penny left at the end of the month.",
+          "km": "បើនៅតែចាយលុយបែបនេះ ដល់ចុងខែនឹងមិនសល់មួយរៀលទេ។"
+        }
+      ],
+      "related": [
+        "grammar.0313",
+        "grammar.0503"
+      ],
+      "review": "pending"
+    }
+  ]
+}
