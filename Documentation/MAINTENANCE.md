@@ -22,7 +22,7 @@ Pipeline and rules: `Tools/topik-corpus/README.md`, ADR-010.
 
 ## Adding grammar or authored questions
 
-Append to `grammar/level4.json` / `questions/authored-level4.json` (format: `CONTENT_FORMAT.md`), bump the version, lint, test.
+Append to `grammar/level4.json` / `questions/authored-level4.json` (format: `CONTENT_FORMAT.md`), bump the version, lint, test. Levels 5 and 6 use `grammar/level5.json`, `grammar/level6.json` and the matching `questions/authored-level*.json`; how those patterns are chosen: ADR-015.
 
 ## Adding listening questions
 

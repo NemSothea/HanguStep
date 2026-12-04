@@ -2,11 +2,11 @@
   "credits" : [
     "Wiktionary (meaning); HanguStep (examples, Khmer) · CC BY-SA 4.0"
   ],
-  "grammarCount" : 140,
+  "grammarCount" : 180,
   "license" : "CC BY 4.0",
-  "pendingReview" : 5700,
-  "questionCount" : 3830,
+  "pendingReview" : 5820,
+  "questionCount" : 3910,
   "sourceName" : "HanguStep content library",
-  "version" : 8,
+  "version" : 9,
   "vocabularyCount" : 1730
 }

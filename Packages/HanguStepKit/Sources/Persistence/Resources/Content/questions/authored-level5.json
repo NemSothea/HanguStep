@@ -1,0 +1,1524 @@
+{
+  "questions": [
+    {
+      "id": "q.gf.0601",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "많은 사람들의 반대______ 정부는 그 정책을 그대로 추진했다.",
+      "options": [
+        "에도 불구하고",
+        "로 말미암아",
+        "를 비롯해서",
+        "에 달려 있어서"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "There was opposition, yet the policy went ahead: a result against expectation needs 에도 불구하고 (despite). 로 말미암아 would make the opposition the cause.",
+        "km": "មានការជំទាស់ ប៉ុន្តែគោលនយោបាយនៅតែបន្ត: លទ្ធផលផ្ទុយពីការរំពឹង ត្រូវប្រើ 에도 불구하고 (ទោះបីជា)។ 로 말미암아 នឹងធ្វើឱ្យការជំទាស់ក្លាយជាមូលហេតុ។"
+      },
+      "grammar": "grammar.0501",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0602",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그는 몸이 아팠______ 끝까지 경기를 포기하지 않았다.",
+      "options": [
+        "기 때문에",
+        "음에도 불구하고",
+        "으므로",
+        "던 나머지"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Being ill and still not giving up is a contrast, so -았음에도 불구하고 fits. The other three give a reason, which does not match 'did not give up'.",
+        "km": "ឈឺ ប៉ុន្តែនៅតែមិនបោះបង់ គឺជាការផ្ទុយគ្នា ដូច្នេះ -았음에도 불구하고 ត្រឹមត្រូវ។ ជម្រើសបីផ្សេងទៀតបង្ហាញហេតុផល ដែលមិនស៊ីនឹង 'មិនបោះបង់'។"
+      },
+      "grammar": "grammar.0501",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0603",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "비가 내리______ 마라톤 대회가 예정대로 진행되었다.",
+      "options": [
+        "는 김에",
+        "느니",
+        "는 가운데",
+        "기 십상이라"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Rain is the background while the race went on, so -는 가운데 (amid) fits. -는 김에 means 'while you are at it', which needs the same person doing both actions.",
+        "km": "ភ្លៀងជាស្ថានភាពផ្ទៃខាងក្រោយ ខណៈការប្រកួតបន្ត ដូច្នេះ -는 가운데 (ក្នុងពេលដែល) ត្រឹមត្រូវ។ -는 김에 មានន័យ 'ឆ្លៀតពេលធ្វើ' ដែលត្រូវការមនុស្សដដែលធ្វើសកម្មភាពទាំងពីរ។"
+      },
+      "grammar": "grammar.0502",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0604",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "물가가 계속 오르______ 서민들의 생활은 더 어려워지고 있다.",
+      "options": [
+        "는 셈 치고",
+        "기는커녕",
+        "느니",
+        "는 가운데"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Prices keep rising, and in that situation life gets harder: -는 가운데. -기는커녕 would deny that prices are rising.",
+        "km": "តម្លៃទំនិញបន្តឡើង ហើយក្នុងស្ថានភាពនោះជីវិតកាន់តែលំបាក: -는 가운데។ -기는커녕 នឹងបដិសេធថាតម្លៃមិនឡើង។"
+      },
+      "grammar": "grammar.0502",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0605",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그렇게 서두르다가는 실수하______.",
+      "options": [
+        "기 십상이다",
+        "기 나름이다",
+        "기로 했다",
+        "는 셈 친다"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Hurrying makes a mistake very likely: -기 십상이다. -기 나름이다 means 'it depends on how you do it'.",
+        "km": "ការប្រញាប់ធ្វើឱ្យងាយនឹងមានកំហុស: -기 십상이다។ -기 나름이다 មានន័យ 'អាស្រ័យលើរបៀបធ្វើ'។"
+      },
+      "grammar": "grammar.0503",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0606",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "겨울 산은 날씨가 갑자기 변해서 길을 잃______.",
+      "options": [
+        "을 리가 없다",
+        "기 십상이다",
+        "을 따름이다",
+        "는 척한다"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Sudden weather changes make getting lost likely: 길을 잃기 십상이다. -을 리가 없다 says the opposite (it cannot happen).",
+        "km": "អាកាសធាតុប្រែប្រួលភ្លាមៗ ធ្វើឱ្យងាយវង្វេងផ្លូវ: 길을 잃기 십상이다។ -을 리가 없다 មានន័យផ្ទុយ (មិនអាចកើតឡើង)។"
+      },
+      "grammar": "grammar.0503",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0607",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이렇게 큰 상을 받게 되어 그저 기쁠 ______.",
+      "options": [
+        "리가 없습니다",
+        "뻔했습니다",
+        "따름입니다",
+        "겸 했습니다"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "그저 (simply) with a feeling calls for -(으)ㄹ 따름이다: 'I am simply happy'. -(으)ㄹ 리가 없다 would mean it cannot be so.",
+        "km": "그저 (គ្រាន់តែ) ជាមួយអារម្មណ៍ ត្រូវប្រើ -(으)ㄹ 따름이다: 'ខ្ញុំមានតែសេចក្តីរីករាយ'។ -(으)ㄹ 리가 없다 មានន័យថាមិនអាចទៅរួច។"
+      },
+      "grammar": "grammar.0504",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0608",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "저는 제가 본 대로 말씀드렸을 ______.",
+      "options": [
+        "법합니다",
+        "만합니다",
+        "지경입니다",
+        "따름입니다"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "'I merely said what I saw': -았/었을 따름이다 limits the action to just that. -(으)ㄹ 법하다 is a guess about plausibility.",
+        "km": "'ខ្ញុំគ្រាន់តែនិយាយតាមអ្វីដែលខ្ញុំឃើញ': -았/었을 따름이다 កំណត់សកម្មភាពត្រឹមប៉ុណ្ណោះ។ -(으)ㄹ 법하다 ជាការស្មានថាសមហេតុផល។"
+      },
+      "grammar": "grammar.0504",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0609",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "도시 생활을 좋아하는 사람이 있______ 시골 생활을 더 좋아하는 사람도 있다.",
+      "options": [
+        "는가 하면",
+        "는 통에",
+        "느니",
+        "기 십상이라"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Two contrasting groups of people are listed side by side: 있는가 하면 ... 도 있다. -는 통에 gives a disruptive cause.",
+        "km": "ក្រុមមនុស្សពីរដែលផ្ទុយគ្នាត្រូវបានរៀបរាប់ទន្ទឹមគ្នា: 있는가 하면 ... 도 있다។ -는 통에 បង្ហាញមូលហេតុដែលរំខាន។"
+      },
+      "grammar": "grammar.0505",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0610",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "어떤 날은 손님이 너무 많______ 어떤 날은 한 명도 없다.",
+      "options": [
+        "을 바에",
+        "은가 하면",
+        "기에 망정이지",
+        "은 이상"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "어떤 날은 ... 어떤 날은 contrasts two kinds of day, so 많은가 하면 fits (많다 is an adjective, so -(으)ㄴ가 하면).",
+        "km": "어떤 날은 ... 어떤 날은 ប្រៀបធៀបថ្ងៃពីរប្រភេទ ដូច្នេះ 많은가 하면 ត្រឹមត្រូវ (많다 ជាគុណនាម ដូច្នេះប្រើ -(으)ㄴ가 하면)។"
+      },
+      "grammar": "grammar.0505",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0611",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이 지역은 교통이 편리______ 주변 환경도 깨끗하다.",
+      "options": [
+        "하기는커녕",
+        "한들",
+        "할뿐더러",
+        "하느니"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Two good points are added together (도), so 편리할뿐더러 fits. -기는커녕 would deny that transport is convenient.",
+        "km": "ចំណុចល្អពីរត្រូវបានបូកបញ្ចូលគ្នា (도) ដូច្នេះ 편리할뿐더러 ត្រឹមត្រូវ។ -기는커녕 នឹងបដិសេធថាការធ្វើដំណើរមិនងាយស្រួល។"
+      },
+      "grammar": "grammar.0506",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0612",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그 약은 효과가 없______ 부작용까지 있다.",
+      "options": [
+        "기에 망정이지",
+        "을 바에야",
+        "는 셈 치고",
+        "을뿐더러"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "No effect, and on top of that side effects (까지): two bad points joined with -을뿐더러. -기에 망정이지 expresses relief, which does not fit.",
+        "km": "គ្មានប្រសិទ្ធភាព ហើយថែមទាំងមានផលរំខាន (까지): ចំណុចអាក្រក់ពីរភ្ជាប់ដោយ -을뿐더러។ -기에 망정이지 បង្ហាញការធូរចិត្ត ដែលមិនស៊ីនៅទីនេះ។"
+      },
+      "grammar": "grammar.0506",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0613",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그는 실력도 뛰어나______ 성격도 좋아서 동료들에게 인기가 많다.",
+      "options": [
+        "거니와",
+        "건만",
+        "느니",
+        "다 못해"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Skill and character are two good points of the same kind (도 ... 도), so -거니와 fits. -건만 needs a contrast.",
+        "km": "សមត្ថភាព និងចរិត ជាចំណុចល្អពីរប្រភេទដូចគ្នា (도 ... 도) ដូច្នេះ -거니와 ត្រឹមត្រូវ។ -건만 ត្រូវការការផ្ទុយគ្នា។"
+      },
+      "grammar": "grammar.0507",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0614",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "날씨도 춥______ 눈까지 내려서 행사를 취소하기로 했다.",
+      "options": [
+        "기는커녕",
+        "거니와",
+        "은들",
+        "을지라도"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Cold, and snow as well (까지): -거니와 adds a second reason. -을지라도 (even if) would not lead to cancelling.",
+        "km": "ត្រជាក់ ហើយថែមទាំងមានព្រិលធ្លាក់ (까지): -거니와 បន្ថែមហេតុផលទីពីរ។ -을지라도 (ទោះបីជា) មិននាំទៅរកការលុបចោលទេ។"
+      },
+      "grammar": "grammar.0507",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0615",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "일을 맡______ 끝까지 책임을 져야 합니다.",
+      "options": [
+        "은 나머지",
+        "느니",
+        "은 이상",
+        "기는커녕"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Having taken the job is a settled fact that creates a duty: 맡은 이상 ... -아/어야 하다. -은 나머지 needs an excessive state and an unintended result.",
+        "km": "ការទទួលការងាររួចហើយ ជាការពិតដែលបង្កើតកាតព្វកិច្ច: 맡은 이상 ... -아/어야 하다។ -은 나머지 ត្រូវការស្ថានភាពហួសហេតុ និងលទ្ធផលមិនបានគ្រោងទុក។"
+      },
+      "grammar": "grammar.0508",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0616",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "사실을 알게 ______ 더 이상 모른 척할 수는 없다.",
+      "options": [
+        "될지라도",
+        "되건만",
+        "되다 못해",
+        "된 이상"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Now that I know, I cannot pretend otherwise: 알게 된 이상. -될지라도 (even if) would make the second clause a concession, not a consequence.",
+        "km": "ដោយសារដឹងរួចហើយ មិនអាចធ្វើពុតជាមិនដឹងបានទៀតទេ: 알게 된 이상។ -될지라도 (ទោះបីជា) នឹងធ្វើឱ្យឃ្លាទីពីរជាការទទួលស្គាល់ មិនមែនជាលទ្ធផលទេ។"
+      },
+      "grammar": "grammar.0508",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0617",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "마음에 들지 않는 물건을 비싸게 ______ 차라리 안 사는 게 낫다.",
+      "options": [
+        "살 바에야",
+        "산 이상",
+        "사는 통에",
+        "산 나머지"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "차라리 ... 낫다 shows a choice between two options, the first one unwanted: 살 바에야. 산 이상 would mean the thing has already been bought.",
+        "km": "차라리 ... 낫다 បង្ហាញការជ្រើសរើសរវាងជម្រើសពីរ ដែលជម្រើសទីមួយមិនចង់បាន: 살 바에야។ 산 이상 មានន័យថាបានទិញរួចហើយ។"
+      },
+      "grammar": "grammar.0509",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0618",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "남에게 부탁______ 내가 직접 하는 편이 마음이 편하다.",
+      "options": [
+        "하는 가운데",
+        "할 바에는",
+        "했건만",
+        "하다 못해"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Asking others is the disliked option and doing it myself is preferred: 부탁할 바에는. 했건만 would mean I already asked.",
+        "km": "ការសុំឱ្យអ្នកដទៃជួយជាជម្រើសមិនពេញចិត្ត ហើយធ្វើដោយខ្លួនឯងប្រសើរជាង: 부탁할 바에는។ 했건만 មានន័យថាបានសុំរួចហើយ។"
+      },
+      "grammar": "grammar.0509",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0619",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "하기 싫은 일을 억지로 ______ 차라리 그만두는 게 낫다.",
+      "options": [
+        "하거니와",
+        "한 이상",
+        "하느니",
+        "하는가 하면"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "차라리 ... 낫다 marks a preference for the second option: 하느니. 한 이상 would oblige you to continue, the opposite meaning.",
+        "km": "차라리 ... 낫다 បង្ហាញការពេញចិត្តជម្រើសទីពីរ: 하느니។ 한 이상 នឹងតម្រូវឱ្យបន្ត ដែលមានន័យផ្ទុយ។"
+      },
+      "grammar": "grammar.0510",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0620",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "두 시간씩 줄을 서서 ______ 집에서 간단히 먹겠어요.",
+      "options": [
+        "기다린들",
+        "기다릴뿐더러",
+        "기다린 나머지",
+        "기다리느니"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Queuing for two hours is rejected in favour of eating at home: 기다리느니. 기다린 나머지 would mean the waiting already happened and caused something.",
+        "km": "ការឈរតម្រង់ជួរពីរម៉ោងត្រូវបានបដិសេធ ហើយជ្រើសរើសញ៉ាំនៅផ្ទះ: 기다리느니។ 기다린 나머지 មានន័យថាការរង់ចាំបានកើតឡើងរួច ហើយបង្កលទ្ធផលអ្វីមួយ។"
+      },
+      "grammar": "grammar.0510",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0621",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "아무리 좋은 계획을 ______ 실천하지 않으면 아무 의미가 없다.",
+      "options": [
+        "세운들",
+        "세우느니",
+        "세운 나머지",
+        "세우거니와"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "아무리 needs a concessive ending, and the plan makes no difference without action: 세운들. 세우느니 expresses preference between two options.",
+        "km": "아무리 ត្រូវការទម្រង់ទទួលស្គាល់ ហើយផែនការគ្មានប្រយោជន៍បើគ្មានការអនុវត្ត: 세운들។ 세우느니 បង្ហាញការជ្រើសរើសរវាងជម្រើសពីរ។"
+      },
+      "grammar": "grammar.0511",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0622",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이미 끝난 일을 다시 ______ 결과가 달라지겠어요?",
+      "options": [
+        "이야기한 이상",
+        "이야기한들",
+        "이야기하는 통에",
+        "이야기할뿐더러"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The rhetorical question 'would the result change?' follows -(으)ㄴ들: talking about it again is useless.",
+        "km": "សំណួរ 'តើលទ្ធផលនឹងប្រែប្រួលឬ?' ដែលមិនត្រូវការចម្លើយ មកបន្ទាប់ពី -(으)ㄴ들: និយាយម្តងទៀតក៏គ្មានប្រយោជន៍។"
+      },
+      "grammar": "grammar.0511",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0623",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "비록 실패______ 도전했다는 사실만으로도 의미가 있다.",
+      "options": [
+        "하느니",
+        "한 나머지",
+        "할지라도",
+        "하기 십상이라"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "비록 (even though) pairs with a concessive ending: 실패할지라도. 한 나머지 gives a cause, which does not fit 'it is still meaningful'.",
+        "km": "비록 (ទោះបីជា) ប្រើជាគូជាមួយទម្រង់ទទួលស្គាល់: 실패할지라도។ 한 나머지 បង្ហាញមូលហេតុ ដែលមិនស៊ីនឹង 'នៅតែមានអត្ថន័យ'។"
+      },
+      "grammar": "grammar.0512",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0624",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "아무리 친한 친구______ 지켜야 할 예의가 있다.",
+      "options": [
+        "야말로",
+        "조차",
+        "는커녕",
+        "일지라도"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "아무리 needs a concessive: 친구일지라도 (even if they are a close friend). The particles 야말로, 조차 and 는커녕 cannot follow 아무리.",
+        "km": "아무리 ត្រូវការទម្រង់ទទួលស្គាល់: 친구일지라도 (ទោះបីជាមិត្តជិតស្និទ្ធក៏ដោយ)។ និបាត 야말로, 조차 និង 는커녕 មិនអាចប្រើជាមួយ 아무리 បានទេ។"
+      },
+      "grammar": "grammar.0512",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0625",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "열심히 준비했______ 결과는 기대에 미치지 못했다.",
+      "options": [
+        "건만",
+        "거니와",
+        "기에 망정이지",
+        "다 못해"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Hard preparation but a disappointing result is a contrast: 준비했건만. -거니와 adds a similar fact, not an opposite one.",
+        "km": "រៀបចំយ៉ាងខ្លាំង ប៉ុន្តែលទ្ធផលគួរឱ្យខកចិត្ត គឺជាការផ្ទុយគ្នា: 준비했건만។ -거니와 បន្ថែមហេតុការណ៍ស្រដៀងគ្នា មិនមែនផ្ទុយគ្នាទេ។"
+      },
+      "grammar": "grammar.0513",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0626",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "나이는 마흔이 넘었______ 마음은 아직도 이십 대 같다.",
+      "options": [
+        "거니와",
+        "건만",
+        "기에 망정이지",
+        "을뿐더러"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Over forty in age, yet still twenty at heart: a contrast marked by -건만. -을뿐더러 and -거니와 add facts pointing the same way.",
+        "km": "អាយុជាងសែសិប ប៉ុន្តែចិត្តនៅតែដូចអាយុម្ភៃ: ការផ្ទុយគ្នាដែលសម្គាល់ដោយ -건만។ -을뿐더러 និង -거니와 បន្ថែមហេតុការណ៍ដែលមានទិសដៅដូចគ្នា។"
+      },
+      "grammar": "grammar.0513",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0627",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "운동하는 ______ 회사까지 걸어서 다니고 있어요.",
+      "options": [
+        "바에야",
+        "통에",
+        "셈 치고",
+        "나머지"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Walking to work is regarded as exercise: 운동하는 셈 치고. 통에 and 나머지 give causes of a bad result.",
+        "km": "ការដើរទៅធ្វើការត្រូវបានចាត់ទុកជាការហាត់ប្រាណ: 운동하는 셈 치고។ 통에 និង 나머지 បង្ហាញមូលហេតុនៃលទ្ធផលអាក្រក់។"
+      },
+      "grammar": "grammar.0514",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0628",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그 일은 처음부터 없었던 ______ 잊어버리기로 했다.",
+      "options": [
+        "이상",
+        "가운데",
+        "나머지",
+        "셈 치고"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Deciding to regard it as something that never happened: 없었던 셈 치고. 이상 would state a real fact that creates a duty.",
+        "km": "សម្រេចចិត្តចាត់ទុកថាជារឿងដែលមិនធ្លាប់កើតឡើង: 없었던 셈 치고។ 이상 នឹងបង្ហាញការពិតដែលបង្កើតកាតព្វកិច្ច។"
+      },
+      "grammar": "grammar.0514",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0629",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "동생은 덜렁대는 성격이라 물건을 잃어버리______.",
+      "options": [
+        "기 일쑤이다",
+        "기 나름이다",
+        "는 셈 친다",
+        "기로 했다"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A careless person loses things habitually: 잃어버리기 일쑤이다. -기로 했다 would mean they decided to lose things.",
+        "km": "មនុស្សធ្វេសប្រហែសច្រើនតែបាត់របស់: 잃어버리기 일쑤이다។ -기로 했다 មានន័យថាបានសម្រេចចិត្តធ្វើឱ្យបាត់របស់។"
+      },
+      "grammar": "grammar.0515",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0630",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "처음 요리를 배울 때는 음식을 태우______.",
+      "options": [
+        "기로 했다",
+        "기 일쑤였다",
+        "려던 참이었다",
+        "는 척했다"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A repeated bad result while learning: 태우기 일쑤였다 (kept burning the food). -려던 참이었다 means 'was just about to'.",
+        "km": "លទ្ធផលអាក្រក់ដែលកើតឡើងម្តងហើយម្តងទៀតពេលកំពុងរៀន: 태우기 일쑤였다 (ច្រើនតែធ្វើឱ្យម្ហូបខ្លោច)។ -려던 참이었다 មានន័យ 'ហៀបនឹង'។"
+      },
+      "grammar": "grammar.0515",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0631",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그렇게 오래 기다렸으면 화가 ______ 그는 웃으며 괜찮다고 했다.",
+      "options": [
+        "날 바에야",
+        "난 이상",
+        "날 법한데",
+        "나느니"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Anyone would expect anger after such a wait, yet he smiled: 화가 날 법한데 (one would expect ... but).",
+        "km": "អ្នកណាក៏រំពឹងថានឹងខឹងបន្ទាប់ពីរង់ចាំយូរបែបនោះ ប៉ុន្តែគាត់ញញឹម: 화가 날 법한데 (គួរតែ... ប៉ុន្តែ)។"
+      },
+      "grammar": "grammar.0516",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0632",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이 소설은 누구나 한 번쯤 겪었을 ______ 이야기를 담고 있다.",
+      "options": [
+        "따름인",
+        "지경인",
+        "바에야",
+        "법한"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "A story that anyone might plausibly have experienced: 겪었을 법한 이야기. 따름 limits ('only'), and 지경 marks an extreme state.",
+        "km": "រឿងដែលអ្នកណាក៏ទំនងជាធ្លាប់ជួប: 겪었을 법한 이야기។ 따름 មានន័យកំណត់ ('គ្រាន់តែ') ហើយ 지경 បង្ហាញស្ថានភាពធ្ងន់ធ្ងរ។"
+      },
+      "grammar": "grammar.0516",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0633",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "공부를 하나도 안 했으니 시험에 떨어질 게 ______.",
+      "options": [
+        "뻔하다",
+        "나름이다",
+        "일쑤이다",
+        "따름이다"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "No study at all makes failing an obvious prediction: 떨어질 게 뻔하다. 나름이다 and 일쑤이다 attach to -기, not to -(으)ㄹ 게.",
+        "km": "មិនបានរៀនសោះ ធ្វើឱ្យការធ្លាក់ជារឿងច្បាស់: 떨어질 게 뻔하다។ 나름이다 និង 일쑤이다 ភ្ជាប់នឹង -기 មិនមែន -(으)ㄹ 게 ទេ។"
+      },
+      "grammar": "grammar.0517",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0634",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그는 늘 약속을 어겼으니 이번에도 안 ______.",
+      "options": [
+        "올 따름이에요",
+        "올 게 뻔해요",
+        "오기 나름이에요",
+        "온 셈 쳐요"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "He always broke promises, so it is obvious he will not come this time either: 안 올 게 뻔해요.",
+        "km": "គាត់តែងតែខកសន្យា ដូច្នេះច្បាស់ណាស់ថាលើកនេះក៏គាត់មិនមកដែរ: 안 올 게 뻔해요។"
+      },
+      "grammar": "grammar.0517",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0635",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "날씨가 너무 더워서 비가 오______ 땀이 흘러내렸다.",
+      "options": [
+        "느니",
+        "건만",
+        "듯이",
+        "거니와"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "비 오듯이 = like rain falling, a comparison for sweat pouring down. -건만 and -거니와 would state that it really rained.",
+        "km": "비 오듯이 = ដូចភ្លៀងធ្លាក់ ជាការប្រៀបធៀបចំពោះញើសហូរ។ -건만 និង -거니와 នឹងមានន័យថាភ្លៀងធ្លាក់ពិតមែន។"
+      },
+      "grammar": "grammar.0518",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0636",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "앞에서도 말씀드렸______ 이 문제는 쉽게 해결되기 어렵습니다.",
+      "options": [
+        "은들",
+        "기는커녕",
+        "느니",
+        "듯이"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "말씀드렸듯이 = as I said before. It refers back to an earlier statement without contrast or preference.",
+        "km": "말씀드렸듯이 = ដូចដែលខ្ញុំបាននិយាយពីមុន។ វាសំដៅទៅការនិយាយមុន ដោយគ្មានការផ្ទុយ ឬការជ្រើសរើស។"
+      },
+      "grammar": "grammar.0518",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0637",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "오랫동안 ______ 결국 먼저 식사를 시작했다.",
+      "options": [
+        "기다리다 못해",
+        "기다리거니와",
+        "기다린들",
+        "기다릴지라도"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "After waiting until it could no longer be borne, they started eating: 기다리다 못해. 결국 (in the end) shows the limit was reached.",
+        "km": "បន្ទាប់ពីរង់ចាំរហូតទ្រាំលែងបាន ក៏ចាប់ផ្តើមញ៉ាំ: 기다리다 못해។ 결국 (ទីបំផុត) បង្ហាញថាបានដល់ដែនកំណត់។"
+      },
+      "grammar": "grammar.0519",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0638",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그의 연주는 훌륭하______ 감동적이기까지 했다.",
+      "options": [
+        "느니",
+        "다 못해",
+        "건만",
+        "기는커녕"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The performance went beyond 'excellent' to 'moving' (까지): 훌륭하다 못해. -건만 would set the two in contrast.",
+        "km": "ការសម្តែងហួសពី 'ល្អឥតខ្ចោះ' រហូតដល់ 'រំជួលចិត្ត' (까지): 훌륭하다 못해។ -건만 នឹងដាក់ទាំងពីរឱ្យផ្ទុយគ្នា។"
+      },
+      "grammar": "grammar.0519",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0639",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "일에 너무 집중한 ______ 점심시간이 지난 줄도 몰랐다.",
+      "options": [
+        "이상",
+        "바에야",
+        "나머지",
+        "셈 치고"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Concentrating too much (너무) caused an unintended result: 집중한 나머지. 이상 leads to a duty, not an accident.",
+        "km": "ការផ្តោតអារម្មណ៍ខ្លាំងពេក (너무) បង្កលទ្ធផលមិនបានគ្រោងទុក: 집중한 나머지។ 이상 នាំទៅរកកាតព្វកិច្ច មិនមែនរឿងចៃដន្យទេ។"
+      },
+      "grammar": "grammar.0520",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0640",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그는 지나치게 서두른 ______ 중요한 서류를 집에 두고 나왔다.",
+      "options": [
+        "김에",
+        "듯이",
+        "셈 치고",
+        "나머지"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "지나치게 (excessively) signals -(으)ㄴ 나머지: too much hurry led to leaving the papers behind. 김에 means 'while at it', a planned extra action.",
+        "km": "지나치게 (ហួសហេតុ) ជាសញ្ញានៃ -(으)ㄴ 나머지: ប្រញាប់ពេកទើបភ្លេចឯកសារ។ 김에 មានន័យ 'ឆ្លៀតពេល' ជាសកម្មភាពបន្ថែមដែលមានបំណង។"
+      },
+      "grammar": "grammar.0520",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0641",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "사람들이 한꺼번에 몰려드______ 입구가 매우 혼잡했다.",
+      "options": [
+        "는 통에",
+        "는 셈 치고",
+        "느니",
+        "거니와"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A crowd rushing in at once is a chaotic cause of the congestion: 몰려드는 통에.",
+        "km": "មនុស្សសម្រុកចូលព្រមគ្នា ជាមូលហេតុច្របូកច្របល់នៃការកកស្ទះ: 몰려드는 통에។"
+      },
+      "grammar": "grammar.0521",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0642",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "전화벨이 계속 울리______ 일에 집중할 수가 없었다.",
+      "options": [
+        "기는커녕",
+        "는 통에",
+        "는 듯이",
+        "느니"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The phone ringing non-stop is a disruptive cause with a bad result: 울리는 통에. -는 듯이 would mean 'as if it were ringing'.",
+        "km": "ទូរស័ព្ទរោទ៍មិនឈប់ ជាមូលហេតុរំខានដែលមានលទ្ធផលអាក្រក់: 울리는 통에។ -는 듯이 មានន័យ 'ហាក់ដូចជារោទ៍'។"
+      },
+      "grammar": "grammar.0521",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0643",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "기술의 발달______ 우리의 생활 방식이 크게 바뀌었다.",
+      "options": [
+        "은커녕",
+        "조차",
+        "로 말미암아",
+        "이나마"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Technological progress is the cause of the change: 발달로 말미암아. 은커녕 would deny that there was any progress.",
+        "km": "ការរីកចម្រើននៃបច្ចេកវិទ្យាជាមូលហេតុនៃការផ្លាស់ប្តូរ: 발달로 말미암아។ 은커녕 នឹងបដិសេធថាគ្មានការរីកចម្រើនទេ។"
+      },
+      "grammar": "grammar.0522",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0644",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "갑작스러운 폭설______ 여러 지역의 교통이 마비되었다.",
+      "options": [
+        "에도 불구하고",
+        "이나마",
+        "이야말로",
+        "로 말미암아"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Heavy snow caused traffic to stop: 폭설로 말미암아. 에도 불구하고 (despite) would need traffic to keep running.",
+        "km": "ព្រិលធ្លាក់ខ្លាំងបណ្តាលឱ្យចរាចរណ៍គាំង: 폭설로 말미암아។ 에도 불구하고 (ទោះបីជា) ត្រូវការចរាចរណ៍ដែលនៅតែដំណើរការ។"
+      },
+      "grammar": "grammar.0522",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0645",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "미리 예약을 ______ 자리가 없어서 그냥 돌아올 뻔했다.",
+      "options": [
+        "했기에 망정이지",
+        "하거니와",
+        "한들",
+        "하느니"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "-(으)ㄹ 뻔했다 (almost) after a lucky fact calls for -았/었기에 망정이지: thanks to booking, we avoided going home.",
+        "km": "-(으)ㄹ 뻔했다 (ស្ទើរតែ) បន្ទាប់ពីរឿងសំណាងល្អ ត្រូវប្រើ -았/었기에 망정이지: ដោយសារបានកក់ទុក ទើបមិនបាច់ត្រឡប់ទៅវិញ។"
+      },
+      "grammar": "grammar.0523",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0646",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "옆에 친구가 있었______ 혼자였으면 큰일 날 뻔했어요.",
+      "options": [
+        "을뿐더러",
+        "기에 망정이지",
+        "는가 하면",
+        "다 못해"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Relief that a friend was there, followed by 'it would have been serious': 있었기에 망정이지.",
+        "km": "ធូរចិត្តដែលមានមិត្តនៅក្បែរ បន្តដោយ 'ស្ទើរតែមានរឿងធំ': 있었기에 망정이지។"
+      },
+      "grammar": "grammar.0523",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0647",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "소음이 너무 심해서 머리가 터질 ______.",
+      "options": [
+        "나름이다",
+        "법이다",
+        "지경이다",
+        "셈 친다"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The noise is so bad that my head could burst: an extreme state, 터질 지경이다.",
+        "km": "សំឡេងរំខានខ្លាំងណាស់ រហូតដល់ក្បាលស្ទើរតែផ្ទុះ: ស្ថានភាពធ្ងន់ធ្ងរបំផុត 터질 지경이다។"
+      },
+      "grammar": "grammar.0524",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0648",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "물가가 너무 올라서 서민들은 생활을 포기할 ______ 이르렀다.",
+      "options": [
+        "나위에",
+        "따름에",
+        "겸에",
+        "지경에"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "-(으)ㄹ 지경에 이르다 = to reach the point of. Prices rose so much that people are at the point of giving up.",
+        "km": "-(으)ㄹ 지경에 이르다 = ឈានដល់កម្រិត។ តម្លៃឡើងខ្លាំង រហូតមនុស្សឈានដល់កម្រិតចង់បោះបង់។"
+      },
+      "grammar": "grammar.0524",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0649",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "여러분도 잘 알고 계시는 ______ 같이 환경 문제는 날로 심각해지고 있습니다.",
+      "options": [
+        "바와",
+        "통과",
+        "김과",
+        "탓과"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "알고 계시는 바와 같이 = as you well know. 바 stands for 'what (you know)'; 통, 김 and 탓 cannot be used this way.",
+        "km": "알고 계시는 바와 같이 = ដូចដែលអ្នកទាំងអស់គ្នាជ្រាបស្រាប់។ 바 តំណាងឱ្យ 'អ្វីដែល (ដឹង)'; 통, 김 និង 탓 មិនអាចប្រើបែបនេះបានទេ។"
+      },
+      "grammar": "grammar.0525",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0650",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이번 연구를 통해 느낀 ______ 간단히 말씀드리겠습니다.",
+      "options": [
+        "나위를",
+        "바를",
+        "지경을",
+        "통을"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "느낀 바 = what I felt. It is the formal object of 말씀드리다.",
+        "km": "느낀 바 = អ្វីដែលខ្ញុំមានអារម្មណ៍។ វាជាកម្មបទផ្លូវការរបស់ 말씀드리다។"
+      },
+      "grammar": "grammar.0525",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0651",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이곳은 조용하고 공기도 맑아서 쉬기에 더할 ______ 좋은 곳이다.",
+      "options": [
+        "따름 없이",
+        "지경 없이",
+        "나위 없이",
+        "바 없이"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "더할 나위 없이 is a fixed phrase: 'so good that nothing could be added'.",
+        "km": "더할 나위 없이 ជាឃ្លាថេរ: 'ល្អរហូតគ្មានអ្វីត្រូវបន្ថែម'។"
+      },
+      "grammar": "grammar.0526",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0652",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "교육이 한 나라의 미래를 결정한다는 점은 말할 ______.",
+      "options": [
+        "지경이다",
+        "게 뻔하다",
+        "바에야 낫다",
+        "나위도 없다"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "말할 나위도 없다 = it goes without saying. The point is too obvious to need stating.",
+        "km": "말할 나위도 없다 = មិនបាច់និយាយក៏ដឹង។ ចំណុចនេះច្បាស់ពេក មិនចាំបាច់លើកឡើងទេ។"
+      },
+      "grammar": "grammar.0526",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0653",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "아이의 습관은 부모가 가르치______.",
+      "options": [
+        "기 나름이다",
+        "기 일쑤이다",
+        "기 십상이다",
+        "는 통이다"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A child's habits depend on how the parents teach: 가르치기 나름이다. 일쑤이다 and 십상이다 describe bad things that happen often or easily.",
+        "km": "ទម្លាប់របស់កូនអាស្រ័យលើរបៀបដែលឪពុកម្តាយបង្រៀន: 가르치기 나름이다។ 일쑤이다 និង 십상이다 ពិពណ៌នារឿងអាក្រក់ដែលកើតឡើងញឹកញាប់ ឬងាយកើត។"
+      },
+      "grammar": "grammar.0527",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0654",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "물건을 오래 쓸 수 있느냐 없느냐는 관리하______.",
+      "options": [
+        "기 일쑤예요",
+        "기 나름이에요",
+        "는 셈 쳐요",
+        "다 못해요"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "'Whether or not' (-느냐 없느냐는) is answered by 'it depends on how you look after it': 관리하기 나름이에요.",
+        "km": "'បានឬមិនបាន' (-느냐 없느냐는) ត្រូវឆ្លើយដោយ 'អាស្រ័យលើរបៀបថែរក្សា': 관리하기 나름이에요។"
+      },
+      "grammar": "grammar.0527",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0655",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "증거가 이렇게 분명하니 변명할 ______.",
+      "options": [
+        "나름이다",
+        "법하다",
+        "여지가 없다",
+        "셈 친다"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "With evidence this clear there is no room for excuses: 변명할 여지가 없다.",
+        "km": "ភស្តុតាងច្បាស់បែបនេះ គ្មានចន្លោះសម្រាប់ដោះសាទេ: 변명할 여지가 없다។"
+      },
+      "grammar": "grammar.0528",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0656",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "두 회사의 입장 차이가 너무 커서 타협할 ______ 보이지 않는다.",
+      "options": [
+        "따름이",
+        "일쑤가",
+        "십상이",
+        "여지가"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "타협할 여지가 보이지 않다 = no room for compromise can be seen. 여지 is a noun meaning 'room, margin'.",
+        "km": "타협할 여지가 보이지 않다 = មើលមិនឃើញចន្លោះសម្រាប់សម្របសម្រួល។ 여지 ជានាមមានន័យ 'ចន្លោះ, លទ្ធភាព'។"
+      },
+      "grammar": "grammar.0528",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0657",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이 공원은 주말______ 평일에도 사람들로 붐빈다.",
+      "options": [
+        "은 물론이고",
+        "은커녕",
+        "이나마",
+        "로 말미암아"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Crowded at weekends as expected, and on weekdays too (도): 주말은 물론이고. 은커녕 needs a negative statement after it.",
+        "km": "មនុស្សច្រើននៅចុងសប្តាហ៍ជារឿងធម្មតា ហើយថ្ងៃធម្មតាក៏ដូចគ្នា (도): 주말은 물론이고។ 은커녕 ត្រូវការប្រយោគបដិសេធនៅពីក្រោយ។"
+      },
+      "grammar": "grammar.0529",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0658",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그 영화는 아이들______ 어른들에게도 큰 감동을 주었다.",
+      "options": [
+        "조차",
+        "은 물론",
+        "이야말로",
+        "에 불과하고"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Children of course, and adults too (에게도): 아이들은 물론. 조차 is used for an unexpected extreme, usually with a negative.",
+        "km": "កុមារជាការពិតណាស់ ហើយមនុស្សធំក៏ដូចគ្នា (에게도): 아이들은 물론។ 조차 ប្រើសម្រាប់ករណីមិននឹកស្មានដល់ ជាធម្មតាជាមួយប្រយោគបដិសេធ។"
+      },
+      "grammar": "grammar.0529",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0659",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "꾸준한 노력______ 성공으로 가는 가장 확실한 길이다.",
+      "options": [
+        "은커녕",
+        "조차",
+        "이야말로",
+        "이나마"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "'The surest road' singles out steady effort as the best example: 노력이야말로. 조차 and 은커녕 belong in negative sentences.",
+        "km": "'ផ្លូវប្រាកដបំផុត' ជ្រើសរើសការខិតខំជាប់លាប់ជាឧទាហរណ៍ល្អបំផុត: 노력이야말로។ 조차 និង 은커녕 ប្រើក្នុងប្រយោគបដិសេធ។"
+      },
+      "grammar": "grammar.0530",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0660",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "어려울 때 곁에 있어 주는 친구______ 진정한 친구라고 할 수 있다.",
+      "options": [
+        "마저",
+        "는커녕",
+        "로 말미암아",
+        "야말로"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "The friend who stays in hard times is singled out as the true friend: 친구야말로.",
+        "km": "មិត្តដែលនៅក្បែរពេលលំបាក ត្រូវបានជ្រើសរើសថាជាមិត្តពិត: 친구야말로។"
+      },
+      "grammar": "grammar.0530",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0661",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "목이 너무 아파서 침을 삼키는 것______ 힘들다.",
+      "options": [
+        "조차",
+        "이나마",
+        "은 물론",
+        "을 비롯해"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Swallowing is the most basic act, and even that is hard: 삼키는 것조차.",
+        "km": "ការលេបទឹកមាត់ជាសកម្មភាពមូលដ្ឋានបំផុត ហើយសូម្បីតែរឿងនោះក៏ពិបាក: 삼키는 것조차។"
+      },
+      "grammar": "grammar.0531",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0662",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그 문제는 전문가들______ 쉽게 풀지 못했다.",
+      "options": [
+        "이나마",
+        "조차",
+        "에 달려",
+        "로 말미암아"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Experts are the last people you would expect to fail, and even they could not solve it: 전문가들조차 ... 못했다.",
+        "km": "អ្នកជំនាញជាមនុស្សដែលគេមិននឹកស្មានថានឹងបរាជ័យ ហើយសូម្បីតែពួកគេក៏ដោះស្រាយមិនបាន: 전문가들조차 ... 못했다។"
+      },
+      "grammar": "grammar.0531",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0663",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "하나 남은 서점______ 문을 닫아서 이제 동네에 책을 살 곳이 없다.",
+      "options": [
+        "이야말로",
+        "은 물론",
+        "마저",
+        "이나마"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "하나 남은 (the last one left) points to 마저: even the final bookshop closed.",
+        "km": "하나 남은 (មួយចុងក្រោយដែលនៅសល់) ជាសញ្ញានៃ 마저: សូម្បីតែបណ្ណាគារចុងក្រោយក៏បិទដែរ។"
+      },
+      "grammar": "grammar.0532",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0664",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "사업에 실패한 뒤 그는 살던 집______ 팔아야 했다.",
+      "options": [
+        "은커녕",
+        "이야말로",
+        "에 불과하게",
+        "마저"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "After losing everything else, even the house he lived in had to go: 집마저.",
+        "km": "បន្ទាប់ពីបាត់បង់អ្វីៗផ្សេងទៀត សូម្បីតែផ្ទះដែលគាត់រស់នៅក៏ត្រូវលក់: 집마저។"
+      },
+      "grammar": "grammar.0532",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0665",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "약을 먹었는데 낫______ 오히려 더 아파졌다.",
+      "options": [
+        "기는커녕",
+        "거니와",
+        "기에 망정이지",
+        "는 가운데"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "오히려 (on the contrary) follows -기는커녕: far from getting better, it got worse.",
+        "km": "오히려 (ផ្ទុយទៅវិញ) មកបន្ទាប់ពី -기는커녕: មិនត្រឹមតែមិនជាទេ ថែមទាំងឈឺជាងមុន។"
+      },
+      "grammar": "grammar.0533",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0666",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "칭찬______ 꾸중만 들었다.",
+      "options": [
+        "이야말로",
+        "은커녕",
+        "마저",
+        "은 물론"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Praise is rejected completely and only scolding was received: 칭찬은커녕. 은 물론 would mean praise was received too.",
+        "km": "ការសរសើរត្រូវបានបដិសេធទាំងស្រុង ហើយទទួលបានតែការស្តីបន្ទោស: 칭찬은커녕។ 은 물론 មានន័យថាបានទទួលការសរសើរដែរ។"
+      },
+      "grammar": "grammar.0533",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0667",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이 글이 여러분에게 조금______ 도움이 되기를 바랍니다.",
+      "options": [
+        "은커녕",
+        "이야말로",
+        "이나마",
+        "마저"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "조금이나마 = even if only a little. A modest hope that the small amount is still worth something.",
+        "km": "조금이나마 = ទោះបីគ្រាន់តែបន្តិចក៏ដោយ។ ជាក្តីសង្ឃឹមដោយសុភាពថា បរិមាណតិចតួចនៅតែមានតម្លៃ។"
+      },
+      "grammar": "grammar.0534",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0668",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "직접 가지는 못했지만 전화로______ 축하 인사를 전했다.",
+      "options": [
+        "는커녕",
+        "야말로",
+        "조차",
+        "나마"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Not ideal (could not go in person), but at least by phone: 전화로나마.",
+        "km": "មិនល្អឥតខ្ចោះ (មិនអាចទៅផ្ទាល់) ប៉ុន្តែយ៉ាងហោចណាស់តាមទូរស័ព្ទ: 전화로나마។"
+      },
+      "grammar": "grammar.0534",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0669",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이 박물관에는 도자기______ 다양한 전통 공예품이 전시되어 있다.",
+      "options": [
+        "를 비롯해",
+        "는커녕",
+        "에도 불구하고",
+        "로 말미암아"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Ceramics are the main example among various traditional crafts: 도자기를 비롯해.",
+        "km": "សេរ៉ាមិចជាឧទាហរណ៍សំខាន់ក្នុងចំណោមសិប្បកម្មប្រពៃណីផ្សេងៗ: 도자기를 비롯해។"
+      },
+      "grammar": "grammar.0535",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0670",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "한국______ 아시아 여러 나라에서 이 드라마가 큰 인기를 얻었다.",
+      "options": [
+        "에 불과한",
+        "을 비롯한",
+        "이야말로",
+        "조차"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Korea is the first example among several Asian countries: 한국을 비롯한 아시아 여러 나라.",
+        "km": "កូរ៉េជាឧទាហរណ៍ទីមួយក្នុងចំណោមប្រទេសអាស៊ីជាច្រើន: 한국을 비롯한 아시아 여러 나라។"
+      },
+      "grammar": "grammar.0535",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0671",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "지금까지 알려진 사실은 전체의 일부______.",
+      "options": [
+        "에 달려 있다",
+        "를 비롯한다",
+        "에 불과하다",
+        "로 말미암는다"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "What is known is only a part of the whole: 일부에 불과하다 (no more than a part).",
+        "km": "អ្វីដែលដឹងគ្រាន់តែជាផ្នែកមួយនៃទាំងមូល: 일부에 불과하다 (មិនលើសពីផ្នែកមួយ)។"
+      },
+      "grammar": "grammar.0536",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0672",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그의 말은 변명______ 것처럼 들렸다.",
+      "options": [
+        "을 비롯한",
+        "은 물론인",
+        "에 달린",
+        "에 불과한"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "His words sounded like nothing more than an excuse: 변명에 불과한 것.",
+        "km": "ពាក្យរបស់គាត់ស្តាប់ទៅដូចជាគ្រាន់តែជាការដោះសាប៉ុណ្ណោះ: 변명에 불과한 것។"
+      },
+      "grammar": "grammar.0536",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0673",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "나라의 미래는 청소년 교육______.",
+      "options": [
+        "에 달려 있다",
+        "에 불과하다",
+        "을 비롯한다",
+        "조차 없다"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The country's future is decided by youth education: 교육에 달려 있다. 에 불과하다 would make education unimportant.",
+        "km": "អនាគតរបស់ប្រទេសត្រូវបានកំណត់ដោយការអប់រំយុវជន: 교육에 달려 있다។ 에 불과하다 នឹងធ្វើឱ្យការអប់រំមិនសំខាន់។"
+      },
+      "grammar": "grammar.0537",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0674",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "시험에 합격하느냐 못 하느냐는 남은 기간 동안 얼마나 노력하느냐______.",
+      "options": [
+        "에 불과해요",
+        "에 달려 있어요",
+        "를 비롯해요",
+        "는커녕이에요"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "'Whether you pass' is decided by 'how hard you try': -느냐에 달려 있다.",
+        "km": "'ជាប់ឬមិនជាប់' ត្រូវបានកំណត់ដោយ 'ខិតខំប៉ុណ្ណា': -느냐에 달려 있다។"
+      },
+      "grammar": "grammar.0537",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0675",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "잘못을 저지르______ 사과 한마디 하지 않는 사람이 있다.",
+      "options": [
+        "느니",
+        "는 통에",
+        "고도",
+        "거니와"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Doing wrong and yet not apologising is contrary to expectation: 저지르고도.",
+        "km": "ធ្វើខុសហើយ ប៉ុន្តែមិនសុំទោស គឺផ្ទុយពីការរំពឹង: 저지르고도។"
+      },
+      "grammar": "grammar.0538",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0676",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그는 답을 알______ 모르는 척했다.",
+      "options": [
+        "다 못해",
+        "기에 망정이지",
+        "느니",
+        "고도"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "He knew the answer and still pretended not to: 알고도 모르는 척하다.",
+        "km": "គាត់ដឹងចម្លើយ ប៉ុន្តែនៅតែធ្វើពុតជាមិនដឹង: 알고도 모르는 척하다។"
+      },
+      "grammar": "grammar.0538",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0677",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "그 단체는 환경 보호 운동을 벌이______ 어려운 이웃을 돕는 일도 하고 있다.",
+      "options": [
+        "는 한편",
+        "느니",
+        "는 통에",
+        "기는커녕"
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Two activities carried on side by side (도): 벌이는 한편. -기는커녕 would deny the first activity.",
+        "km": "សកម្មភាពពីរដំណើរការទន្ទឹមគ្នា (도): 벌이는 한편។ -기는커녕 នឹងបដិសេធសកម្មភាពទីមួយ។"
+      },
+      "grammar": "grammar.0539",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0678",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "회사는 신제품 개발에 투자하______ 기존 제품의 품질도 개선하고 있다.",
+      "options": [
+        "다 못해",
+        "는 한편",
+        "건만",
+        "기 일쑤라"
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Investing in new products and, at the same time, improving existing ones: 투자하는 한편.",
+        "km": "វិនិយោគលើផលិតផលថ្មី ហើយដំណាលគ្នានោះកែលម្អផលិតផលដែលមានស្រាប់: 투자하는 한편។"
+      },
+      "grammar": "grammar.0539",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0679",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "이렇게 쓰레기를 함부로 버리______ 머지않아 강이 모두 오염될 것이다.",
+      "options": [
+        "고도",
+        "건만",
+        "다가는",
+        "는 셈 치고"
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A warning that continuing the action leads to a bad result (오염될 것이다): 버리다가는.",
+        "km": "ជាការព្រមានថា ការបន្តសកម្មភាពនឹងនាំទៅរកលទ្ធផលអាក្រក់ (오염될 것이다): 버리다가는។"
+      },
+      "grammar": "grammar.0540",
+      "review": "pending"
+    },
+    {
+      "id": "q.gf.0680",
+      "kind": "grammarFillIn",
+      "level": 5,
+      "prompt": "운전 중에 휴대폰을 보______ 큰 사고가 날 수 있어요.",
+      "options": [
+        "거니와",
+        "느니",
+        "는가 하면",
+        "다가는"
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Looking at a phone while driving, if continued, can cause an accident: 보다가는.",
+        "km": "ការមើលទូរស័ព្ទពេលបើកបរ បើនៅតែបន្ត អាចបង្កគ្រោះថ្នាក់: 보다가는។"
+      },
+      "grammar": "grammar.0540",
+      "review": "pending"
+    }
+  ]
+}
