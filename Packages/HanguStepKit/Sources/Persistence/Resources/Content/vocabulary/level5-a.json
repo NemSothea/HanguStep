@@ -1,0 +1,2006 @@
+{
+  "vocabulary": [
+    {
+      "id": "vocab.6001",
+      "hangul": "후보",
+      "romanization": "hubo",
+      "hanja": "候補",
+      "pos": "noun",
+      "level": 5,
+      "category": "politics",
+      "meaning": {
+        "en": "candidate",
+        "km": "បេក្ខជន"
+      },
+      "examples": [
+        {
+          "ko": "이번 선거에는 다섯 명의 후보가 출마했다.",
+          "en": "Five candidates ran in this election.",
+          "km": "ក្នុងការបោះឆ្នោតលើកនេះ មានបេក្ខជនប្រាំនាក់ឈរឈ្មោះ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6002",
+      "hangul": "꺼지다",
+      "romanization": "kkeojida",
+      "pos": "verb",
+      "level": 5,
+      "category": "description",
+      "meaning": {
+        "en": "to go out (light, fire), to turn off",
+        "km": "រលត់, ដាច់"
+      },
+      "examples": [
+        {
+          "ko": "갑자기 불이 꺼져서 아무것도 보이지 않았다.",
+          "en": "The lights suddenly went out and nothing could be seen.",
+          "km": "ភ្លើងរលត់ភ្លាមៗ ធ្វើឱ្យមើលអ្វីមិនឃើញ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6003",
+      "hangul": "댓글",
+      "romanization": "daetgeul",
+      "pos": "noun",
+      "level": 5,
+      "category": "media",
+      "meaning": {
+        "en": "comment (online), reply",
+        "km": "មតិយោបល់ (លើអ៊ីនធឺណិត)"
+      },
+      "examples": [
+        {
+          "ko": "기사 아래에 수백 개의 댓글이 달렸다.",
+          "en": "Hundreds of comments were posted under the article.",
+          "km": "មានមតិយោបល់រាប់រយនៅខាងក្រោមអត្ថបទ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6004",
+      "hangul": "예전",
+      "romanization": "yejeon",
+      "pos": "noun",
+      "level": 5,
+      "category": "time",
+      "meaning": {
+        "en": "the old days, former times",
+        "km": "កាលពីមុន, សម័យមុន"
+      },
+      "examples": [
+        {
+          "ko": "이 동네는 예전과 많이 달라졌다.",
+          "en": "This neighbourhood has changed a lot from the old days.",
+          "km": "សង្កាត់នេះបានផ្លាស់ប្តូរច្រើនពីកាលពីមុន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6005",
+      "hangul": "닥치다",
+      "romanization": "dakchida",
+      "pos": "verb",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "to befall, to come upon (of trouble)",
+        "km": "មកដល់ (គ្រោះ ឬបញ្ហា), ប្រឈមមុខ"
+      },
+      "examples": [
+        {
+          "ko": "어려움이 닥쳐도 포기하지 않겠다.",
+          "en": "Even if hardship comes, I will not give up.",
+          "km": "ទោះបីការលំបាកមកដល់ក៏ដោយ ខ្ញុំនឹងមិនបោះបង់ឡើយ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6006",
+      "hangul": "뻔하다",
+      "romanization": "ppeonhada",
+      "pos": "adjective",
+      "level": 5,
+      "category": "description",
+      "meaning": {
+        "en": "to be obvious, to be plain to see",
+        "km": "ច្បាស់លាស់, ងាយទាយដឹង"
+      },
+      "examples": [
+        {
+          "ko": "결과가 뻔한 경기라서 재미가 없었다.",
+          "en": "The outcome of the match was obvious, so it was not interesting.",
+          "km": "លទ្ធផលនៃការប្រកួតងាយទាយដឹង ដូច្នេះមិនសប្បាយទេ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6007",
+      "hangul": "빌다",
+      "romanization": "bilda",
+      "pos": "verb",
+      "level": 5,
+      "category": "communication",
+      "meaning": {
+        "en": "to pray, to wish; to beg (forgiveness)",
+        "km": "បួងសួង, ជូនពរ; អង្វរ (សុំទោស)"
+      },
+      "examples": [
+        {
+          "ko": "새해에는 가족 모두의 건강을 빌었다.",
+          "en": "For the New Year I prayed for the health of my whole family.",
+          "km": "នៅឆ្នាំថ្មី ខ្ញុំបានបួងសួងឱ្យគ្រួសារទាំងអស់មានសុខភាពល្អ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6008",
+      "hangul": "네트워크",
+      "romanization": "neteuwokeu",
+      "pos": "noun",
+      "level": 5,
+      "category": "science",
+      "meaning": {
+        "en": "network",
+        "km": "បណ្តាញ"
+      },
+      "examples": [
+        {
+          "ko": "회사 네트워크에 문제가 생겨 업무가 중단되었다.",
+          "en": "A problem with the company network brought work to a halt.",
+          "km": "បណ្តាញរបស់ក្រុមហ៊ុនមានបញ្ហា ធ្វើឱ្យការងារត្រូវផ្អាក។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6009",
+      "hangul": "악마",
+      "romanization": "angma",
+      "hanja": "惡魔",
+      "pos": "noun",
+      "level": 5,
+      "category": "culture",
+      "meaning": {
+        "en": "devil, demon",
+        "km": "បិសាច, មារ"
+      },
+      "examples": [
+        {
+          "ko": "그 영화에서 주인공은 악마와 계약을 맺는다.",
+          "en": "In that film the main character makes a pact with the devil.",
+          "km": "ក្នុងភាពយន្តនោះ តួឯកចុះកិច្ចសន្យាជាមួយបិសាច។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6010",
+      "hangul": "브랜드",
+      "romanization": "beuraendeu",
+      "pos": "noun",
+      "level": 5,
+      "category": "economy",
+      "meaning": {
+        "en": "brand",
+        "km": "យីហោ"
+      },
+      "examples": [
+        {
+          "ko": "소비자들은 가격보다 브랜드를 보고 물건을 고르기도 한다.",
+          "en": "Consumers sometimes choose goods by brand rather than price.",
+          "km": "អ្នកប្រើប្រាស់ពេលខ្លះជ្រើសរើសទំនិញតាមយីហោ ជាជាងតាមតម្លៃ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6011",
+      "hangul": "수사",
+      "romanization": "susa",
+      "hanja": "搜査",
+      "pos": "noun",
+      "level": 5,
+      "category": "society",
+      "meaning": {
+        "en": "(criminal) investigation",
+        "km": "ការស៊ើបអង្កេត"
+      },
+      "examples": [
+        {
+          "ko": "경찰은 사건의 원인을 밝히기 위해 수사를 시작했다.",
+          "en": "The police began an investigation to find the cause of the incident.",
+          "km": "ប៉ូលិសបានចាប់ផ្តើមស៊ើបអង្កេតដើម្បីរកមូលហេតុនៃហេតុការណ៍។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6012",
+      "hangul": "탓",
+      "romanization": "tat",
+      "pos": "noun",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "fault, blame; (bad) reason",
+        "km": "កំហុស, ការបន្ទោស; មូលហេតុ (មិនល្អ)"
+      },
+      "examples": [
+        {
+          "ko": "자기 잘못을 남의 탓으로 돌리면 안 된다.",
+          "en": "You should not blame others for your own mistakes.",
+          "km": "មិនគួរទម្លាក់កំហុសរបស់ខ្លួនទៅលើអ្នកដទៃទេ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6013",
+      "hangul": "차례",
+      "romanization": "charye",
+      "hanja": "次例",
+      "pos": "noun",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "turn, order; table of contents",
+        "km": "វេន, លំដាប់; មាតិកា"
+      },
+      "examples": [
+        {
+          "ko": "한 시간을 기다린 끝에 드디어 내 차례가 왔다.",
+          "en": "After an hour's wait my turn finally came.",
+          "km": "បន្ទាប់ពីរង់ចាំមួយម៉ោង ទីបំផុតដល់វេនខ្ញុំ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6014",
+      "hangul": "인근",
+      "romanization": "ingeun",
+      "hanja": "隣近",
+      "pos": "noun",
+      "level": 5,
+      "category": "place",
+      "meaning": {
+        "en": "vicinity, nearby area",
+        "km": "តំបន់ជិតៗ, ក្បែរខាង"
+      },
+      "examples": [
+        {
+          "ko": "화재가 나자 인근 주민들이 모두 대피했다.",
+          "en": "When the fire broke out, all the nearby residents evacuated.",
+          "km": "ពេលមានអគ្គិភ័យ ប្រជាជននៅតំបន់ជិតៗបានជម្លៀសចេញទាំងអស់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6015",
+      "hangul": "지르다",
+      "romanization": "jireuda",
+      "pos": "verb",
+      "level": 5,
+      "category": "communication",
+      "meaning": {
+        "en": "to shout, to scream",
+        "km": "ស្រែក, ស្រែកឡើង"
+      },
+      "examples": [
+        {
+          "ko": "아이는 놀라서 큰 소리를 질렀다.",
+          "en": "The child was startled and let out a loud scream.",
+          "km": "ក្មេងភ្ញាក់ផ្អើល ហើយស្រែកខ្លាំងៗ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6016",
+      "hangul": "논문",
+      "romanization": "nonmun",
+      "hanja": "論文",
+      "pos": "noun",
+      "level": 5,
+      "category": "education",
+      "meaning": {
+        "en": "thesis, research paper",
+        "km": "និក្ខេបបទ, អត្ថបទស្រាវជ្រាវ"
+      },
+      "examples": [
+        {
+          "ko": "그는 환경 문제에 관한 논문을 발표했다.",
+          "en": "He presented a paper on environmental issues.",
+          "km": "គាត់បានបង្ហាញអត្ថបទស្រាវជ្រាវអំពីបញ្ហាបរិស្ថាន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6017",
+      "hangul": "누리다",
+      "romanization": "nurida",
+      "pos": "verb",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "to enjoy (a right, benefit, happiness)",
+        "km": "ទទួលបាន, រីករាយនឹង (សិទ្ធិ ឬប្រយោជន៍)"
+      },
+      "examples": [
+        {
+          "ko": "모든 국민은 자유를 누릴 권리가 있다.",
+          "en": "Every citizen has the right to enjoy freedom.",
+          "km": "ប្រជាពលរដ្ឋគ្រប់រូបមានសិទ្ធិទទួលបានសេរីភាព។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6018",
+      "hangul": "소속",
+      "romanization": "sosok",
+      "hanja": "所屬",
+      "pos": "noun",
+      "level": 5,
+      "category": "work",
+      "meaning": {
+        "en": "affiliation, belonging (to an organisation)",
+        "km": "ការស្ថិតក្រោម, អង្គភាពដែលខ្លួននៅ"
+      },
+      "examples": [
+        {
+          "ko": "먼저 이름과 소속을 말씀해 주십시오.",
+          "en": "Please first state your name and affiliation.",
+          "km": "សូមប្រាប់ឈ្មោះ និងអង្គភាពរបស់អ្នកជាមុនសិន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6019",
+      "hangul": "주식",
+      "romanization": "jusik",
+      "hanja": "株式",
+      "pos": "noun",
+      "level": 5,
+      "category": "economy",
+      "meaning": {
+        "en": "stocks, shares",
+        "km": "ភាគហ៊ុន"
+      },
+      "examples": [
+        {
+          "ko": "요즘 젊은 사람들 사이에서 주식 투자가 유행이다.",
+          "en": "Investing in stocks is popular among young people these days.",
+          "km": "សព្វថ្ងៃនេះ ការវិនិយោគលើភាគហ៊ុនកំពុងពេញនិយមក្នុងចំណោមយុវជន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6020",
+      "hangul": "출처",
+      "romanization": "chulcheo",
+      "hanja": "出處",
+      "pos": "noun",
+      "level": 5,
+      "category": "media",
+      "meaning": {
+        "en": "source, origin (of information)",
+        "km": "ប្រភព"
+      },
+      "examples": [
+        {
+          "ko": "인터넷에서 찾은 자료는 반드시 출처를 밝혀야 한다.",
+          "en": "You must always state the source of material found on the internet.",
+          "km": "ឯកសារដែលរកបានពីអ៊ីនធឺណិត ត្រូវតែបញ្ជាក់ប្រភព។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6021",
+      "hangul": "바이러스",
+      "romanization": "baireoseu",
+      "pos": "noun",
+      "level": 5,
+      "category": "health",
+      "meaning": {
+        "en": "virus",
+        "km": "វីរុស"
+      },
+      "examples": [
+        {
+          "ko": "이 바이러스는 공기를 통해 쉽게 퍼진다.",
+          "en": "This virus spreads easily through the air.",
+          "km": "វីរុសនេះឆ្លងរាលដាលយ៉ាងងាយតាមខ្យល់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6022",
+      "hangul": "발언",
+      "romanization": "bareon",
+      "hanja": "發言",
+      "pos": "noun",
+      "level": 5,
+      "category": "communication",
+      "meaning": {
+        "en": "statement, remark, speaking (at a meeting)",
+        "km": "ការថ្លែង, សម្តី"
+      },
+      "examples": [
+        {
+          "ko": "그 정치인의 발언이 큰 논란을 일으켰다.",
+          "en": "The politician's remark caused great controversy.",
+          "km": "សម្តីរបស់អ្នកនយោបាយនោះបានបង្កឱ្យមានភាពចម្រូងចម្រាសយ៉ាងខ្លាំង។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6023",
+      "hangul": "본사",
+      "romanization": "bonsa",
+      "hanja": "本社",
+      "pos": "noun",
+      "level": 5,
+      "category": "work",
+      "meaning": {
+        "en": "head office, headquarters",
+        "km": "ទីស្នាក់ការកណ្តាល"
+      },
+      "examples": [
+        {
+          "ko": "그는 다음 달부터 서울 본사에서 근무하게 되었다.",
+          "en": "From next month he will work at the head office in Seoul.",
+          "km": "ចាប់ពីខែក្រោយ គាត់នឹងធ្វើការនៅទីស្នាក់ការកណ្តាលក្នុងទីក្រុងសេអ៊ូល។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6024",
+      "hangul": "제조",
+      "romanization": "jejo",
+      "hanja": "製造",
+      "pos": "noun",
+      "level": 5,
+      "category": "economy",
+      "meaning": {
+        "en": "manufacture, production",
+        "km": "ការផលិត"
+      },
+      "examples": [
+        {
+          "ko": "이 회사는 자동차 부품을 제조하는 곳이다.",
+          "en": "This company manufactures car parts.",
+          "km": "ក្រុមហ៊ុននេះជាកន្លែងផលិតគ្រឿងបន្លាស់រថយន្ត។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6025",
+      "hangul": "성능",
+      "romanization": "seongneung",
+      "hanja": "性能",
+      "pos": "noun",
+      "level": 5,
+      "category": "science",
+      "meaning": {
+        "en": "performance (of a machine)",
+        "km": "សមត្ថភាព (របស់ម៉ាស៊ីន)"
+      },
+      "examples": [
+        {
+          "ko": "새로 나온 컴퓨터는 성능이 훨씬 뛰어나다.",
+          "en": "The newly released computer performs far better.",
+          "km": "កុំព្យូទ័រដែលទើបចេញថ្មីមានសមត្ថភាពខ្ពស់ជាងមុនឆ្ងាយ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6026",
+      "hangul": "현지",
+      "romanization": "hyeonji",
+      "hanja": "現地",
+      "pos": "noun",
+      "level": 5,
+      "category": "place",
+      "meaning": {
+        "en": "the actual place, on site, local",
+        "km": "ទីកន្លែងផ្ទាល់, ក្នុងស្រុកនោះ"
+      },
+      "examples": [
+        {
+          "ko": "현지 사정을 잘 아는 사람의 도움이 필요하다.",
+          "en": "We need the help of someone who knows local conditions well.",
+          "km": "យើងត្រូវការជំនួយពីអ្នកដែលស្គាល់ស្ថានភាពនៅទីនោះច្បាស់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6027",
+      "hangul": "철학",
+      "romanization": "cheolhak",
+      "hanja": "哲學",
+      "pos": "noun",
+      "level": 5,
+      "category": "education",
+      "meaning": {
+        "en": "philosophy",
+        "km": "ទស្សនវិជ្ជា"
+      },
+      "examples": [
+        {
+          "ko": "그는 대학에서 철학을 전공했다.",
+          "en": "He majored in philosophy at university.",
+          "km": "គាត់បានសិក្សាជំនាញទស្សនវិជ្ជានៅសាកលវិទ្យាល័យ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6028",
+      "hangul": "본격적",
+      "romanization": "bongyeokjeok",
+      "hanja": "本格的",
+      "pos": "noun",
+      "level": 5,
+      "category": "degree",
+      "meaning": {
+        "en": "full-scale, in earnest",
+        "km": "ពេញលេញ, យ៉ាងពិតប្រាកដ"
+      },
+      "examples": [
+        {
+          "ko": "다음 주부터 본격적인 장마가 시작된다.",
+          "en": "The rainy season begins in earnest next week.",
+          "km": "ចាប់ពីសប្តាហ៍ក្រោយ រដូវវស្សានឹងចាប់ផ្តើមយ៉ាងពេញលេញ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6029",
+      "hangul": "수상",
+      "romanization": "susang",
+      "hanja": "受賞",
+      "pos": "noun",
+      "level": 5,
+      "category": "culture",
+      "meaning": {
+        "en": "winning a prize, receiving an award",
+        "km": "ការទទួលរង្វាន់"
+      },
+      "examples": [
+        {
+          "ko": "그 배우는 수상 소감을 말하며 눈물을 흘렸다.",
+          "en": "The actor shed tears while giving an acceptance speech.",
+          "km": "តារាសម្តែងនោះស្រក់ទឹកភ្នែក ពេលថ្លែងអារម្មណ៍ក្រោយទទួលរង្វាន់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6030",
+      "hangul": "선보이다",
+      "romanization": "seonboida",
+      "pos": "verb",
+      "level": 5,
+      "category": "media",
+      "meaning": {
+        "en": "to present, to unveil, to show for the first time",
+        "km": "បង្ហាញជាលើកដំបូង, ដាក់បង្ហាញ"
+      },
+      "examples": [
+        {
+          "ko": "그 회사는 내일 신제품을 선보일 예정이다.",
+          "en": "The company plans to unveil a new product tomorrow.",
+          "km": "ក្រុមហ៊ុននោះគ្រោងនឹងបង្ហាញផលិតផលថ្មីនៅថ្ងៃស្អែក។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6031",
+      "hangul": "전력",
+      "romanization": "jeollyeok",
+      "hanja": "電力",
+      "pos": "noun",
+      "level": 5,
+      "category": "science",
+      "meaning": {
+        "en": "electric power",
+        "km": "ថាមពលអគ្គិសនី"
+      },
+      "examples": [
+        {
+          "ko": "여름에는 냉방 때문에 전력 사용량이 크게 늘어난다.",
+          "en": "In summer electricity use rises sharply because of air conditioning.",
+          "km": "នៅរដូវក្តៅ ការប្រើប្រាស់អគ្គិសនីកើនឡើងយ៉ាងខ្លាំងដោយសារម៉ាស៊ីនត្រជាក់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6032",
+      "hangul": "애니메이션",
+      "romanization": "aenimeisyeon",
+      "pos": "noun",
+      "level": 5,
+      "category": "culture",
+      "meaning": {
+        "en": "animation, animated film",
+        "km": "គំនូរជីវចល"
+      },
+      "examples": [
+        {
+          "ko": "이 애니메이션은 어른들에게도 인기가 많다.",
+          "en": "This animated film is popular with adults too.",
+          "km": "គំនូរជីវចលនេះពេញនិយមសូម្បីតែក្នុងចំណោមមនុស្សធំ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6033",
+      "hangul": "흔히",
+      "romanization": "heunhi",
+      "pos": "adverb",
+      "level": 5,
+      "category": "degree",
+      "meaning": {
+        "en": "commonly, often",
+        "km": "ជាទូទៅ, ជាញឹកញាប់"
+      },
+      "examples": [
+        {
+          "ko": "이것은 초보자들이 흔히 하는 실수이다.",
+          "en": "This is a mistake that beginners commonly make.",
+          "km": "នេះជាកំហុសដែលអ្នកទើបចាប់ផ្តើមធ្វើជាញឹកញាប់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6034",
+      "hangul": "범죄자",
+      "romanization": "beomjoeja",
+      "hanja": "犯罪者",
+      "pos": "noun",
+      "level": 5,
+      "category": "society",
+      "meaning": {
+        "en": "criminal, offender",
+        "km": "ឧក្រិដ្ឋជន"
+      },
+      "examples": [
+        {
+          "ko": "경찰은 도망친 범죄자를 이틀 만에 붙잡았다.",
+          "en": "The police caught the escaped criminal within two days.",
+          "km": "ប៉ូលិសបានចាប់ឧក្រិដ្ឋជនដែលរត់គេចខ្លួនក្នុងរយៈពេលពីរថ្ងៃ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6035",
+      "hangul": "끔찍하다",
+      "romanization": "kkeumjjikhada",
+      "pos": "adjective",
+      "level": 5,
+      "category": "emotion",
+      "meaning": {
+        "en": "to be horrible, to be dreadful",
+        "km": "គួរឱ្យរន្ធត់, អាក្រក់ក្រៃលែង"
+      },
+      "examples": [
+        {
+          "ko": "뉴스에서 끔찍한 사고 소식을 들었다.",
+          "en": "I heard news of a horrible accident on the news.",
+          "km": "ខ្ញុំបានឮដំណឹងគ្រោះថ្នាក់ដ៏គួរឱ្យរន្ធត់ក្នុងព័ត៌មាន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6036",
+      "hangul": "수치",
+      "romanization": "suchi",
+      "hanja": "數値",
+      "pos": "noun",
+      "level": 5,
+      "category": "quantity",
+      "meaning": {
+        "en": "numerical value, figure",
+        "km": "តួលេខ, តម្លៃជាលេខ"
+      },
+      "examples": [
+        {
+          "ko": "혈압 수치가 정상보다 높게 나왔다.",
+          "en": "The blood pressure reading came out higher than normal.",
+          "km": "តួលេខសម្ពាធឈាមចេញមកខ្ពស់ជាងធម្មតា។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6037",
+      "hangul": "블로그",
+      "romanization": "beullogeu",
+      "pos": "noun",
+      "level": 5,
+      "category": "media",
+      "meaning": {
+        "en": "blog",
+        "km": "ប្លុក"
+      },
+      "examples": [
+        {
+          "ko": "그녀는 여행 경험을 블로그에 꾸준히 올리고 있다.",
+          "en": "She regularly posts her travel experiences on her blog.",
+          "km": "នាងតែងតែបង្ហោះបទពិសោធន៍ធ្វើដំណើររបស់នាងលើប្លុក។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6038",
+      "hangul": "불과하다",
+      "romanization": "bulgwahada",
+      "hanja": "不過하다",
+      "pos": "adjective",
+      "level": 5,
+      "category": "quantity",
+      "meaning": {
+        "en": "to be no more than, to be merely",
+        "km": "គ្រាន់តែ, មិនលើសពី"
+      },
+      "examples": [
+        {
+          "ko": "참석자는 열 명에 불과했다.",
+          "en": "There were no more than ten people present.",
+          "km": "អ្នកចូលរួមមានត្រឹមតែដប់នាក់ប៉ុណ្ណោះ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6039",
+      "hangul": "흥미롭다",
+      "romanization": "heungmiropda",
+      "hanja": "興味롭다",
+      "pos": "adjective",
+      "level": 5,
+      "category": "emotion",
+      "meaning": {
+        "en": "to be interesting, to be intriguing",
+        "km": "គួរឱ្យចាប់អារម្មណ៍"
+      },
+      "examples": [
+        {
+          "ko": "이번 연구에서 흥미로운 결과가 나왔다.",
+          "en": "This study produced an interesting result.",
+          "km": "ការស្រាវជ្រាវលើកនេះបានផ្តល់លទ្ធផលគួរឱ្យចាប់អារម្មណ៍។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6040",
+      "hangul": "교도소",
+      "romanization": "gyodoso",
+      "hanja": "矯導所",
+      "pos": "noun",
+      "level": 5,
+      "category": "society",
+      "meaning": {
+        "en": "prison",
+        "km": "ពន្ធនាគារ"
+      },
+      "examples": [
+        {
+          "ko": "그는 교도소에서 5년을 보낸 뒤 사회로 돌아왔다.",
+          "en": "He returned to society after spending five years in prison.",
+          "km": "គាត់បានត្រឡប់មកសង្គមវិញ បន្ទាប់ពីជាប់ពន្ធនាគារប្រាំឆ្នាំ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6041",
+      "hangul": "종료",
+      "romanization": "jongnyo",
+      "hanja": "終了",
+      "pos": "noun",
+      "level": 5,
+      "category": "time",
+      "meaning": {
+        "en": "end, close, termination",
+        "km": "ការបញ្ចប់, ការបិទ"
+      },
+      "examples": [
+        {
+          "ko": "경기 종료 5분 전에 결승 골이 터졌다.",
+          "en": "The winning goal came five minutes before the end of the match.",
+          "km": "គ្រាប់បាល់ឈ្នះបានរកឃើញ ៥ នាទីមុនការប្រកួតបញ្ចប់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6042",
+      "hangul": "훔치다",
+      "romanization": "humchida",
+      "pos": "verb",
+      "level": 5,
+      "category": "society",
+      "meaning": {
+        "en": "to steal",
+        "km": "លួច"
+      },
+      "examples": [
+        {
+          "ko": "누군가 내 자전거를 훔쳐 갔다.",
+          "en": "Someone stole my bicycle.",
+          "km": "មាននរណាម្នាក់លួចកង់របស់ខ្ញុំទៅ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6043",
+      "hangul": "사유",
+      "romanization": "sayu",
+      "hanja": "事由",
+      "pos": "noun",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "reason, grounds (formal)",
+        "km": "មូលហេតុ, ហេតុផល (ផ្លូវការ)"
+      },
+      "examples": [
+        {
+          "ko": "결석 사유를 서류에 적어서 제출해 주세요.",
+          "en": "Please write the reason for your absence on the form and submit it.",
+          "km": "សូមសរសេរមូលហេតុនៃការអវត្តមានក្នុងឯកសារ រួចដាក់ជូន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6044",
+      "hangul": "총장",
+      "romanization": "chongjang",
+      "hanja": "總長",
+      "pos": "noun",
+      "level": 5,
+      "category": "education",
+      "meaning": {
+        "en": "university president; secretary-general",
+        "km": "សាកលវិទ្យាធិការ; អគ្គលេខាធិការ"
+      },
+      "examples": [
+        {
+          "ko": "졸업식에서 총장이 축하 연설을 했다.",
+          "en": "The university president gave a congratulatory speech at the graduation ceremony.",
+          "km": "សាកលវិទ្យាធិការបានថ្លែងសុន្ទរកថាអបអរសាទរក្នុងពិធីបញ្ចប់ការសិក្សា។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6045",
+      "hangul": "응용",
+      "romanization": "eungyong",
+      "hanja": "應用",
+      "pos": "noun",
+      "level": 5,
+      "category": "science",
+      "meaning": {
+        "en": "application, practical use",
+        "km": "ការអនុវត្ត, ការយកទៅប្រើ"
+      },
+      "examples": [
+        {
+          "ko": "이 기술은 여러 분야에 응용이 가능하다.",
+          "en": "This technology can be applied in many fields.",
+          "km": "បច្ចេកវិទ្យានេះអាចយកទៅអនុវត្តក្នុងវិស័យជាច្រើន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6046",
+      "hangul": "전환",
+      "romanization": "jeonhwan",
+      "hanja": "轉換",
+      "pos": "noun",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "conversion, switch, change of direction",
+        "km": "ការប្តូរ, ការបង្វែរ"
+      },
+      "examples": [
+        {
+          "ko": "기분 전환을 위해 짧은 여행을 다녀왔다.",
+          "en": "I took a short trip for a change of mood.",
+          "km": "ខ្ញុំបានទៅដើរលេងខ្លីមួយ ដើម្បីប្តូរអារម្មណ៍។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6047",
+      "hangul": "구간",
+      "romanization": "gugan",
+      "hanja": "區間",
+      "pos": "noun",
+      "level": 5,
+      "category": "transport",
+      "meaning": {
+        "en": "section, stretch (of a road or line)",
+        "km": "កំណាត់ (ផ្លូវ ឬខ្សែ)"
+      },
+      "examples": [
+        {
+          "ko": "이 구간은 공사 때문에 자주 막힌다.",
+          "en": "This stretch is often congested because of roadworks.",
+          "km": "កំណាត់ផ្លូវនេះស្ទះជាញឹកញាប់ដោយសារការសាងសង់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6048",
+      "hangul": "항목",
+      "romanization": "hangmok",
+      "hanja": "項目",
+      "pos": "noun",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "item, entry, heading",
+        "km": "ចំណុច, ខ្ទង់"
+      },
+      "examples": [
+        {
+          "ko": "설문지의 모든 항목에 답해 주시기 바랍니다.",
+          "en": "Please answer every item on the questionnaire.",
+          "km": "សូមឆ្លើយគ្រប់ចំណុចទាំងអស់ក្នុងកម្រងសំណួរ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6049",
+      "hangul": "확률",
+      "romanization": "hwangnyul",
+      "hanja": "確率",
+      "pos": "noun",
+      "level": 5,
+      "category": "quantity",
+      "meaning": {
+        "en": "probability, odds",
+        "km": "ប្រូបាប៊ីលីតេ, ឱកាស"
+      },
+      "examples": [
+        {
+          "ko": "내일 비가 올 확률은 80%입니다.",
+          "en": "The probability of rain tomorrow is 80%.",
+          "km": "ប្រូបាប៊ីលីតេនៃភ្លៀងធ្លាក់ថ្ងៃស្អែកគឺ ៨០%។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6050",
+      "hangul": "튀다",
+      "romanization": "twida",
+      "pos": "verb",
+      "level": 5,
+      "category": "movement",
+      "meaning": {
+        "en": "to splash, to bounce; to stand out",
+        "km": "ខ្ទាត, លោត; លេចធ្លោ"
+      },
+      "examples": [
+        {
+          "ko": "자동차가 지나가면서 옷에 흙탕물이 튀었다.",
+          "en": "Muddy water splashed on my clothes as a car went past.",
+          "km": "ពេលរថយន្តបើកកាត់ ទឹកភក់ខ្ទាតប្រឡាក់ខោអាវ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6051",
+      "hangul": "색상",
+      "romanization": "saeksang",
+      "hanja": "色相",
+      "pos": "noun",
+      "level": 5,
+      "category": "description",
+      "meaning": {
+        "en": "colour, hue",
+        "km": "ពណ៌"
+      },
+      "examples": [
+        {
+          "ko": "이 제품은 다섯 가지 색상으로 나왔다.",
+          "en": "This product comes in five colours.",
+          "km": "ផលិតផលនេះមានប្រាំពណ៌។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6052",
+      "hangul": "감염",
+      "romanization": "gamyeom",
+      "hanja": "感染",
+      "pos": "noun",
+      "level": 5,
+      "category": "health",
+      "meaning": {
+        "en": "infection",
+        "km": "ការឆ្លងរោគ"
+      },
+      "examples": [
+        {
+          "ko": "감염을 막으려면 손을 자주 씻어야 한다.",
+          "en": "To prevent infection you should wash your hands often.",
+          "km": "ដើម្បីការពារការឆ្លងរោគ ត្រូវលាងដៃឱ្យបានញឹកញាប់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6053",
+      "hangul": "전반",
+      "romanization": "jeonban",
+      "hanja": "全般",
+      "pos": "noun",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "the whole, all aspects",
+        "km": "ទូទៅ, គ្រប់ផ្នែកទាំងអស់"
+      },
+      "examples": [
+        {
+          "ko": "이번 정책은 사회 전반에 큰 영향을 미칠 것이다.",
+          "en": "This policy will have a great effect on society as a whole.",
+          "km": "គោលនយោបាយនេះនឹងមានឥទ្ធិពលខ្លាំងលើសង្គមទូទៅ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6054",
+      "hangul": "소송",
+      "romanization": "sosong",
+      "hanja": "訴訟",
+      "pos": "noun",
+      "level": 5,
+      "category": "society",
+      "meaning": {
+        "en": "lawsuit",
+        "km": "បណ្តឹង, រឿងក្តី"
+      },
+      "examples": [
+        {
+          "ko": "그는 회사를 상대로 소송을 제기했다.",
+          "en": "He filed a lawsuit against the company.",
+          "km": "គាត់បានដាក់ពាក្យបណ្តឹងប្រឆាំងនឹងក្រុមហ៊ុន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6055",
+      "hangul": "협회",
+      "romanization": "hyeophoe",
+      "hanja": "協會",
+      "pos": "noun",
+      "level": 5,
+      "category": "society",
+      "meaning": {
+        "en": "association, society",
+        "km": "សមាគម"
+      },
+      "examples": [
+        {
+          "ko": "그는 작년에 작가 협회 회장으로 뽑혔다.",
+          "en": "Last year he was elected chair of the writers' association.",
+          "km": "កាលពីឆ្នាំមុន គាត់ត្រូវបានជ្រើសរើសជាប្រធានសមាគមអ្នកនិពន្ធ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6056",
+      "hangul": "직전",
+      "romanization": "jikjeon",
+      "hanja": "直前",
+      "pos": "noun",
+      "level": 5,
+      "category": "time",
+      "meaning": {
+        "en": "just before, the moment before",
+        "km": "មុនបន្តិច, ជិតដល់ពេល"
+      },
+      "examples": [
+        {
+          "ko": "시험 직전까지 단어를 외웠다.",
+          "en": "I memorised words right up to just before the exam.",
+          "km": "ខ្ញុំបានទន្ទេញពាក្យរហូតដល់មុនប្រឡងបន្តិច។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6057",
+      "hangul": "혁명",
+      "romanization": "hyeongmyeong",
+      "hanja": "革命",
+      "pos": "noun",
+      "level": 5,
+      "category": "politics",
+      "meaning": {
+        "en": "revolution",
+        "km": "បដិវត្តន៍"
+      },
+      "examples": [
+        {
+          "ko": "인터넷은 정보 전달 방식에 혁명을 가져왔다.",
+          "en": "The internet brought a revolution in how information is delivered.",
+          "km": "អ៊ីនធឺណិតបាននាំមកនូវបដិវត្តន៍ក្នុងរបៀបបញ្ជូនព័ត៌មាន។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6058",
+      "hangul": "시위",
+      "romanization": "siwi",
+      "hanja": "示威",
+      "pos": "noun",
+      "level": 5,
+      "category": "politics",
+      "meaning": {
+        "en": "demonstration, protest",
+        "km": "បាតុកម្ម"
+      },
+      "examples": [
+        {
+          "ko": "시민들은 광장에 모여 평화적인 시위를 벌였다.",
+          "en": "Citizens gathered in the square and held a peaceful demonstration.",
+          "km": "ប្រជាពលរដ្ឋបានប្រមូលផ្តុំនៅទីលាន ហើយធ្វើបាតុកម្មដោយសន្តិវិធី។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6059",
+      "hangul": "출력",
+      "romanization": "chullyeok",
+      "hanja": "出力",
+      "pos": "noun",
+      "level": 5,
+      "category": "science",
+      "meaning": {
+        "en": "output; printing out",
+        "km": "ការបញ្ចេញ, ការបោះពុម្ពចេញ"
+      },
+      "examples": [
+        {
+          "ko": "보고서를 출력해서 회의 자료로 나눠 주었다.",
+          "en": "I printed out the report and handed it out as meeting material.",
+          "km": "ខ្ញុំបានបោះពុម្ពរបាយការណ៍ចេញ ហើយចែកជាឯកសារប្រជុំ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6060",
+      "hangul": "감성",
+      "romanization": "gamseong",
+      "hanja": "感性",
+      "pos": "noun",
+      "level": 5,
+      "category": "emotion",
+      "meaning": {
+        "en": "sensibility, emotional sensitivity",
+        "km": "អារម្មណ៍ញាណ, ភាពរំជួលចិត្ត"
+      },
+      "examples": [
+        {
+          "ko": "이 광고는 소비자의 감성을 자극한다.",
+          "en": "This advertisement appeals to consumers' emotions.",
+          "km": "ការផ្សាយពាណិជ្ជកម្មនេះជំរុញអារម្មណ៍របស់អ្នកប្រើប្រាស់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6061",
+      "hangul": "개요",
+      "romanization": "gaeyo",
+      "hanja": "槪要",
+      "pos": "noun",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "outline, summary",
+        "km": "សេចក្តីសង្ខេប, គ្រោងទូទៅ"
+      },
+      "examples": [
+        {
+          "ko": "발표를 시작하기 전에 사업 개요를 설명하겠습니다.",
+          "en": "Before starting the presentation, I will explain the outline of the project.",
+          "km": "មុនចាប់ផ្តើមបទបង្ហាញ ខ្ញុំនឹងពន្យល់សេចក្តីសង្ខេបនៃគម្រោង។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6062",
+      "hangul": "반하다",
+      "romanization": "banhada",
+      "pos": "verb",
+      "level": 5,
+      "category": "emotion",
+      "meaning": {
+        "en": "to fall for, to be captivated by",
+        "km": "ជក់ចិត្ត, លង់ស្នេហ៍"
+      },
+      "examples": [
+        {
+          "ko": "나는 그 도시의 아름다운 야경에 반했다.",
+          "en": "I fell for the city's beautiful night view.",
+          "km": "ខ្ញុំជក់ចិត្តនឹងទេសភាពពេលយប់ដ៏ស្រស់ស្អាតនៃទីក្រុងនោះ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6063",
+      "hangul": "원장",
+      "romanization": "wonjang",
+      "hanja": "院長",
+      "pos": "noun",
+      "level": 5,
+      "category": "work",
+      "meaning": {
+        "en": "director (of a hospital, institute or academy)",
+        "km": "នាយក (មន្ទីរពេទ្យ ឬវិទ្យាស្ថាន)"
+      },
+      "examples": [
+        {
+          "ko": "병원 원장이 직접 환자들을 찾아가 위로했다.",
+          "en": "The hospital director visited the patients in person to comfort them.",
+          "km": "នាយកមន្ទីរពេទ្យបានទៅសួរសុខទុក្ខអ្នកជំងឺដោយផ្ទាល់។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6064",
+      "hangul": "노예",
+      "romanization": "noye",
+      "hanja": "奴隸",
+      "pos": "noun",
+      "level": 5,
+      "category": "society",
+      "meaning": {
+        "en": "slave",
+        "km": "ទាសករ"
+      },
+      "examples": [
+        {
+          "ko": "돈의 노예가 되어서는 행복할 수 없다.",
+          "en": "You cannot be happy if you become a slave to money.",
+          "km": "បើក្លាយជាទាសករនៃលុយ មិនអាចមានសុភមង្គលបានទេ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6065",
+      "hangul": "광장",
+      "romanization": "gwangjang",
+      "hanja": "廣場",
+      "pos": "noun",
+      "level": 5,
+      "category": "place",
+      "meaning": {
+        "en": "square, plaza",
+        "km": "ទីលាន"
+      },
+      "examples": [
+        {
+          "ko": "시청 앞 광장에서 음악회가 열렸다.",
+          "en": "A concert was held in the square in front of the city hall.",
+          "km": "មានការប្រគំតន្ត្រីនៅទីលានមុខសាលាក្រុង។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6066",
+      "hangul": "흔하다",
+      "romanization": "heunhada",
+      "pos": "adjective",
+      "level": 5,
+      "category": "degree",
+      "meaning": {
+        "en": "to be common, to be commonplace",
+        "km": "មានច្រើន, ជារឿងធម្មតា"
+      },
+      "examples": [
+        {
+          "ko": "요즘은 혼자 사는 사람이 흔하다.",
+          "en": "People living alone are common these days.",
+          "km": "សព្វថ្ងៃនេះ មនុស្សរស់នៅម្នាក់ឯងជារឿងធម្មតា។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6067",
+      "hangul": "조합",
+      "romanization": "johap",
+      "hanja": "組合",
+      "pos": "noun",
+      "level": 5,
+      "category": "abstract",
+      "meaning": {
+        "en": "combination; union, cooperative",
+        "km": "ការផ្សំ; សហជីព, សហករណ៍"
+      },
+      "examples": [
+        {
+          "ko": "두 색의 조합이 생각보다 잘 어울린다.",
+          "en": "The combination of the two colours goes together better than expected.",
+          "km": "ការផ្សំពណ៌ទាំងពីរនេះស៊ីគ្នាល្អជាងការគិត។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6068",
+      "hangul": "오류",
+      "romanization": "oryu",
+      "hanja": "誤謬",
+      "pos": "noun",
+      "level": 5,
+      "category": "science",
+      "meaning": {
+        "en": "error, mistake",
+        "km": "កំហុស (ប្រព័ន្ធ ឬទិន្នន័យ)"
+      },
+      "examples": [
+        {
+          "ko": "프로그램에 오류가 생겨서 다시 설치했다.",
+          "en": "An error occurred in the program, so I reinstalled it.",
+          "km": "កម្មវិធីមានកំហុស ដូច្នេះខ្ញុំបានដំឡើងវាឡើងវិញ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6069",
+      "hangul": "완료",
+      "romanization": "wallyo",
+      "hanja": "完了",
+      "pos": "noun",
+      "level": 5,
+      "category": "work",
+      "meaning": {
+        "en": "completion",
+        "km": "ការបញ្ចប់រួចរាល់"
+      },
+      "examples": [
+        {
+          "ko": "공사는 올해 말에 완료될 예정이다.",
+          "en": "The construction is due to be completed at the end of this year.",
+          "km": "ការសាងសង់គ្រោងនឹងបញ្ចប់រួចរាល់នៅចុងឆ្នាំនេះ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6070",
+      "hangul": "잔인하다",
+      "romanization": "janinhada",
+      "hanja": "殘忍하다",
+      "pos": "adjective",
+      "level": 5,
+      "category": "description",
+      "meaning": {
+        "en": "to be cruel, to be brutal",
+        "km": "ឃោរឃៅ, សាហាវ"
+      },
+      "examples": [
+        {
+          "ko": "동물을 그렇게 다루는 것은 너무 잔인하다.",
+          "en": "Treating animals like that is too cruel.",
+          "km": "ការប្រព្រឹត្តចំពោះសត្វបែបនោះឃោរឃៅពេក។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6071",
+      "hangul": "시나리오",
+      "romanization": "sinario",
+      "pos": "noun",
+      "level": 5,
+      "category": "culture",
+      "meaning": {
+        "en": "scenario, screenplay",
+        "km": "ស្គ្រីបរឿង, សេណារីយ៉ូ"
+      },
+      "examples": [
+        {
+          "ko": "그 감독은 직접 시나리오를 쓰고 영화를 만든다.",
+          "en": "That director writes the screenplay himself and makes the film.",
+          "km": "អ្នកដឹកនាំរឿងនោះសរសេរស្គ្រីបដោយខ្លួនឯង ហើយផលិតភាពយន្ត។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6072",
+      "hangul": "교육부",
+      "romanization": "gyoyukbu",
+      "hanja": "敎育部",
+      "pos": "noun",
+      "level": 5,
+      "category": "politics",
+      "meaning": {
+        "en": "Ministry of Education",
+        "km": "ក្រសួងអប់រំ"
+      },
+      "examples": [
+        {
+          "ko": "교육부는 새로운 입시 제도를 발표했다.",
+          "en": "The Ministry of Education announced a new university entrance system.",
+          "km": "ក្រសួងអប់រំបានប្រកាសប្រព័ន្ធប្រឡងចូលសាកលវិទ្យាល័យថ្មី។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6073",
+      "hangul": "항공사",
+      "romanization": "hanggongsa",
+      "hanja": "航空社",
+      "pos": "noun",
+      "level": 5,
+      "category": "transport",
+      "meaning": {
+        "en": "airline",
+        "km": "ក្រុមហ៊ុនអាកាសចរណ៍"
+      },
+      "examples": [
+        {
+          "ko": "그 항공사는 다음 달부터 새 노선을 운영한다.",
+          "en": "That airline will operate a new route from next month.",
+          "km": "ក្រុមហ៊ុនអាកាសចរណ៍នោះនឹងដំណើរការខ្សែហោះហើរថ្មីចាប់ពីខែក្រោយ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6074",
+      "hangul": "질리다",
+      "romanization": "jillida",
+      "pos": "verb",
+      "level": 5,
+      "category": "emotion",
+      "meaning": {
+        "en": "to be fed up with, to be sick of",
+        "km": "ធុញទ្រាន់, ឆ្អែតឆ្អន់"
+      },
+      "examples": [
+        {
+          "ko": "매일 같은 음식만 먹었더니 이제 질렸다.",
+          "en": "I have eaten the same food every day and now I am sick of it.",
+          "km": "ខ្ញុំញ៉ាំតែម្ហូបដដែលរាល់ថ្ងៃ ឥឡូវធុញទ្រាន់ហើយ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    },
+    {
+      "id": "vocab.6075",
+      "hangul": "재단",
+      "romanization": "jaedan",
+      "hanja": "財團",
+      "pos": "noun",
+      "level": 5,
+      "category": "society",
+      "meaning": {
+        "en": "foundation (organisation)",
+        "km": "មូលនិធិ"
+      },
+      "examples": [
+        {
+          "ko": "그 재단은 가난한 학생들에게 장학금을 준다.",
+          "en": "The foundation gives scholarships to poor students.",
+          "km": "មូលនិធិនោះផ្តល់អាហារូបករណ៍ដល់សិស្សក្រីក្រ។"
+        }
+      ],
+      "review": "pending",
+      "source": {
+        "origin": "imported",
+        "name": "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer)",
+        "license": "KOGL Type 1; CC BY 4.0",
+        "url": "https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621"
+      }
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 {
   "credits" : [
+    "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer) · KOGL Type 1; CC BY 4.0",
     "Wiktionary (meaning); HanguStep (examples, Khmer) · CC BY-SA 4.0"
   ],
   "grammarCount" : 210,
   "license" : "CC BY 4.0",
-  "pendingReview" : 5910,
-  "questionCount" : 3970,
+  "pendingReview" : 6360,
+  "questionCount" : 4270,
   "sourceName" : "HanguStep content library",
-  "version" : 10,
-  "vocabularyCount" : 1730
+  "version" : 11,
+  "vocabularyCount" : 1880
 }

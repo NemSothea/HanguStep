@@ -20,6 +20,10 @@ Pipeline and rules: `Tools/topik-corpus/README.md`, ADR-010.
 2. `swift run --build-system swiftbuild content-lint generate-questions` (rewrites generated questions and `summary.json`).
 3. Bump `version` in `Content/package.json`, then `swift run --build-system swiftbuild content-lint` and `swift test --build-system swiftbuild`.
 
+## Adding vocabulary (levels 5 and 6)
+
+Source and rules: ADR-015 (amendment of 2026-12-04). Words come from the National Institute of Korean Language graded list, ordered by the Shiberu frequency list; past papers are not used. Write meanings, Khmer and examples yourself, give each word the two-source `source` block used in `vocabulary/level5-a.json`, then follow steps 2 and 3 above. Next free ids: see the last file of each level.
+
 ## Adding grammar or authored questions
 
 Append to `grammar/level4.json` / `questions/authored-level4.json` (format: `CONTENT_FORMAT.md`), bump the version, lint, test. Levels 5 and 6 use `grammar/level5.json`, `grammar/level6.json` and the matching `questions/authored-level*.json`; how those patterns are chosen: ADR-015.

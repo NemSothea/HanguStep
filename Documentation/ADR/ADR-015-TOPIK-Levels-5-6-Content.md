@@ -35,7 +35,19 @@ Two facts limit how the content can be chosen:
 - Abstract terms are where an AI-drafted Khmer gloss is most likely to be wrong. The pending-review count grows by three per pattern (the pattern and its two questions) and by one per word and task.
 - The bundle and first import grow: about 1,200 generated questions at the full vocabulary scope. Launch time is checked against `LaunchPerformanceTests` in the first vocabulary batch.
 
+## Amendment (2026-12-04): vocabulary source
+
+Research on 2026-12-04 (report kept outside git in `reports/Advanced TOPIK vocabulary sources.md`) changed Decision 3. Approved by the product owner the same day.
+
+- **Past papers are not used for levels 5-6.** On 2026-12-02 the TOPIK office posted a notice forbidding unauthorised collection and use of exam items for generative-AI training and service development. Whether a frequency count falls under it is unclear, so the papers stay out of this work. The TOPIK office publishes no advanced word list.
+- **Level labels come from the National Institute of Korean Language.** The 2017 report 「국제 통용 한국어 표준 교육과정 적용 연구(4단계)」, appendix 1, grades 10,635 words from 1급 to 6급 (2,365 at 5급, 2,580 at 6급). It is published under KOGL Type 1 (attribution; derivatives allowed): https://klp.korean.go.kr/kcenter/intnsnal/intnal/view.do?organizationSeq=2621. These are curriculum grades, not labels issued by the TOPIK office.
+- **Order within a level** follows the Shiberu Korean Word Frequency List 2026 by Shiberu (https://shiberu.app/korean-frequency-list), CC BY 4.0. Half of its weight is subtitles and comments, so it decides which words come first, never the level.
+- **Selection.** Take the graded words of the level, drop those already in the library, affixes, one-syllable homographs, proper nouns and vulgar words, and take the most frequent first. Text extraction from the PDF recovered 2,373 of the 2,365 level 5 entries and 2,552 of the 2,580 level 6 entries (homograph variants counted separately), which is enough for a 300-word pick per level.
+- **Meanings, Khmer and examples are written by us.** Nothing is copied from the list's guide phrases or from a dictionary. Each word carries `source.origin = imported` naming both sources, so the word detail screen and Settings show the credit.
+- **Grammar stays curated** (Decision 2). Appendix 2 of the same report grades 336 grammar items (56 each at 5급 and 6급). A rough text match on 2026-12-04 placed about a third of our 70 patterns at the same level, a few one level apart, and did not find many of the others, largely because the list treats fixed expressions such as N에 불과하다 as vocabulary. No pattern was moved.
+
 ## Batches
 
 - Batch 1 (2026-12-04): 40 level 5 grammar patterns (`grammar.0501` to `grammar.0540`) in `grammar/level5.json`, 80 fill-in questions (`q.gf.0601` to `q.gf.0680`) in `questions/authored-level5.json`. Content version 9.
 - Batch 2 (2026-12-04): 30 level 6 grammar patterns (`grammar.0601` to `grammar.0630`) in `grammar/level6.json`, 60 fill-in questions (`q.gf.0681` to `q.gf.0740`) in `questions/authored-level6.json`. Content version 10.
+- Batch 3 (2026-12-04): 150 level 5 words (`vocab.6001` to `vocab.6150`) in `vocabulary/level5-a.json` and `level5-b.json`, 300 generated meaning questions. Content version 11.
