@@ -38,3 +38,4 @@ Two facts limit how the content can be chosen:
 ## Batches
 
 - Batch 1 (2026-12-04): 40 level 5 grammar patterns (`grammar.0501` to `grammar.0540`) in `grammar/level5.json`, 80 fill-in questions (`q.gf.0601` to `q.gf.0680`) in `questions/authored-level5.json`. Content version 9.
+- Batch 2 (2026-12-04): 30 level 6 grammar patterns (`grammar.0601` to `grammar.0630`) in `grammar/level6.json`, 60 fill-in questions (`q.gf.0681` to `q.gf.0740`) in `questions/authored-level6.json`. Content version 10.
