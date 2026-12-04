@@ -263,6 +263,18 @@ The product owner asked for a score. No free source can judge correctness or lev
 - It is computed from the saved attempt and its topic (`SpeakingPracticeScore`, Domain) and never stored, so the weights can change without a migration. It is shown on the attempt, in the topic's answer list and in the speaking history.
 - The equal weights are a first guess, not measured.
 
+## Amendment 5 (2026-12-04): levels 5 and 6
+
+ADR-015 adds speaking topics at levels 5 and 6. Approved by the product owner with that ADR's plan.
+
+- **Picker.** The speaking screen offers every level that has at least one topic, lowest first, instead of a fixed level 3 and level 4. A saved level with no topics falls back to the lowest level offered. Picking stays strictly within the chosen level.
+- **Task types.** Levels 5 and 6 use `completeConversation` and `giveOpinion` only. Short personal questions (`answerQuestion`) stay at level 3.
+- **What the levels mean here.** Level 5: a social or workplace issue; weigh both sides, take a position and support it, in about 150 to 180 syllables, with a level 5 connective or expression as the target grammar. Level 6: an abstract or public-policy issue; define terms, compare views, answer an objection and conclude, in about 180 to 220 syllables, with a level 6 pattern as the target. These are our descriptors, not the TOPIK office's (ADR-015 Decision 4).
+- **Timing** stays as at level 4: 40 seconds to prepare and 60 to answer for a conversation, 70 and 80 for an opinion.
+- **Organisations** named in a topic are fictional (for example 한빛시, 푸른숲 봉사회, 새솔출판사).
+- **Matching.** Grammar match fragments are whole syllables (`할바에`, `른나머지`), because the offline check compares decomposed text and a fragment that starts with a bare consonant letter never matches a syllable-final consonant.
+- The offline checks and practice score are unchanged; they do not judge level.
+
 ## Appendix A: task format and samples
 
 `speaking/*.json` holds `{"tasks": [...]}`. Ids are `s.<level>.NNN` and are never reused. `match` fragments are compared without whitespace, in NFD. Rules for `content-lint`: non-empty `prompt`, `translation.en`, `translation.km`, `modelAnswer`, `tips.en`; `prepSeconds` and `answerSeconds` above zero; 2 or 3 hints; every hint and the grammar pattern has at least one `match` fragment that occurs in the task's own `modelAnswer`; `grammar.id`, when present, exists in the library; `completeConversation` needs `material`. Khmer text ships as `review: pending` until a native reviewer confirms it (CONTENT_FORMAT §7).

@@ -1,0 +1,801 @@
+{
+  "tasks": [
+    {
+      "id": "s.5.001",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "재택근무를 늘리는 회사가 많아지고 있습니다. 재택근무의 장점과 단점을 함께 이야기하고, 회사가 재택근무를 확대해야 하는지에 대한 자신의 생각을 말하십시오.",
+      "translation": {
+        "en": "More and more companies are increasing working from home. Talk about both its advantages and disadvantages, and say whether you think companies should expand it.",
+        "km": "ក្រុមហ៊ុនកាន់តែច្រើនកំពុងបង្កើនការធ្វើការពីផ្ទះ។ សូមនិយាយអំពីគុណសម្បត្តិ និងគុណវិបត្តិរបស់វា ហើយប្រាប់មតិរបស់អ្នកថា តើក្រុមហ៊ុនគួរពង្រីកការធ្វើការពីផ្ទះឬទេ។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "효율",
+          "match": [
+            "효율"
+          ],
+          "en": "efficiency",
+          "km": "ប្រសិទ្ធភាព"
+        },
+        {
+          "ko": "소통",
+          "match": [
+            "소통"
+          ],
+          "en": "communication",
+          "km": "ការប្រាស្រ័យទាក់ទង"
+        },
+        {
+          "ko": "균형",
+          "match": [
+            "균형"
+          ],
+          "en": "balance",
+          "km": "តុល្យភាព"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0539",
+        "pattern": "-(으)ㄴ/는 한편",
+        "match": [
+          "는한편",
+          "은한편",
+          "한한편"
+        ]
+      },
+      "modelAnswer": "재택근무는 출퇴근 시간을 줄여 업무 효율을 높이는 한편 동료와의 소통을 어렵게 만든다는 단점도 있습니다. 혼자 일하다 보면 작은 문제도 바로 묻기 어렵고 팀의 분위기를 느끼기도 힘듭니다. 그래서 저는 재택근무를 무조건 늘리기보다 일주일에 이삼 일만 집에서 일하는 방식이 바람직하다고 생각합니다. 이렇게 하면 개인의 생활과 일 사이의 균형을 지키면서도 협업에 필요한 만남을 유지할 수 있을 것입니다.",
+      "tips": {
+        "en": "Give one advantage and one disadvantage in a single sentence with -는 한편, then propose a middle way.",
+        "km": "លើកគុណសម្បត្តិមួយ និងគុណវិបត្តិមួយក្នុងប្រយោគតែមួយដោយប្រើ -는 한편 រួចស្នើផ្លូវកណ្តាល។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.002",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "학생들이 숙제를 할 때 인공지능을 사용하는 일이 늘고 있습니다. 이에 대한 자신의 생각을 근거를 들어 말하십시오.",
+      "translation": {
+        "en": "Students are increasingly using artificial intelligence for homework. Give your view on this with reasons.",
+        "km": "សិស្សកាន់តែច្រើនកំពុងប្រើបញ្ញាសិប្បនិម្មិតពេលធ្វើកិច្ចការផ្ទះ។ សូមប្រាប់មតិរបស់អ្នកអំពីរឿងនេះ ដោយលើកហេតុផល។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "인공지능",
+          "match": [
+            "인공지능"
+          ],
+          "en": "artificial intelligence",
+          "km": "បញ្ញាសិប្បនិម្មិត"
+        },
+        {
+          "ko": "의존하다",
+          "match": [
+            "의존"
+          ],
+          "en": "to depend on",
+          "km": "ពឹងផ្អែក"
+        },
+        {
+          "ko": "판단력",
+          "match": [
+            "판단력"
+          ],
+          "en": "judgement",
+          "km": "សមត្ថភាពវិនិច្ឆ័យ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0503",
+        "pattern": "-기 십상이다",
+        "match": [
+          "기십상"
+        ]
+      },
+      "modelAnswer": "저는 인공지능을 숙제에 사용하는 것 자체가 나쁘다고 생각하지 않습니다. 모르는 개념을 쉽게 설명해 주기 때문에 좋은 학습 도구가 될 수 있습니다. 그러나 답을 그대로 베껴 내면 스스로 생각하는 힘을 잃기 십상입니다. 특히 학생 때부터 기계에 의존하는 습관이 생기면 정보를 비판적으로 보는 판단력이 자라기 어렵습니다. 따라서 학교는 인공지능을 금지하기보다 어떻게 사용하는 것이 올바른지를 가르쳐야 한다고 봅니다.",
+      "tips": {
+        "en": "Accept the benefit first, then warn of the risk with -기 십상이다, and end with what schools should do.",
+        "km": "ទទួលស្គាល់អត្ថប្រយោជន៍ជាមុន បន្ទាប់មកព្រមានពីហានិភ័យដោយប្រើ -기 십상이다 ហើយបញ្ចប់ដោយអ្វីដែលសាលាគួរធ្វើ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.003",
+      "type": "completeConversation",
+      "level": 5,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: I want to quit my stable company and open a small café. But my whole family is against it, so I'm torn. What should I do?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ខ្ញុំចង់លាឈប់ពីក្រុមហ៊ុនដែលមានស្ថិរភាព ហើយបើកហាងកាហ្វេតូចមួយ។ ប៉ុន្តែក្រុមគ្រួសារទាំងអស់ជំទាស់ ដូច្នេះខ្ញុំពិបាកចិត្ត។ តើគួរធ្វើយ៉ាងណា?"
+      },
+      "material": "여자: 안정적인 회사를 그만두고 작은 카페를 차리고 싶어요. 그런데 가족들이 모두 반대해서 고민이에요. 어떻게 하면 좋을까요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "안정",
+          "match": [
+            "안정"
+          ],
+          "en": "stability",
+          "km": "ស្ថិរភាព"
+        },
+        {
+          "ko": "위험",
+          "match": [
+            "위험"
+          ],
+          "en": "risk",
+          "km": "ហានិភ័យ"
+        },
+        {
+          "ko": "준비",
+          "match": [
+            "준비"
+          ],
+          "en": "preparation",
+          "km": "ការត្រៀម"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0509",
+        "pattern": "-(으)ㄹ 바에(야)",
+        "match": [
+          "할바에",
+          "을바에",
+          "일바에"
+        ]
+      },
+      "modelAnswer": "가족들이 걱정하는 마음도 이해가 돼요. 회사를 그만두면 안정적인 수입이 없어지니까 위험이 클 수밖에 없지요. 하지만 평생 후회하면서 원하지 않는 일을 할 바에야 한번 도전해 보는 게 낫다고 생각해요. 다만 지금 바로 그만두기보다 주말에 카페에서 일해 보면서 충분히 준비를 하세요. 구체적인 계획을 보여 드리면 가족들도 마음을 바꿀지도 몰라요.",
+      "tips": {
+        "en": "Acknowledge the family's worry, support the dream with -(으)ㄹ 바에야, and add a practical condition.",
+        "km": "ទទួលស្គាល់ការព្រួយបារម្ភរបស់គ្រួសារ គាំទ្រក្តីស្រមៃដោយប្រើ -(으)ㄹ 바에야 ហើយបន្ថែមលក្ខខណ្ឌជាក់ស្តែងមួយ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.004",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "고령화가 빠르게 진행되면서 노인 일자리 문제가 중요해지고 있습니다. 사회가 노인들에게 일할 기회를 더 많이 주어야 하는지에 대해 말하십시오.",
+      "translation": {
+        "en": "With the population ageing fast, jobs for older people are becoming an important issue. Say whether society should give older people more chances to work.",
+        "km": "ដោយសារភាពចាស់ជរានៃប្រជាជនកើនឡើងយ៉ាងលឿន បញ្ហាការងារសម្រាប់មនុស្សចាស់កំពុងក្លាយជារឿងសំខាន់។ សូមនិយាយថា តើសង្គមគួរផ្តល់ឱកាសធ្វើការច្រើនជាងនេះដល់មនុស្សចាស់ឬទេ។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "고령화",
+          "match": [
+            "고령화"
+          ],
+          "en": "population ageing",
+          "km": "ភាពចាស់ជរានៃប្រជាជន"
+        },
+        {
+          "ko": "일자리",
+          "match": [
+            "일자리"
+          ],
+          "en": "job",
+          "km": "ការងារ"
+        },
+        {
+          "ko": "경험",
+          "match": [
+            "경험"
+          ],
+          "en": "experience",
+          "km": "បទពិសោធន៍"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0535",
+        "pattern": "N을/를 비롯해(서)",
+        "match": [
+          "비롯해",
+          "비롯한"
+        ]
+      },
+      "modelAnswer": "저는 사회가 노인들에게 일할 기회를 더 많이 주어야 한다고 생각합니다. 고령화로 일할 사람이 줄어드는 상황에서 노인들의 경험은 소중한 자원입니다. 또한 일을 하면 소득이 생길 뿐 아니라 사람들과 어울리면서 건강도 지킬 수 있습니다. 이를 위해 정부를 비롯해 기업과 지역 사회가 함께 노인에게 맞는 일자리를 만들어야 합니다. 예를 들어 짧은 시간 동안 일할 수 있는 상담이나 교육 같은 일이 좋을 것입니다.",
+      "tips": {
+        "en": "Give two benefits, name who should act with N을/를 비롯해, and finish with a concrete example.",
+        "km": "លើកអត្ថប្រយោជន៍ពីរ ដាក់ឈ្មោះអ្នកដែលគួរចាត់វិធានការដោយប្រើ N을/를 비롯해 ហើយបញ្ចប់ដោយឧទាហរណ៍ជាក់ស្តែង។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.005",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "카페와 식당에서 일회용 컵 사용을 금지하는 규제에 대해 어떻게 생각합니까? 찬성 또는 반대 입장을 정해 이유와 함께 말하십시오.",
+      "translation": {
+        "en": "What do you think of rules banning disposable cups in cafés and restaurants? Take a side, for or against, and give reasons.",
+        "km": "តើអ្នកគិតយ៉ាងណាចំពោះបទបញ្ញត្តិហាមប្រើកែវប្រើម្តងចោលនៅហាងកាហ្វេ និងភោជនីយដ្ឋាន? សូមជ្រើសរើសជំហរគាំទ្រ ឬប្រឆាំង ហើយលើកហេតុផល។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "환경",
+          "match": [
+            "환경"
+          ],
+          "en": "environment",
+          "km": "បរិស្ថាន"
+        },
+        {
+          "ko": "규제",
+          "match": [
+            "규제"
+          ],
+          "en": "regulation",
+          "km": "បទបញ្ញត្តិ"
+        },
+        {
+          "ko": "습관",
+          "match": [
+            "습관"
+          ],
+          "en": "habit",
+          "km": "ទម្លាប់"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0501",
+        "pattern": "-(으)ㅁ에도 불구하고 / N에도 불구하고",
+        "match": [
+          "에도불구하고"
+        ]
+      },
+      "modelAnswer": "저는 일회용 컵 사용을 금지하는 규제에 찬성합니다. 많은 사람들이 환경 보호의 필요성을 알고 있음에도 불구하고 편리하다는 이유로 일회용품을 계속 사용하고 있습니다. 이런 습관은 개인의 노력만으로는 바뀌기 어렵기 때문에 제도가 필요합니다. 물론 처음에는 가게 주인과 손님 모두 불편을 느낄 것입니다. 그러나 개인 컵을 가져오면 할인해 주는 방법을 함께 시행한다면 사람들도 점차 익숙해질 것이라고 생각합니다.",
+      "tips": {
+        "en": "State your side first, explain the gap between knowing and doing with -(으)ㅁ에도 불구하고, then answer the obvious objection.",
+        "km": "បញ្ជាក់ជំហររបស់អ្នកជាមុន ពន្យល់ពីគម្លាតរវាងការដឹង និងការធ្វើដោយប្រើ -(으)ㅁ에도 불구하고 រួចឆ្លើយនឹងការជំទាស់ដែលច្បាស់ៗ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.006",
+      "type": "completeConversation",
+      "level": 5,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: The Hanbit City cultural centre construction is already a year behind because of budget problems. I don't know whether to carry on or stop it even now.",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ការសាងសង់មជ្ឈមណ្ឌលវប្បធម៌ក្រុងហានប៊ីត យឺតពេលមួយឆ្នាំរួចហើយ ដោយសារបញ្ហាថវិកា។ ខ្ញុំមិនដឹងថាគួរបន្ត ឬបញ្ឈប់វាឥឡូវនេះទេ។"
+      },
+      "material": "여자: 한빛시 문화 센터 공사가 예산 문제로 벌써 1년이나 늦어지고 있어요. 이대로 계속 진행해야 할지 지금이라도 중단해야 할지 모르겠어요.\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "예산",
+          "match": [
+            "예산"
+          ],
+          "en": "budget",
+          "km": "ថវិកា"
+        },
+        {
+          "ko": "일정",
+          "match": [
+            "일정"
+          ],
+          "en": "schedule",
+          "km": "កាលវិភាគ"
+        },
+        {
+          "ko": "주민",
+          "match": [
+            "주민"
+          ],
+          "en": "residents",
+          "km": "ប្រជាពលរដ្ឋ"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0537",
+        "pattern": "N에 달려 있다",
+        "match": [
+          "에달려"
+        ]
+      },
+      "modelAnswer": "이미 많은 예산이 들어간 상황이라 지금 중단하면 그 돈이 모두 낭비될 수 있어요. 그렇다고 무조건 계속하는 것도 위험하다고 생각해요. 결국 이 사업의 성패는 주민들이 그 시설을 실제로 얼마나 이용하느냐에 달려 있어요. 그러니까 먼저 주민들의 의견을 다시 조사해 보고 필요하다면 규모를 줄여서라도 일정을 새로 짜는 게 좋겠어요.",
+      "tips": {
+        "en": "Weigh both options, name the deciding factor with N에 달려 있다, and suggest a next step.",
+        "km": "ថ្លឹងថ្លែងជម្រើសទាំងពីរ ដាក់ឈ្មោះកត្តាសម្រេចដោយប្រើ N에 달려 있다 ហើយស្នើជំហានបន្ទាប់។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.007",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "청소년의 SNS 사용 시간을 법으로 제한해야 한다는 주장이 있습니다. 이에 대한 자신의 의견을 말하십시오.",
+      "translation": {
+        "en": "Some argue that teenagers' social media time should be limited by law. Give your opinion on this.",
+        "km": "មានការអះអាងថា រយៈពេលប្រើបណ្តាញសង្គមរបស់យុវវ័យគួរត្រូវកំណត់ដោយច្បាប់។ សូមប្រាប់មតិរបស់អ្នកអំពីរឿងនេះ។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "중독",
+          "match": [
+            "중독"
+          ],
+          "en": "addiction",
+          "km": "ការញៀន"
+        },
+        {
+          "ko": "자율",
+          "match": [
+            "자율"
+          ],
+          "en": "autonomy, self-regulation",
+          "km": "ស្វ័យភាព"
+        },
+        {
+          "ko": "사생활",
+          "match": [
+            "사생활"
+          ],
+          "en": "private life",
+          "km": "ជីវិតឯកជន"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0512",
+        "pattern": "-(으)ㄹ지라도",
+        "match": [
+          "일지라도",
+          "할지라도",
+          "을지라도"
+        ]
+      },
+      "modelAnswer": "저는 청소년의 SNS 사용 시간을 법으로 제한하는 데에 반대합니다. SNS 중독이 심각한 문제인 것은 사실입니다. 하지만 아무리 좋은 목적일지라도 국가가 개인의 사생활까지 감시하는 것은 지나치다고 생각합니다. 게다가 법으로 막으면 청소년들은 다른 방법을 찾아낼 것입니다. 그보다는 가정과 학교에서 스스로 사용 시간을 조절하는 자율의 힘을 길러 주는 교육이 더 효과적일 것입니다.",
+      "tips": {
+        "en": "Admit the problem, reject the law with -(으)ㄹ지라도, and offer an alternative.",
+        "km": "ទទួលស្គាល់បញ្ហា បដិសេធច្បាប់ដោយប្រើ -(으)ㄹ지라도 ហើយស្នើជម្រើសផ្សេង។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.008",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "사람들은 흔히 돈이나 직위로 성공을 판단합니다. 성공의 기준은 무엇이라고 생각하는지 말하십시오.",
+      "translation": {
+        "en": "People often judge success by money or position. Say what you think the measure of success is.",
+        "km": "មនុស្សជាទូទៅវាយតម្លៃភាពជោគជ័យតាមរយៈលុយ ឬតំណែង។ សូមប្រាប់ថាអ្នកគិតថាអ្វីជារង្វាស់នៃភាពជោគជ័យ។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "기준",
+          "match": [
+            "기준"
+          ],
+          "en": "standard, measure",
+          "km": "រង្វាស់"
+        },
+        {
+          "ko": "만족",
+          "match": [
+            "만족"
+          ],
+          "en": "satisfaction",
+          "km": "ការពេញចិត្ត"
+        },
+        {
+          "ko": "행복",
+          "match": [
+            "행복"
+          ],
+          "en": "happiness",
+          "km": "សុភមង្គល"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0527",
+        "pattern": "-기 나름이다 / N 나름이다",
+        "match": [
+          "나름"
+        ]
+      },
+      "modelAnswer": "저는 성공의 기준이 사람마다 다르다고 생각합니다. 많은 돈을 벌어도 매일 불행하다고 느낀다면 그 삶을 성공했다고 말하기 어렵습니다. 반대로 수입은 많지 않아도 자기 일에 만족하며 가족과 행복하게 지내는 사람도 있습니다. 결국 성공은 남의 평가보다 자신이 어떻게 생각하기 나름입니다. 그래서 저는 다른 사람과 비교하기보다 제가 세운 목표에 조금씩 가까워지는 것을 성공이라고 부르고 싶습니다.",
+      "tips": {
+        "en": "Contrast two kinds of life, conclude with -기 나름이다, and give your own definition.",
+        "km": "ប្រៀបធៀបជីវិតពីរបែប សន្និដ្ឋានដោយប្រើ -기 나름이다 ហើយផ្តល់និយមន័យផ្ទាល់ខ្លួន។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.009",
+      "type": "completeConversation",
+      "level": 5,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: I've had so much work lately that I often skip lunch. I can't rest at weekends either. I suppose there's nothing I can do about it for now?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ថ្មីៗនេះ ការងារច្រើនពេក ខ្ញុំរំលងអាហារថ្ងៃត្រង់ញឹកញាប់។ ចុងសប្តាហ៍ក៏មិនបានសម្រាកដែរ។ ប៉ុន្តែឥឡូវនេះគ្មានជម្រើសទេមែនទេ?"
+      },
+      "material": "여자: 요즘 일이 너무 많아서 점심을 거르는 날이 많아요. 주말에도 쉬지 못하고요. 그래도 지금은 어쩔 수 없겠죠?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "건강",
+          "match": [
+            "건강"
+          ],
+          "en": "health",
+          "km": "សុខភាព"
+        },
+        {
+          "ko": "휴식",
+          "match": [
+            "휴식"
+          ],
+          "en": "rest",
+          "km": "ការសម្រាក"
+        },
+        {
+          "ko": "거르다",
+          "match": [
+            "거르",
+            "걸러"
+          ],
+          "en": "to skip (a meal)",
+          "km": "រំលង (អាហារ)"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0515",
+        "pattern": "-기 일쑤이다",
+        "match": [
+          "기일쑤"
+        ]
+      },
+      "modelAnswer": "저도 작년에 비슷한 경험이 있어서 그 마음을 잘 알아요. 그때 저도 바쁘다는 핑계로 식사를 거르기 일쑤였는데 결국 위염에 걸려서 일주일이나 쉬어야 했어요. 건강을 잃으면 일도 제대로 할 수 없잖아요. 아무리 바빠도 점심은 간단하게라도 꼭 챙겨 드시고, 일주일에 하루는 휴식 시간으로 정해 두세요. 그리고 일이 너무 많으면 팀장님께 솔직하게 말씀드려 보는 것도 방법이에요.",
+      "tips": {
+        "en": "Share a similar experience with -기 일쑤이다, explain the cost, then give two concrete pieces of advice.",
+        "km": "ចែករំលែកបទពិសោធន៍ស្រដៀងគ្នាដោយប្រើ -기 일쑤이다 ពន្យល់ពីផលវិបាក រួចផ្តល់ដំបូន្មានជាក់ស្តែងពីរ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.010",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "어린 나이부터 외국어를 가르치는 조기 교육이 유행하고 있습니다. 외국어 조기 교육에 대한 자신의 생각을 말하십시오.",
+      "translation": {
+        "en": "Teaching foreign languages from a very young age has become popular. Give your view on early foreign-language education.",
+        "km": "ការបង្រៀនភាសាបរទេសតាំងពីវ័យក្មេងកំពុងពេញនិយម។ សូមប្រាប់មតិរបស់អ្នកអំពីការអប់រំភាសាបរទេសតាំងពីតូច។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "모국어",
+          "match": [
+            "모국어"
+          ],
+          "en": "mother tongue",
+          "km": "ភាសាកំណើត"
+        },
+        {
+          "ko": "흥미",
+          "match": [
+            "흥미"
+          ],
+          "en": "interest",
+          "km": "ចំណាប់អារម្មណ៍"
+        },
+        {
+          "ko": "부담",
+          "match": [
+            "부담"
+          ],
+          "en": "burden",
+          "km": "បន្ទុក"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0533",
+        "pattern": "N은/는커녕 / -기는커녕",
+        "match": [
+          "는커녕",
+          "은커녕"
+        ]
+      },
+      "modelAnswer": "저는 지나친 외국어 조기 교육에는 반대합니다. 아이가 원하지 않는데 억지로 가르치면 실력이 늘기는커녕 외국어에 대한 흥미까지 잃을 수 있습니다. 또한 모국어로 생각하는 힘이 충분히 자라기 전에 여러 언어를 배우면 아이에게 큰 부담이 됩니다. 물론 노래나 놀이처럼 즐겁게 외국어를 접하는 것은 도움이 될 것입니다. 중요한 것은 시작하는 나이보다 아이가 즐겁게 배우는지라고 생각합니다.",
+      "tips": {
+        "en": "Use -기는커녕 to show the opposite result, add a second reason, then allow a good form of early learning.",
+        "km": "ប្រើ -기는커녕 ដើម្បីបង្ហាញលទ្ធផលផ្ទុយ បន្ថែមហេតុផលទីពីរ រួចទទួលស្គាល់ទម្រង់សិក្សាតាំងពីតូចដែលល្អ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.011",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "지역마다 많은 축제가 열리지만 비슷한 축제가 많다는 비판도 있습니다. 지역 축제가 성공하려면 무엇이 필요한지 말하십시오.",
+      "translation": {
+        "en": "Many festivals are held in every region, but some criticise them for being alike. Say what a local festival needs in order to succeed.",
+        "km": "មានមហោស្រពជាច្រើនតាមតំបន់នីមួយៗ ប៉ុន្តែក៏មានការរិះគន់ថាពួកវាស្រដៀងគ្នាច្រើនដែរ។ សូមប្រាប់ថា តើមហោស្រពក្នុងតំបន់ត្រូវការអ្វីដើម្បីទទួលបានជោគជ័យ។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "지역",
+          "match": [
+            "지역"
+          ],
+          "en": "region",
+          "km": "តំបន់"
+        },
+        {
+          "ko": "관광객",
+          "match": [
+            "관광객"
+          ],
+          "en": "tourist",
+          "km": "ភ្ញៀវទេសចរ"
+        },
+        {
+          "ko": "특색",
+          "match": [
+            "특색"
+          ],
+          "en": "distinctive character",
+          "km": "លក្ខណៈពិសេស"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0530",
+        "pattern": "N(이)야말로",
+        "match": [
+          "야말로"
+        ]
+      },
+      "modelAnswer": "지역 축제가 성공하려면 무엇보다 그 지역만의 특색이 있어야 한다고 생각합니다. 어느 지역에서나 볼 수 있는 공연과 음식만 있으면 관광객이 다시 찾아올 이유가 없습니다. 지역의 역사나 특산물을 활용한 프로그램이야말로 다른 축제와 차별화될 수 있는 방법입니다. 또한 주민들이 직접 기획에 참여해야 축제가 오래 이어질 수 있습니다. 이렇게 하면 축제가 지역 경제에도 실제로 도움이 될 것입니다.",
+      "tips": {
+        "en": "Name the key factor with N(이)야말로, explain why copies fail, and add a second condition.",
+        "km": "ដាក់ឈ្មោះកត្តាសំខាន់ដោយប្រើ N(이)야말로 ពន្យល់ហេតុអ្វីការចម្លងបរាជ័យ ហើយបន្ថែមលក្ខខណ្ឌទីពីរ។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.012",
+      "type": "completeConversation",
+      "level": 5,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: At the Pureunsup Volunteer Club someone suggested a rule that every member must take part in volunteer work at least once a month. What do you think?",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ នៅក្លឹបស្ម័គ្រចិត្តពូរឹនសុប មានការស្នើឱ្យបង្កើតច្បាប់ថា សមាជិកគ្រប់រូបត្រូវចូលរួមសកម្មភាពស្ម័គ្រចិត្តយ៉ាងហោចណាស់ម្តងក្នុងមួយខែ។ តើអ្នកគិតយ៉ាងណា?"
+      },
+      "material": "여자: 푸른숲 봉사회에서 회원이라면 한 달에 한 번은 반드시 봉사 활동에 참여하도록 규칙을 만들자는 의견이 나왔어요. 어떻게 생각하세요?\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "자발적",
+          "match": [
+            "자발적"
+          ],
+          "en": "voluntary",
+          "km": "ដោយស្ម័គ្រចិត្ត"
+        },
+        {
+          "ko": "의무",
+          "match": [
+            "의무"
+          ],
+          "en": "obligation",
+          "km": "កាតព្វកិច្ច"
+        },
+        {
+          "ko": "참여",
+          "match": [
+            "참여"
+          ],
+          "en": "participation",
+          "km": "ការចូលរួម"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0508",
+        "pattern": "-(으)ㄴ/는 이상",
+        "match": [
+          "한이상",
+          "는이상",
+          "인이상",
+          "은이상"
+        ]
+      },
+      "modelAnswer": "취지는 좋지만 저는 그 규칙에 반대해요. 봉사는 원래 자발적인 마음에서 시작되는 거잖아요. 의무로 정하면 억지로 오는 사람이 생기고 오히려 분위기가 나빠질 수 있어요. 물론 회원으로 가입한 이상 어느 정도의 책임감은 필요하다고 생각해요. 그러니까 규칙을 만들기보다 활동 일정을 미리 알려 주고 참여한 사람에게 감사의 뜻을 전하는 방법이 더 좋을 것 같아요.",
+      "tips": {
+        "en": "Disagree politely, concede a point with -(으)ㄴ/는 이상, then suggest a softer alternative.",
+        "km": "បដិសេធដោយគួរសម ទទួលស្គាល់ចំណុចមួយដោយប្រើ -(으)ㄴ/는 이상 រួចស្នើជម្រើសទន់ជាង។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.013",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "젊은 세대 중에는 미래를 위해 저축하기보다 지금의 경험에 돈을 쓰는 사람이 많습니다. 이에 대해 어떻게 생각하는지 말하십시오.",
+      "translation": {
+        "en": "Many young people spend money on experiences now rather than saving for the future. Say what you think about this.",
+        "km": "មនុស្សជំនាន់ក្មេងជាច្រើនចំណាយលុយលើបទពិសោធន៍ឥឡូវនេះ ជាជាងសន្សំសម្រាប់អនាគត។ សូមប្រាប់ថាអ្នកគិតយ៉ាងណាអំពីរឿងនេះ។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "저축",
+          "match": [
+            "저축"
+          ],
+          "en": "saving",
+          "km": "ការសន្សំ"
+        },
+        {
+          "ko": "경험",
+          "match": [
+            "경험"
+          ],
+          "en": "experience",
+          "km": "បទពិសោធន៍"
+        },
+        {
+          "ko": "미래",
+          "match": [
+            "미래"
+          ],
+          "en": "future",
+          "km": "អនាគត"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0506",
+        "pattern": "-(으)ㄹ뿐더러",
+        "match": [
+          "줄뿐더러",
+          "할뿐더러",
+          "을뿐더러",
+          "일뿐더러"
+        ]
+      },
+      "modelAnswer": "저는 젊을 때 경험에 돈을 쓰는 것이 의미 있다고 생각합니다. 여행이나 배움을 통한 경험은 시야를 넓혀 줄뿐더러 나중에 일을 할 때도 큰 도움이 됩니다. 하지만 미래를 전혀 생각하지 않는 소비는 위험합니다. 갑자기 아프거나 일을 잃으면 기댈 곳이 없기 때문입니다. 그래서 저는 수입의 일정한 부분은 꼭 저축하고 나머지 범위 안에서 경험에 투자하는 것이 현명하다고 봅니다.",
+      "tips": {
+        "en": "Defend experiences with -(으)ㄹ뿐더러, name the risk, and end with a balanced rule.",
+        "km": "ការពារការចំណាយលើបទពិសោធន៍ដោយប្រើ -(으)ㄹ뿐더러 ដាក់ឈ្មោះហានិភ័យ ហើយបញ្ចប់ដោយច្បាប់ដែលមានតុល្យភាព។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.014",
+      "type": "giveOpinion",
+      "level": 5,
+      "prompt": "연예인이나 운동선수 같은 유명인은 일반인보다 더 높은 도덕적 책임을 져야 한다는 의견이 있습니다. 이에 대한 자신의 생각을 말하십시오.",
+      "translation": {
+        "en": "Some say famous people such as entertainers and athletes should bear greater moral responsibility than ordinary people. Give your view.",
+        "km": "មានមតិថា មនុស្សល្បីៗដូចជាតារាសម្តែង និងកីឡាករ គួរទទួលខុសត្រូវខាងសីលធម៌ខ្ពស់ជាងមនុស្សធម្មតា។ សូមប្រាប់មតិរបស់អ្នក។"
+      },
+      "material": null,
+      "prepSeconds": 70,
+      "answerSeconds": 80,
+      "hints": [
+        {
+          "ko": "영향력",
+          "match": [
+            "영향력"
+          ],
+          "en": "influence",
+          "km": "ឥទ្ធិពល"
+        },
+        {
+          "ko": "책임",
+          "match": [
+            "책임"
+          ],
+          "en": "responsibility",
+          "km": "ការទទួលខុសត្រូវ"
+        },
+        {
+          "ko": "개인",
+          "match": [
+            "개인"
+          ],
+          "en": "individual",
+          "km": "បុគ្គល"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0536",
+        "pattern": "N에 불과하다",
+        "match": [
+          "에불과"
+        ]
+      },
+      "modelAnswer": "저는 유명인에게 어느 정도 더 큰 책임이 있다고 생각합니다. 유명인의 말과 행동은 많은 사람, 특히 청소년에게 큰 영향력을 미치기 때문입니다. 그러나 유명인도 결국 한 개인에 불과합니다. 작은 실수까지 모두 비난하고 사생활을 파헤치는 것은 지나칩니다. 따라서 범죄나 공공의 이익을 해치는 행동에는 엄격해야 하지만 개인적인 일까지 지나치게 비판해서는 안 된다고 생각합니다.",
+      "tips": {
+        "en": "Agree in part, limit the claim with N에 불과하다, and draw a clear line at the end.",
+        "km": "យល់ស្របមួយផ្នែក កំណត់ការអះអាងដោយប្រើ N에 불과하다 ហើយគូសបន្ទាត់ឱ្យច្បាស់នៅចុងបញ្ចប់។"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "s.5.015",
+      "type": "completeConversation",
+      "level": 5,
+      "prompt": "두 사람이 이야기하고 있습니다. 남자가 되어 여자의 말에 대답하십시오.",
+      "translation": {
+        "en": "Two people are talking. Answer the woman as the man. Woman: I tried to finish the report for Saesol Publishing quickly and got several figures wrong. My team leader seems very disappointed, and I feel awful.",
+        "km": "មនុស្សពីរនាក់កំពុងនិយាយគ្នា។ សូមឆ្លើយតបនឹងស្ត្រីក្នុងនាមជាបុរស។ ស្ត្រី៖ ខ្ញុំព្យាយាមបញ្ចប់របាយការណ៍សម្រាប់គ្រឹះស្ថានបោះពុម្ពសែសុលឱ្យលឿន ហើយសរសេរលេខខុសច្រើនកន្លែង។ ប្រធានក្រុមហាក់ដូចជាខកចិត្តខ្លាំង ខ្ញុំពិបាកចិត្តណាស់។"
+      },
+      "material": "여자: 새솔출판사에 낼 보고서를 빨리 끝내려다가 숫자를 몇 군데 잘못 썼어요. 팀장님이 많이 실망하신 것 같아서 너무 속상해요.\n남자: (          )",
+      "prepSeconds": 40,
+      "answerSeconds": 60,
+      "hints": [
+        {
+          "ko": "실수",
+          "match": [
+            "실수"
+          ],
+          "en": "mistake",
+          "km": "កំហុស"
+        },
+        {
+          "ko": "확인",
+          "match": [
+            "확인"
+          ],
+          "en": "checking",
+          "km": "ការត្រួតពិនិត្យ"
+        },
+        {
+          "ko": "신뢰",
+          "match": [
+            "신뢰"
+          ],
+          "en": "trust",
+          "km": "ទំនុកចិត្ត"
+        }
+      ],
+      "grammar": {
+        "id": "grammar.0520",
+        "pattern": "-(으)ㄴ 나머지",
+        "match": [
+          "른나머지",
+          "한나머지",
+          "은나머지"
+        ]
+      },
+      "modelAnswer": "많이 속상하겠어요. 마감을 지키려고 서두른 나머지 실수가 생긴 거니까 너무 자책하지 마세요. 누구나 그럴 수 있어요. 중요한 건 지금부터예요. 먼저 팀장님께 틀린 부분을 정리해서 솔직하게 말씀드리고 수정한 보고서를 다시 드리세요. 그리고 앞으로는 제출하기 전에 다른 사람에게 숫자를 한 번 더 확인해 달라고 부탁하는 게 좋겠어요. 그렇게 하면 신뢰도 금방 회복될 거예요.",
+      "tips": {
+        "en": "Comfort first, explain the cause with -(으)ㄴ 나머지, then give steps to repair the situation.",
+        "km": "លួងលោមជាមុន ពន្យល់មូលហេតុដោយប្រើ -(으)ㄴ 나머지 រួចផ្តល់ជំហានដើម្បីជួសជុលស្ថានភាព។"
+      },
+      "review": "pending"
+    }
+  ]
+}

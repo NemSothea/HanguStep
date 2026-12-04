@@ -5,9 +5,10 @@ import XCTest
 final class SpeakingContentTests: XCTestCase {
     func testBundledSpeakingTasksAreValid() throws {
         let tasks = try BundledSpeakingTasks().load()
-        XCTAssertEqual(tasks.count, 30)
+        XCTAssertEqual(tasks.count, 45)
         XCTAssertEqual(tasks.filter { $0.level == .level3 }.count, 15)
         XCTAssertEqual(tasks.filter { $0.level == .level4 }.count, 15)
+        XCTAssertEqual(tasks.filter { $0.level == .level5 }.count, 15)
         XCTAssertEqual(Set(tasks.map(\.type)), Set(SpeakingTaskType.allCases))
         for task in tasks {
             XCTAssertTrue(task.id.rawValue.hasPrefix("s.\(task.level.rawValue)."), task.id.rawValue)
