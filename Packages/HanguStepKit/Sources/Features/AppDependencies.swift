@@ -39,6 +39,7 @@ public struct AppDependencies: Sendable {
     public let speakingAttempts: any SpeakingAttemptRepository
     public let speechRecorder: any SpeechRecorder
     public let speechTranscriber: any SpeechTranscriber
+    public let speedRoundBest: any LoadSpeedRoundBestUseCase
 
     public init(
         loadDashboardSummary: any LoadDashboardSummaryUseCase,
@@ -76,7 +77,8 @@ public struct AppDependencies: Sendable {
         reviewSpeaking: any ReviewSpeakingUseCase = UnavailableAssistant(),
         speakingAttempts: any SpeakingAttemptRepository = NoSpeaking(),
         speechRecorder: any SpeechRecorder = NoSpeechCapture(),
-        speechTranscriber: any SpeechTranscriber = NoSpeechCapture()
+        speechTranscriber: any SpeechTranscriber = NoSpeechCapture(),
+        speedRoundBest: any LoadSpeedRoundBestUseCase = NoSpeedRoundBest()
     ) {
         self.loadDashboardSummary = loadDashboardSummary
         self.loadProgressReport = loadProgressReport
@@ -114,6 +116,7 @@ public struct AppDependencies: Sendable {
         self.speakingAttempts = speakingAttempts
         self.speechRecorder = speechRecorder
         self.speechTranscriber = speechTranscriber
+        self.speedRoundBest = speedRoundBest
     }
 }
 

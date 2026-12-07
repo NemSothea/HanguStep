@@ -47,6 +47,25 @@ struct QuizSetupView: View {
                             Task { await viewModel.discardUnfinished() }
                         }
                     }
+                    SectionHeader("Play")
+                    NavigationLink {
+                        SpeedRoundSetupView(dependencies: dependencies)
+                    } label: {
+                        HSCard {
+                            HStack(spacing: Spacing.sm) {
+                                Image(systemName: "bolt.fill").foregroundStyle(HSColor.accent).accessibilityHidden(true)
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("Speed Round").font(Typography.headline)
+                                    Text("As many questions as you can in 60 seconds").font(Typography.caption).foregroundStyle(HSColor.textSecondary)
+                                }
+                                Spacer()
+                                Image(systemName: "chevron.right").foregroundStyle(HSColor.textSecondary).accessibilityHidden(true)
+                            }
+                        }
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("speedRound.open")
+
                     SectionHeader("Pool")
                     Picker("Pool", selection: Binding(get: { viewModel.pool }, set: { viewModel.pool = $0 })) {
                         Text("Mixed").tag(QuizPool.mixed)

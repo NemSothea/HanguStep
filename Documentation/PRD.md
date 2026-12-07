@@ -214,6 +214,7 @@ Each requirement is testable and traceable to user stories.
 - AI assistant: generated questions, explanations, writing feedback (Phase 8)
 - Listening practice with recorded audio clips (TTS listening practice shipped 2026-11, ADR-011)
 - Writing practice (TOPIK II 쓰기) with self-assessment or AI feedback (shipped 2026-11, ADR-012)
+- Practice games, single-player and offline: Speed Round, then Word Match (ADR-016, approved 2026-12-07)
 - Reading passages with timed mode
 - Khmer UI localization
 - Handwriting or typing input for recall-type questions

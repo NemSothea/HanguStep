@@ -12,6 +12,7 @@ struct SettingsView: View {
     @State private var claudeKeyDraft = ""
     @State private var generatedCount: Int?
     @State private var recordingsMessage: String?
+    @AppStorage(GameSettings.timedKey) private var timedGames = true
 
     var body: some View {
         Form {
@@ -41,6 +42,8 @@ struct SettingsView: View {
                 Stepper("Daily goal: \(preferences.settings.dailyGoal) questions", value: binding(\.dailyGoal), in: 5...200, step: 5)
                 Stepper("Review limit: \(preferences.settings.reviewLimit)", value: binding(\.reviewLimit), in: 10...200, step: 10)
                 Toggle("Pronunciation", isOn: binding(\.pronunciationEnabled))
+                Toggle("Timed games", isOn: $timedGames)
+                    .accessibilityHint("When off, Speed Round has no clock. This device only.")
             }
             Section("iCloud") {
                 SyncStatusBadge(status: syncStatus.badgeStatus)

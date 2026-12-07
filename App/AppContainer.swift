@@ -175,7 +175,8 @@ final class AppContainer {
                 reviewSpeaking: ReviewSpeaking(providers: providers, attempts: speakingAttempts),
                 speakingAttempts: speakingAttempts,
                 speechRecorder: speechRecorder,
-                speechTranscriber: speechTranscriber
+                speechTranscriber: speechTranscriber,
+                speedRoundBest: LoadSpeedRoundBest(sessions: sessions, attempts: attempts)
             )
             let uiTesting = Self.isUITesting
             let assistant = AssistantModel(store: assistantSettings, secrets: secrets) {

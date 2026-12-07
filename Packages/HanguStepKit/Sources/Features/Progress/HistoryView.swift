@@ -60,6 +60,7 @@ struct HistoryView: View {
         case .quiz: return "Quiz"
         case .review: return "Review"
         case .mistakes: return "Mistake practice"
+        case .speedRound: return "Speed Round"
         }
     }
 }
