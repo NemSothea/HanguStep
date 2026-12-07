@@ -33,7 +33,8 @@ final class LaunchPerformanceTests: XCTestCase {
     func testFirstLaunchImportStaysUnderBudget() async throws {
         let first = try await bootstrapOnce()
         print("PERF first launch (open stores + import bundle): \(Int(first * 1000)) ms")
-        XCTAssertLessThan(first, 1.5, "first launch import")
+        // 2.0 s since ADR-015: the level 5-6 library pushed the CI runner to 1.575 s.
+        XCTAssertLessThan(first, 2.0, "first launch import")
     }
 
     func testWarmLaunchStaysUnderBudget() async throws {
