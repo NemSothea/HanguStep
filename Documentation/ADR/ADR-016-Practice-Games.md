@@ -111,9 +111,18 @@ Two details changed while building Speed Round. Neither changes the approved dec
 
 Rules live in `Domain/UseCases/Games/SpeedRound.swift` (`SpeedRoundRules`, `SpeedRoundScore`, `SpeedRoundClock`, `LoadSpeedRoundBest`). Screens and `SpeedRoundViewModel` live in `Features/Games/`. The Play section is at the top of the Quiz screen.
 
+## Implementation notes (step 2, 2026-12-07)
+
+- **Boards.** `WordMatchDeck` orders the words (due, then missed, then the rest shuffled; each word once) and fills boards greedily. A word whose hangul, English meaning or Khmer meaning (trimmed, case ignored) is already on the board waits for a later board. A last partial board is dropped. A game prepares at most 40 boards (200 words); an untimed game ends after them.
+- **First try.** A word counts as matched on the first try unless its Korean tile was in a wrong pair before it was matched.
+- **Meaning language** defaults to the learner's gloss language; "Both" shows English above Khmer.
+- **No confirmation on End.** Nothing is recorded, so ending loses nothing.
+- **The tile is private to `Features/Games`**, not a Design System component: only Word Match uses it. It moves to the Design System if a second screen needs it.
+- **Recording: none.** `StartWordMatch` only reads vocabulary, the review queue and attempts. A test checks that schedules and attempts are unchanged after a game is built.
+
 ## Delivery
 
 Two steps, each reviewed before the next:
 
 1. Speed Round: domain rules and tests, screens, `StudyMode.speedRound`. Approved 2026-12-07.
-2. Word Match: board builder and tests, screens, recording per D2, docs.
+2. Word Match: board builder and tests, screens, no recording (D2 option A), docs. Approved 2026-12-07.

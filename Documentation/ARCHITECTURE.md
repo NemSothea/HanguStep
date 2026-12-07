@@ -99,7 +99,7 @@ HanguStep/
 │   │       ├── Navigation/       # AppSection, RootView
 │   │       ├── Dashboard/        # one folder per feature: View + ViewModel
 │   │       ├── Assistant/        # AssistantModel, device-local settings, provider source
-│   │       ├── Games/            # ADR-016: Speed Round setup, play and results; rules live in Domain/UseCases/Games
+│   │       ├── Games/            # ADR-016: Speed Round and Word Match screens; rules live in Domain/UseCases/Games
 │   │       ├── Services/         # SpeechPronouncer, KeychainSecretStore
 │   │       └── Placeholders/
 │   └── Tests/

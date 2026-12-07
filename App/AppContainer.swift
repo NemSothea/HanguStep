@@ -176,7 +176,8 @@ final class AppContainer {
                 speakingAttempts: speakingAttempts,
                 speechRecorder: speechRecorder,
                 speechTranscriber: speechTranscriber,
-                speedRoundBest: LoadSpeedRoundBest(sessions: sessions, attempts: attempts)
+                speedRoundBest: LoadSpeedRoundBest(sessions: sessions, attempts: attempts),
+                startWordMatch: StartWordMatch(vocabulary: vocabulary, schedules: schedules, attempts: attempts)
             )
             let uiTesting = Self.isUITesting
             let assistant = AssistantModel(store: assistantSettings, secrets: secrets) {

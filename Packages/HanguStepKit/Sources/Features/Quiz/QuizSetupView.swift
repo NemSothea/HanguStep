@@ -65,6 +65,23 @@ struct QuizSetupView: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("speedRound.open")
+                    NavigationLink {
+                        WordMatchSetupView(dependencies: dependencies)
+                    } label: {
+                        HSCard {
+                            HStack(spacing: Spacing.sm) {
+                                Image(systemName: "square.grid.2x2.fill").foregroundStyle(HSColor.accent).accessibilityHidden(true)
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("Word Match").font(Typography.headline)
+                                    Text("Pair Korean words with their meanings").font(Typography.caption).foregroundStyle(HSColor.textSecondary)
+                                }
+                                Spacer()
+                                Image(systemName: "chevron.right").foregroundStyle(HSColor.textSecondary).accessibilityHidden(true)
+                            }
+                        }
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("wordMatch.open")
 
                     SectionHeader("Pool")
                     Picker("Pool", selection: Binding(get: { viewModel.pool }, set: { viewModel.pool = $0 })) {

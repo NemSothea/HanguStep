@@ -30,4 +30,4 @@ One phase at a time. A phase is done only when reviewed and approved.
 - Listening practice with bundled recordings (ADR-011).
 - Writing practice with model answers and optional AI feedback (ADR-012).
 - Speaking practice with random level 3-4 topics, on-device transcription and optional AI feedback (ADR-014). Plan approved 2026-12-03. Steps 1-3 of 5 (content and offline checks; model v3 and attempt storage; recording, on-device transcription and screens) in review, device checks open; step 4 (paid Claude review) dropped 2026-12-03; step 5 (free Apple on-device provider, rewrite only, see the ADR's second amendment) in review. Unclear-part marking from recogniser confidence (amendment 3) and the practice score (amendment 4) in review.
-- Practice games: Speed Round and Word Match (ADR-016). Plan approved 2026-12-07 (D1 yes, D2 option A, D3 agreed). Step 1 of 2 (Speed Round) approved 2026-12-07.
+- Practice games: Speed Round and Word Match (ADR-016). Plan approved 2026-12-07 (D1 yes, D2 option A, D3 agreed). Step 1 of 2 (Speed Round) approved 2026-12-07. Step 2 (Word Match) approved 2026-12-07.
