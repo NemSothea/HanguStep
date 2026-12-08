@@ -37,7 +37,8 @@ for d in phones:
   if [[ -n "$device" ]]; then
     echo "Reachable iPhones (first is used; pass a UDID to choose another):"
     print -r -- "$device" | sed 's/^/  /'
-    device="${${(f)device}[1]%%$'\t'*}"
+    device="${device%%$'\n'*}"   # first line
+    device="${device%%$'\t'*}"   # its UDID
   fi
 fi
 [[ -n "$device" ]] || { echo "No reachable iPhone found. Connect it by cable (or pair it for Wi-Fi in Xcode) and unlock it." >&2; exit 1; }
