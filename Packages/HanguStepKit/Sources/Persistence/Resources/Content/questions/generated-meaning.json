@@ -26365,7 +26365,7 @@
       "kind" : "vocabularyMeaning",
       "level" : 3,
       "options" : [
-        "installation, setting up / ការដំឡើង, ការតំឡើង",
+        "installation, setting up / ការដំឡើង",
         "visit / ការទៅលេង, ការមកទស្សនា",
         "feeling, impression / អារម្មណ៍, ចំណាប់អារម្មណ៍",
         "on the other hand, whereas / ផ្ទុយទៅវិញ, ចំណែកឯ"
@@ -29719,7 +29719,7 @@
       "answer" : 2,
       "explanation" : {
         "en" : "설치 (seolchi) means \"installation, setting up\".",
-        "km" : "설치 (seolchi) មានន័យថា \"ការដំឡើង, ការតំឡើង\"។"
+        "km" : "설치 (seolchi) មានន័យថា \"ការដំឡើង\"។"
       },
       "id" : "q.vm.vocab.3211",
       "kind" : "vocabularyMeaning",
@@ -29727,7 +29727,7 @@
       "options" : [
         "on the other hand, whereas / ផ្ទុយទៅវិញ, ចំណែកឯ",
         "screen / អេក្រង់",
-        "installation, setting up / ការដំឡើង, ការតំឡើង",
+        "installation, setting up / ការដំឡើង",
         "solution, resolution / ការដោះស្រាយ"
       ],
       "prompt" : "'설치'의 의미는 무엇입니까?",
@@ -29743,7 +29743,7 @@
       "answer" : 1,
       "explanation" : {
         "en" : "\"installation, setting up\" is 설치 (seolchi).",
-        "km" : "\"ការដំឡើង, ការតំឡើង\" គឺ 설치 (seolchi)។"
+        "km" : "\"ការដំឡើង\" គឺ 설치 (seolchi)។"
       },
       "id" : "q.mw.vocab.3211",
       "kind" : "meaningToWord",
@@ -29754,7 +29754,7 @@
         "반면",
         "화면"
       ],
-      "prompt" : "Which word means \"installation, setting up\" (ការដំឡើង, ការតំឡើង)?",
+      "prompt" : "Which word means \"installation, setting up\" (ការដំឡើង)?",
       "review" : "pending",
       "source" : {
         "license" : "CC BY 4.0",
@@ -30976,7 +30976,7 @@
         "demand, request / ការទាមទារ, សំណើ",
         "the Earth / ផែនដី",
         "talk, interview, dialogue / ការសន្ទនា, បទសម្ភាសន៍",
-        "installation, setting up / ការដំឡើង, ការតំឡើង"
+        "installation, setting up / ការដំឡើង"
       ],
       "prompt" : "'지구'의 의미는 무엇입니까?",
       "review" : "pending",
@@ -32606,7 +32606,7 @@
       "level" : 3,
       "options" : [
         "email / អ៊ីមែល",
-        "installation, setting up / ការដំឡើង, ការតំឡើង",
+        "installation, setting up / ការដំឡើង",
         "scale, size / ទំហំ, កម្រិត",
         "feeling, impression / អារម្មណ៍, ចំណាប់អារម្មណ៍"
       ],
@@ -35870,7 +35870,7 @@
       "level" : 4,
       "options" : [
         "flowerpot / ផើងផ្កា",
-        "metaphor, figure of speech / ការប្រៀបធៀប, អុបមា",
+        "metaphor, figure of speech / ការប្រៀបធៀប, ឧបមា",
         "benefit, advantage / អត្ថប្រយោជន៍",
         "documentary / ភាពយន្តឯកសារ"
       ],
@@ -36208,7 +36208,7 @@
         "good fortune, relief / សំណាងល្អ, ការធូរចិត្ត",
         "participant / អ្នកចូលរួម",
         "medium, media / ប្រព័ន្ធផ្សព្វផ្សាយ, មធ្យោបាយ",
-        "sense, sensation / អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ"
+        "sense, sensation / អារម្មណ៍, វិញ្ញាណ"
       ],
       "prompt" : "'다행'의 의미는 무엇입니까?",
       "review" : "pending",
@@ -37406,7 +37406,7 @@
       "level" : 4,
       "options" : [
         "emotion, feeling / អារម្មណ៍",
-        "metaphor, figure of speech / ការប្រៀបធៀប, អុបមា",
+        "metaphor, figure of speech / ការប្រៀបធៀប, ឧបមា",
         "security / សន្តិសុខ, សុវត្ថិភាព (ព័ត៌មាន)",
         "international / អន្តរជាតិ"
       ],
@@ -45951,7 +45951,7 @@
       "options" : [
         "special lecture / ការបង្រៀនពិសេស",
         "spare time or room, leeway, composure / ពេលទំនេរ, ភាពធូរ",
-        "sense, sensation / អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ",
+        "sense, sensation / អារម្មណ៍, វិញ្ញាណ",
         "doing in parallel, combining (two things) / ការធ្វើស្របគ្នា, ការធ្វើព្រមគ្នា"
       ],
       "prompt" : "'여유'의 의미는 무엇입니까?",
@@ -46143,7 +46143,7 @@
       "options" : [
         "organization, structure / អង្គការ, ការរៀបចំ",
         "whether or not / ថាតើ...ឬអត់",
-        "sense, sensation / អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ",
+        "sense, sensation / អារម្មណ៍, វិញ្ញាណ",
         "medal / មេដាយ"
       ],
       "prompt" : "'조직'의 의미는 무엇입니까?",
@@ -50215,14 +50215,14 @@
       "answer" : 1,
       "explanation" : {
         "en" : "감각 (gamgak) means \"sense, sensation\".",
-        "km" : "감각 (gamgak) មានន័យថា \"អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ\"។"
+        "km" : "감각 (gamgak) មានន័យថា \"អារម្មណ៍, វិញ្ញាណ\"។"
       },
       "id" : "q.vm.vocab.4338",
       "kind" : "vocabularyMeaning",
       "level" : 4,
       "options" : [
         "the public, the masses / សាធារណជន, មហាជន",
-        "sense, sensation / អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ",
+        "sense, sensation / អារម្មណ៍, វិញ្ញាណ",
         "limit, restriction / ការកំណត់, ការរឹតត្បិត",
         "survey, questionnaire / ការស្ទង់មតិ"
       ],
@@ -50239,7 +50239,7 @@
       "answer" : 1,
       "explanation" : {
         "en" : "\"sense, sensation\" is 감각 (gamgak).",
-        "km" : "\"អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ\" គឺ 감각 (gamgak)។"
+        "km" : "\"អារម្មណ៍, វិញ្ញាណ\" គឺ 감각 (gamgak)។"
       },
       "id" : "q.mw.vocab.4338",
       "kind" : "meaningToWord",
@@ -50250,7 +50250,7 @@
         "설문",
         "제한"
       ],
-      "prompt" : "Which word means \"sense, sensation\" (អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ)?",
+      "prompt" : "Which word means \"sense, sensation\" (អារម្មណ៍, វិញ្ញាណ)?",
       "review" : "pending",
       "source" : {
         "license" : "CC BY 4.0",
@@ -54637,7 +54637,7 @@
       "kind" : "vocabularyMeaning",
       "level" : 4,
       "options" : [
-        "sense, sensation / អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ",
+        "sense, sensation / អារម្មណ៍, វិញ្ញាណ",
         "discussion, debate / ការពិភាក្សា",
         "moisture, water content / ជាតិទឹក, សំណើម",
         "original form / ទម្រង់ដើម"
@@ -59679,7 +59679,7 @@
       "options" : [
         "protein / ប្រូតេអ៊ីន",
         "support, backing / ការគាំទ្រ",
-        "sense, sensation / អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ",
+        "sense, sensation / អារម្មណ៍, វិញ្ញាណ",
         "purpose, main point (of an event/plan) / គោលបំណង, ខ្លឹមសារសំខាន់"
       ],
       "prompt" : "'단백질'의 의미는 무엇입니까?",
@@ -62839,7 +62839,7 @@
       "answer" : 2,
       "explanation" : {
         "en" : "비유 (biyu) means \"metaphor, figure of speech\".",
-        "km" : "비유 (biyu) មានន័យថា \"ការប្រៀបធៀប, អុបមា\"។"
+        "km" : "비유 (biyu) មានន័យថា \"ការប្រៀបធៀប, ឧបមា\"។"
       },
       "id" : "q.vm.vocab.4601",
       "kind" : "vocabularyMeaning",
@@ -62847,7 +62847,7 @@
       "options" : [
         "death / ការស្លាប់",
         "scene / ឈុតឆាក",
-        "metaphor, figure of speech / ការប្រៀបធៀប, អុបមា",
+        "metaphor, figure of speech / ការប្រៀបធៀប, ឧបមា",
         "guarantee, security / ការធានា"
       ],
       "prompt" : "'비유'의 의미는 무엇입니까?",
@@ -62863,7 +62863,7 @@
       "answer" : 2,
       "explanation" : {
         "en" : "\"metaphor, figure of speech\" is 비유 (biyu).",
-        "km" : "\"ការប្រៀបធៀប, អុបមា\" គឺ 비유 (biyu)។"
+        "km" : "\"ការប្រៀបធៀប, ឧបមា\" គឺ 비유 (biyu)។"
       },
       "id" : "q.mw.vocab.4601",
       "kind" : "meaningToWord",
@@ -62874,7 +62874,7 @@
         "비유",
         "사망"
       ],
-      "prompt" : "Which word means \"metaphor, figure of speech\" (ការប្រៀបធៀប, អុបមា)?",
+      "prompt" : "Which word means \"metaphor, figure of speech\" (ការប្រៀបធៀប, ឧបមា)?",
       "review" : "pending",
       "source" : {
         "license" : "CC BY 4.0",
@@ -74173,7 +74173,7 @@
       "kind" : "vocabularyMeaning",
       "level" : 4,
       "options" : [
-        "metaphor, figure of speech / ការប្រៀបធៀប, អុបមា",
+        "metaphor, figure of speech / ការប្រៀបធៀប, ឧបមា",
         "weapon, arms / អាវុធ",
         "export / ការនាំចេញ",
         "calorie(s), energy (of food) / កាឡូរី"
@@ -74606,7 +74606,7 @@
       "level" : 4,
       "options" : [
         "universal, general / ជាសកល, ទូទៅ",
-        "sense, sensation / អារម្មណ៍ (ញ្ញាណ), ញ្ញាណ",
+        "sense, sensation / អារម្មណ៍, វិញ្ញាណ",
         "attachment, sticking (on) / ការបិទភ្ជាប់",
         "firefighter / អ្នកពន្លត់អគ្គិភ័យ"
       ],
@@ -74752,7 +74752,7 @@
         "quality (of a product) / គុណភាព (ផលិតផល)",
         "practical, real, actual / ជាក់ស្តែង",
         "mind, spirit / ស្មារតី, វិញ្ញាណ",
-        "metaphor, figure of speech / ការប្រៀបធៀប, អុបមា"
+        "metaphor, figure of speech / ការប្រៀបធៀប, ឧបមា"
       ],
       "prompt" : "'정신'의 의미는 무엇입니까?",
       "review" : "pending",
@@ -75661,7 +75661,7 @@
       "kind" : "vocabularyMeaning",
       "level" : 4,
       "options" : [
-        "metaphor, figure of speech / ការប្រៀបធៀប, អុបមា",
+        "metaphor, figure of speech / ការប្រៀបធៀប, ឧបមា",
         "debate, discussion / ការពិភាក្សាដេញដោល",
         "limit, restriction / ការកំណត់, ការរឹតត្បិត",
         "bacteria, germs / បាក់តេរី, មេរោគ"
@@ -102775,15 +102775,15 @@
       "answer" : 0,
       "explanation" : {
         "en" : "비참하다 (bichamhada) means \"to be miserable, to be wretched\".",
-        "km" : "비참하다 (bichamhada) មានន័យថា \"វេទនា, កំសត់\"។"
+        "km" : "비참하다 (bichamhada) មានន័យថា \"វេទនា, កម្សត់\"។"
       },
       "id" : "q.vm.vocab.8112",
       "kind" : "vocabularyMeaning",
       "level" : 6,
       "options" : [
-        "to be miserable, to be wretched / វេទនា, កំសត់",
+        "to be miserable, to be wretched / វេទនា, កម្សត់",
         "to be just, to be legitimate / ត្រឹមត្រូវ, សមហេតុផល",
-        "to be cowardly / កំសាក, ក្រមិក",
+        "to be cowardly / កំសាក",
         "to be shameless, to be brazen / ឥតខ្មាស"
       ],
       "prompt" : "'비참하다'의 의미는 무엇입니까?",
@@ -102799,7 +102799,7 @@
       "answer" : 1,
       "explanation" : {
         "en" : "\"to be miserable, to be wretched\" is 비참하다 (bichamhada).",
-        "km" : "\"វេទនា, កំសត់\" គឺ 비참하다 (bichamhada)។"
+        "km" : "\"វេទនា, កម្សត់\" គឺ 비참하다 (bichamhada)។"
       },
       "id" : "q.mw.vocab.8112",
       "kind" : "meaningToWord",
@@ -102810,7 +102810,7 @@
         "정당하다",
         "뻔뻔하다"
       ],
-      "prompt" : "Which word means \"to be miserable, to be wretched\" (វេទនា, កំសត់)?",
+      "prompt" : "Which word means \"to be miserable, to be wretched\" (វេទនា, កម្សត់)?",
       "review" : "pending",
       "source" : {
         "license" : "CC BY 4.0",
@@ -107959,14 +107959,14 @@
       "answer" : 1,
       "explanation" : {
         "en" : "비겁하다 (bigeopada) means \"to be cowardly\".",
-        "km" : "비겁하다 (bigeopada) មានន័យថា \"កំសាក, ក្រមិក\"។"
+        "km" : "비겁하다 (bigeopada) មានន័យថា \"កំសាក\"។"
       },
       "id" : "q.vm.vocab.8220",
       "kind" : "vocabularyMeaning",
       "level" : 6,
       "options" : [
         "to be just, to be legitimate / ត្រឹមត្រូវ, សមហេតុផល",
-        "to be cowardly / កំសាក, ក្រមិក",
+        "to be cowardly / កំសាក",
         "to be close, to be tight (relationship) / ជិតស្និទ្ធ, យ៉ាងស្អិតល្មួត",
         "to be clear, to be evident / ច្បាស់លាស់, ជាក់ស្តែង"
       ],
@@ -107983,7 +107983,7 @@
       "answer" : 0,
       "explanation" : {
         "en" : "\"to be cowardly\" is 비겁하다 (bigeopada).",
-        "km" : "\"កំសាក, ក្រមិក\" គឺ 비겁하다 (bigeopada)។"
+        "km" : "\"កំសាក\" គឺ 비겁하다 (bigeopada)។"
       },
       "id" : "q.mw.vocab.8220",
       "kind" : "meaningToWord",
@@ -107994,7 +107994,7 @@
         "명백하다",
         "긴밀하다"
       ],
-      "prompt" : "Which word means \"to be cowardly\" (កំសាក, ក្រមិក)?",
+      "prompt" : "Which word means \"to be cowardly\" (កំសាក)?",
       "review" : "pending",
       "source" : {
         "license" : "CC BY 4.0",
@@ -111280,7 +111280,7 @@
         "to be outstanding, to be excellent / ឆ្នើម, ល្អលើសលប់",
         "to be whole, to be intact / នៅល្អ, គ្រប់ជ្រុងជ្រោយ",
         "to be solid, to be firm / រឹងមាំ",
-        "to be miserable, to be wretched / វេទនា, កំសត់"
+        "to be miserable, to be wretched / វេទនា, កម្សត់"
       ],
       "prompt" : "'탄탄하다'의 의미는 무엇입니까?",
       "review" : "pending",
