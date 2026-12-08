@@ -28,3 +28,27 @@ One row per Khmer string, with columns ID | Field | Level | Korean | English | K
 Generated meaning questions are not listed: they reuse each word's `meaning.km`, so regenerating them after the vocabulary is corrected carries the fixes over.
 
 The reviewer fills the yellow columns: Verdict (OK or Fix), Corrected Khmer (the full text, for Fix rows) and an optional Note. The ID and Field columns locate each string for applying corrections back to the JSON.
+
+## Dictionary check
+
+`check_dictionary.py` checks every Khmer term in `meaning.km` (all levels) against Khmer dictionaries and writes one CSV row per term. It needs only the Python standard library. The dictionaries are used on this machine only. They are not committed and nothing from them ships in the app.
+
+```sh
+d=/tmp/khmer-dicts && mkdir -p "$d"
+# Chuon Nath dictionary (Buddhist Institute, 1967), Unicode edition by the Open Institute, LGPL-2.1,
+# plus the SBBIC word list: https://github.com/ericvida/khmer-dictionary-spice
+for f in kh_dictionary.csv SBBICkm_KH.txt; do
+  curl -sSL -o "$d/$f" "https://raw.githubusercontent.com/ericvida/khmer-dictionary-spice/master/$f"
+done
+# Wiktionary Khmer entries with English glosses (kaikki.org), CC BY-SA
+curl -sSL -o "$d/khmer.jsonl" https://kaikki.org/dictionary/Khmer/kaikki.org-dictionary-Khmer.jsonl
+
+python3 -I Tools/khmer-review/check_dictionary.py \
+  Packages/HanguStepKit/Sources/Persistence/Resources/Content "$d" "/tmp/HanguStep Khmer check.csv"
+```
+
+How to read the CSV:
+
+- **Result `not-found`** is the column to act on. No dictionary has the term, and it can't be built from dictionary words, so check the spelling. Modern terms and loanwords (ស្ដ្រេស, ព្រលានយន្តហោះ) also land here, because the Chuon Nath dictionary dates from 1967.
+- **Chuon Nath definition** shows the dictionary's Khmer definition for headwords. Read it to confirm the sense.
+- **Word sense `differs`** means none of the word's main Khmer terms has a Wiktionary gloss that shares an English stem with our meaning. Treat it as a weak hint. Wiktionary lists few senses per word, so most flagged words are correct.
