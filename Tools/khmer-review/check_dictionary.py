@@ -80,10 +80,11 @@ def related(ours, theirs):
 def segment(term, lexicon, headwords, longest):
     """Dictionary pieces of two or more characters that spell the term, or None.
 
-    Fewest pieces wins; on a tie, the split with more Chuon Nath headwords.
+    Fewest pieces wins; on a tie, the split with more Chuon Nath headwords, then the one
+    with longer pieces first (ការ + បើក rather than កា + របើក).
     """
     def cost(pieces):
-        return (len(pieces), sum(p not in headwords for p in pieces))
+        return (len(pieces), sum(p not in headwords for p in pieces), [-len(p) for p in pieces])
 
     best = [None] * (len(term) + 1)
     best[0] = []
@@ -137,12 +138,22 @@ def senses(term, wiktionary):
 
 
 def terms(meaning):
-    """(term, is_context) pairs; text in parentheses is context, not the meaning."""
+    """(term, is_context) pairs as written; text in parentheses is context, not the meaning."""
     for index, piece in enumerate(re.split(r"[()]", meaning)):
         for part in re.split(r"[,;/]", piece):
-            part = norm(re.sub(r"[A-Za-z.]+", " ", part))
+            part = re.sub(r"[A-Za-z.]+", " ", part).replace(ZWSP, "").strip()
             if part:
                 yield part, index % 2 == 1
+
+
+def short_definition(definition, limit=70):
+    """The first sense of a Chuon Nath definition, without the leading part-of-speech and
+    etymology marks: "សំ.; បា. (ន.) (ប្រភវ; បភវ) ដែនកើត, ..." gives "ដែនកើត, ..."."""
+    text = re.sub(r"^(?:\s*(?:\([^)]*\)|[^\s()]{1,4}\.;?))+\s*", "", definition)
+    text = re.split(r" : |។|;", text)[0].strip()
+    if not text:  # the whole entry is a note, such as "(ដូចគ្នានឹង មាតុប្រទេស ដែរ) ។"
+        text = definition.rstrip(" ។")
+    return text[:limit]
 
 
 def main(content_dir, dict_dir, out_path):
@@ -161,9 +172,10 @@ def main(content_dir, dict_dir, out_path):
             english = english_words(word["meaning"]["en"])
             word_rows = []
             for term, is_context in terms(word["meaning"]["km"]):
-                result, detail = check(term, chuon, others, lexicon, longest)
+                key = norm(term)
+                result, detail = check(key, chuon, others, lexicon, longest)
                 sense, wiki = "", ""
-                glosses = [] if is_context else senses(term, wiktionary)
+                glosses = [] if is_context else senses(key, wiktionary)
                 if glosses:
                     wiki = "; ".join(glosses)[:160]
                     sense = "match" if related(english, english_words(wiki)) else "differs"
