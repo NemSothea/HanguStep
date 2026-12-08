@@ -10,6 +10,8 @@ Free signing expires after 7 days. With the iPhone connected (or paired for Wi-F
 Tools/install-iphone.sh
 ```
 
+It lists the iPhones Xcode can reach and installs on the first: a phone on a cable wins, otherwise the one connected most recently. To pick another, pass its UDID (`Tools/install-iphone.sh <udid>`; `xcrun devicectl list devices` shows them).
+
 Progress, bookmarks and writing answers stay. The Mac copy (`Tools/install-mac.sh`) never expires; re-run it only to update.
 
 ## Adding vocabulary (TOPIK II)
