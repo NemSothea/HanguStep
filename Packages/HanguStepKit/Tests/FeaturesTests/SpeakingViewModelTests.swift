@@ -225,6 +225,13 @@ final class SpeakingViewModelTests: XCTestCase {
         XCTAssertEqual(home.history.map(\.attempt.transcript), ["최근 답", "예전 답"])
     }
 
+    func testHomeOffersOnlyLevelsThatHaveTopics() async {
+        let pool = [Self.task("s.5.001", level: .level5), Self.task("s.3.001"), Self.task("s.3.002")]
+        let home = SpeakingHomeViewModel(dependencies: dependencies(tasks: pool))
+        await home.load()
+        XCTAssertEqual(home.levels, [.level3, .level5])
+    }
+
     // MARK: Transcript and feedback
 
     func testCorrectingTheTranscriptUpdatesTheSameAttemptAndReruns() async throws {
