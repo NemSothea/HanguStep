@@ -55,7 +55,7 @@ public struct StartQuizSession: StartQuizSessionUseCase {
 
         let session = StudySession(
             id: StudySessionID(ids.next()),
-            mode: configuration.pool.mode,
+            mode: configuration.mode ?? configuration.pool.mode,
             startedAt: dates.now(),
             questionIDs: chosen.map(\.id),
             deviceName: deviceName

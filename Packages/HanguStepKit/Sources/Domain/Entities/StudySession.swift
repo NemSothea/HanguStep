@@ -4,6 +4,8 @@ public enum StudyMode: String, Sendable, Codable, CaseIterable {
     case quiz
     case review
     case mistakes
+    /// A timed or untimed Speed Round (ADR-016). Older builds read it as `.quiz`.
+    case speedRound
 }
 
 /// A run through a fixed list of questions. The list is frozen at creation so an
