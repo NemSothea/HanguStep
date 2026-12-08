@@ -58,7 +58,7 @@ case "lint":
         guard unknown.isEmpty else {
             fail("FAIL speaking tasks with a grammar id that is not in the library: " + unknown.map(\.id.rawValue).joined(separator: ", "))
         }
-        print("speaking tasks \(speaking.count): " + [TOPIKLevel.level3, .level4].map { level in "level \(level.rawValue) \(speaking.filter { $0.level == level }.count)" }.joined(separator: " · "))
+        print("speaking tasks \(speaking.count): " + TOPIKLevel.allCases.filter { level in speaking.contains { $0.level == level } }.map { level in "level \(level.rawValue) \(speaking.filter { $0.level == level }.count)" }.joined(separator: " · "))
         print("OK")
     } catch {
         fail("FAIL \(error)")

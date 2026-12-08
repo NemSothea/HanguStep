@@ -62,6 +62,15 @@ final class SpeakingTests: XCTestCase {
         XCTAssertEqual(any.id.rawValue, "s.3.001")
     }
 
+    func testLevelFivePicksNeverReturnAnotherLevel() async throws {
+        let pool = [task("s.3.001"), task("s.4.001", level: .level4), task("s.5.001", level: .level5), task("s.5.002", level: .level5), task("s.6.001", level: .level6)]
+        let pick = PickSpeakingTask(tasks: StaticTasks(tasks: pool))
+        for _ in 0..<20 {
+            let chosen = try await pick.execute(level: .level5)
+            XCTAssertEqual(chosen.level, .level5, chosen.id.rawValue)
+        }
+    }
+
     func testPickSkipsRecentTopics() async throws {
         let pool = (1...4).map { task("s.3.00\($0)") }
         let pick = PickSpeakingTask(tasks: StaticTasks(tasks: pool), shuffler: IdentityShuffler())

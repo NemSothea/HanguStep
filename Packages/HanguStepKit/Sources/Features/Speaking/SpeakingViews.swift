@@ -14,15 +14,18 @@ struct SpeakingHomeView: View {
         _viewModel = State(initialValue: SpeakingHomeViewModel(dependencies: dependencies))
     }
 
-    private var level: TOPIKLevel { levelRaw == TOPIKLevel.level4.rawValue ? .level4 : .level3 }
+    /// The saved level when topics exist for it, otherwise the lowest level that has topics.
+    private var level: TOPIKLevel {
+        let saved = TOPIKLevel(rawValue: levelRaw) ?? .level3
+        return viewModel.levels.isEmpty || viewModel.levels.contains(saved) ? saved : viewModel.levels[0]
+    }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Spacing.lg) {
                 SectionHeader("Target level")
                 Picker("Target level", selection: $levelRaw) {
-                    Text("Level 3").tag(TOPIKLevel.level3.rawValue)
-                    Text("Level 4").tag(TOPIKLevel.level4.rawValue)
+                    ForEach(viewModel.levels, id: \.self) { Text("Level \($0.rawValue)").tag($0.rawValue) }
                 }
                 .pickerStyle(.segmented)
                 .accessibilityIdentifier("speaking.level")

@@ -16,7 +16,7 @@ Secondary goal: the codebase is a portfolio-grade demonstration of Swift 6, Clea
 
 ### P1 — Sothea, the daily TOPIK candidate (primary)
 
-- Native Khmer, fluent English, intermediate Korean. Target TOPIK II level 3 to 4.
+- Native Khmer, fluent English, intermediate Korean. Target TOPIK II level 3 to 4 at first; levels 5 and 6 added on 2026-12-04 (ADR-015).
 - Studies 20 to 40 minutes a day, mostly on iPhone during commute, longer sessions on Mac in the evening.
 - Wants: a fixed daily routine, quick quizzes, a mistake list that never gets lost, progress numbers that prove the routine is working.
 - Pain: forgetting words seen last week, no Khmer glosses anywhere, progress trapped on one device.
@@ -350,7 +350,7 @@ The following were assumed to keep Phase 0 moving. Confirm or change before Phas
 
 | # | Question | Assumption used |
 |---|---|---|
-| Q1 | Your current level and target? | Intermediate, target TOPIK II level 3 to 4. Content priority: levels 1 to 4 first. |
+| Q1 | Your current level and target? | Intermediate, target TOPIK II level 3 to 4. Content priority: levels 1 to 4 first. Extended to levels 5 and 6 on 2026-12-04 (ADR-015). |
 | Q2 | UI language? | English UI in MVP. Khmer UI later. Khmer always present in content. |
 | Q3 | Pronunciation: on-device TTS or recorded audio? | TTS (AVSpeechSynthesizer ko-KR). No audio files in MVP. |
 | Q4 | Listening and writing sections in MVP? | Originally no. Revised 2026-11-14 (ADR-011): TTS listening practice added before release (ADR-011), then writing practice with model answers and optional AI feedback (ADR-012). |
