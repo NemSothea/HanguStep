@@ -41,6 +41,17 @@ targets:
         # Speaking practice (ADR-014): recording and on-device transcription.
         NSMicrophoneUsageDescription: "HanguStep records your spoken Korean answers so you can practise speaking. Recordings stay on this device."
         NSSpeechRecognitionUsageDescription: "HanguStep turns your recorded answer into text on this device so it can be checked. The audio is not sent anywhere."
+    postCompileScripts:
+      # ADR-017: copy the git-ignored private past-paper pack when it exists on this Mac.
+      # Without it (CI, clones, releases) nothing is copied and the feature stays hidden.
+      - name: Copy private past-paper pack
+        basedOnDependencyAnalysis: false
+        script: |
+          dst="${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/PastPapers"
+          rm -rf "$dst"
+          if [ -d "${SRCROOT}/PrivatePack/PastPapers" ]; then
+            cp -R "${SRCROOT}/PrivatePack/PastPapers" "$dst"
+          fi
     dependencies:
       - package: HanguStepKit
         product: Domain

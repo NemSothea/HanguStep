@@ -14,3 +14,6 @@ ContentSources/
 
 # Personal Apple team ID for Tools/install-iphone.sh (ADR-013).
 Configs/personal-team.local
+
+# Private past-paper pack (ADR-017): official TOPIK audio and text, never committed.
+PrivatePack/

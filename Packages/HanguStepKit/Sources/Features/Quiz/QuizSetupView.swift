@@ -30,10 +30,12 @@ struct QuizSetupView: View {
     let dependencies: AppDependencies
     @State private var viewModel: QuizSetupViewModel
     @State private var launch: QuizLaunch?
+    @State private var pastPapers: PastPaperListViewModel
 
     init(dependencies: AppDependencies) {
         self.dependencies = dependencies
         _viewModel = State(initialValue: QuizSetupViewModel(resume: dependencies.resumeQuiz))
+        _pastPapers = State(initialValue: PastPaperListViewModel(repository: dependencies.pastPapers))
     }
 
     var body: some View {
@@ -82,6 +84,27 @@ struct QuizSetupView: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("wordMatch.open")
+
+                    if !pastPapers.papers.isEmpty {
+                        SectionHeader("Past papers")
+                        NavigationLink {
+                            PastPaperListView(dependencies: dependencies, papers: pastPapers.papers)
+                        } label: {
+                            HSCard {
+                                HStack(spacing: Spacing.sm) {
+                                    Image(systemName: "waveform").foregroundStyle(HSColor.accent).accessibilityHidden(true)
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text("Past paper listening").font(Typography.headline)
+                                        Text("Real TOPIK recordings, \(pastPapers.papers.count) \(pastPapers.papers.count == 1 ? "paper" : "papers")").font(Typography.caption).foregroundStyle(HSColor.textSecondary)
+                                    }
+                                    Spacer()
+                                    Image(systemName: "chevron.right").foregroundStyle(HSColor.textSecondary).accessibilityHidden(true)
+                                }
+                            }
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("pastPapers.open")
+                    }
 
                     SectionHeader("Pool")
                     Picker("Pool", selection: Binding(get: { viewModel.pool }, set: { viewModel.pool = $0 })) {
@@ -159,7 +182,10 @@ struct QuizSetupView: View {
             .background(HSColor.background)
             .navigationTitle("Quiz")
             .quizSheet(launch: $launch, dependencies: dependencies) { Task { await viewModel.refresh() } }
-            .task { await viewModel.refresh() }
+            .task {
+                await viewModel.refresh()
+                await pastPapers.load()
+            }
         }
     }
 }

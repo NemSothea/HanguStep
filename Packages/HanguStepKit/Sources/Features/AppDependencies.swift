@@ -41,6 +41,7 @@ public struct AppDependencies: Sendable {
     public let speechTranscriber: any SpeechTranscriber
     public let speedRoundBest: any LoadSpeedRoundBestUseCase
     public let startWordMatch: any StartWordMatchUseCase
+    public let pastPapers: any PastPaperRepository
 
     public init(
         loadDashboardSummary: any LoadDashboardSummaryUseCase,
@@ -80,7 +81,8 @@ public struct AppDependencies: Sendable {
         speechRecorder: any SpeechRecorder = NoSpeechCapture(),
         speechTranscriber: any SpeechTranscriber = NoSpeechCapture(),
         speedRoundBest: any LoadSpeedRoundBestUseCase = NoSpeedRoundBest(),
-        startWordMatch: any StartWordMatchUseCase = NoWordMatch()
+        startWordMatch: any StartWordMatchUseCase = NoWordMatch(),
+        pastPapers: any PastPaperRepository = NoPastPapers()
     ) {
         self.loadDashboardSummary = loadDashboardSummary
         self.loadProgressReport = loadProgressReport
@@ -120,6 +122,7 @@ public struct AppDependencies: Sendable {
         self.speechTranscriber = speechTranscriber
         self.speedRoundBest = speedRoundBest
         self.startWordMatch = startWordMatch
+        self.pastPapers = pastPapers
     }
 }
 
