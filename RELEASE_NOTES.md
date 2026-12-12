@@ -1,5 +1,10 @@
 # HanguStep release notes
 
+## 1.3.0 (2026-12-12)
+
+**Past-paper listening** (ADR-017)
+- Practise with real TOPIK II listening recordings: choose a paper, hear the exam audio, answer, then see the official answer and script. Results screen with score and missed questions. Answers are not added to review, streak or mistakes.
+- The papers come from a private pack built on the developer's Mac from the learner's own copies (`Tools/past-papers`). The pack is never in git or a release: builds without it, including this release's source, hide the feature.
 ## 1.2.0 (2026-12-12)
 
 **TOPIK levels 5 and 6** (ADR-015)

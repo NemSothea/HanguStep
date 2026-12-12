@@ -177,7 +177,9 @@ final class AppContainer {
                 speechRecorder: speechRecorder,
                 speechTranscriber: speechTranscriber,
                 speedRoundBest: LoadSpeedRoundBest(sessions: sessions, attempts: attempts),
-                startWordMatch: StartWordMatch(vocabulary: vocabulary, schedules: schedules, attempts: attempts)
+                startWordMatch: StartWordMatch(vocabulary: vocabulary, schedules: schedules, attempts: attempts),
+                // Private pack (ADR-017): present only in builds from the developer's Mac.
+                pastPapers: Self.isUITesting ? NoPastPapers() : BundledPastPapers()
             )
             let uiTesting = Self.isUITesting
             let assistant = AssistantModel(store: assistantSettings, secrets: secrets) {
