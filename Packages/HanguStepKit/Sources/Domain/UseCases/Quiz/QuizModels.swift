@@ -39,11 +39,14 @@ public struct QuizConfiguration: Hashable, Sendable, Codable {
     public var pool: QuizPool
     public var levels: Set<TOPIKLevel>
     public var count: Int
+    /// Overrides the pool's mode, for example `.speedRound` (ADR-016). Nil uses the pool's.
+    public var mode: StudyMode?
 
-    public init(pool: QuizPool = .mixed, levels: Set<TOPIKLevel> = [], count: Int = 10) {
+    public init(pool: QuizPool = .mixed, levels: Set<TOPIKLevel> = [], count: Int = 10, mode: StudyMode? = nil) {
         self.pool = pool
         self.levels = levels
         self.count = count
+        self.mode = mode
     }
 }
 

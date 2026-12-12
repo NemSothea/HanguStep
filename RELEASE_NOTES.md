@@ -1,5 +1,20 @@
 # HanguStep release notes
 
+## 1.2.0 (2026-12-12)
+
+**TOPIK levels 5 and 6** (ADR-015)
+- 600 new words (300 level 5, 300 level 6) and 70 new grammar patterns (40 level 5, 30 level 6), with English and Khmer meanings, examples and questions.
+- 30 new speaking topics (15 level 5, 15 level 6) and a level picker in speaking practice.
+- Library now: 2,330 words, 210 grammar patterns, 60 speaking topics, 5,170 questions (content version 16).
+- Khmer meanings checked against the Chuon Nath dictionary; seven corrections.
+
+**Practice games** (ADR-016), in a new Play section on the Quiz screen
+- Speed Round: as many questions as possible in 60 seconds, with combo multipliers and a personal best. Answers count towards streak, daily goal, mistakes and review.
+- Word Match: match 5 Korean words with their meanings per board, in Khmer, English or both, with an optional 90-second timer. Not recorded.
+
+**Tools**
+- `Tools/install-iphone.sh` installs on a reachable iPhone, preferring a cable, and picks the right device when only one is reachable.
+
 ## 1.1.0 (2026-12-03)
 
 - Speaking practice (ADR-014): 30 level 3-4 topics picked at random, with preparation and answer timers. Recording and Korean speech recognition run on the device; audio is never sent anywhere.

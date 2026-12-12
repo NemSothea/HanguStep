@@ -10,6 +10,8 @@ Free signing expires after 7 days. With the iPhone connected (or paired for Wi-F
 Tools/install-iphone.sh
 ```
 
+It lists the iPhones Xcode can reach and installs on the first: a phone on a cable wins, otherwise the one connected most recently. To pick another, pass its UDID (`Tools/install-iphone.sh <udid>`; `xcrun devicectl list devices` shows them).
+
 Progress, bookmarks and writing answers stay. The Mac copy (`Tools/install-mac.sh`) never expires; re-run it only to update.
 
 ## Adding vocabulary (TOPIK II)
@@ -20,9 +22,13 @@ Pipeline and rules: `Tools/topik-corpus/README.md`, ADR-010.
 2. `swift run --build-system swiftbuild content-lint generate-questions` (rewrites generated questions and `summary.json`).
 3. Bump `version` in `Content/package.json`, then `swift run --build-system swiftbuild content-lint` and `swift test --build-system swiftbuild`.
 
+## Adding vocabulary (levels 5 and 6)
+
+Source and rules: ADR-015 (amendment of 2026-12-04). Words come from the National Institute of Korean Language graded list, ordered by the Shiberu frequency list; past papers are not used. Write meanings, Khmer and examples yourself, give each word the two-source `source` block used in `vocabulary/level5-a.json`, then follow steps 2 and 3 above. Next free ids: see the last file of each level.
+
 ## Adding grammar or authored questions
 
-Append to `grammar/level4.json` / `questions/authored-level4.json` (format: `CONTENT_FORMAT.md`), bump the version, lint, test.
+Append to `grammar/level4.json` / `questions/authored-level4.json` (format: `CONTENT_FORMAT.md`), bump the version, lint, test. Levels 5 and 6 use `grammar/level5.json`, `grammar/level6.json` and the matching `questions/authored-level*.json`; how those patterns are chosen: ADR-015.
 
 ## Adding listening questions
 

@@ -14,19 +14,34 @@ team="${HANGUSTEP_TEAM:-$(head -n1 Configs/personal-team.local 2>/dev/null || tr
 
 device="${1:-}"
 if [[ -z "$device" ]]; then
+  # Only iPhones Xcode can build to right now: a phone can be paired but out of reach.
+  reachable="$(xcodebuild -project HanguStep.xcodeproj -scheme HanguStep -showdestinations 2>/dev/null \
+    | sed -nE 's/.*\{ platform:iOS, arch:[^,]+, id:([0-9A-Fa-f-]+),.*/\1/p')"
   json="$(mktemp)"
   xcrun devicectl list devices --json-output "$json" >/dev/null
+  # Prefer a phone on a cable, then the one connected most recently.
   device="$(python3 -I -c '
 import json, sys
+reachable = set(sys.argv[2].split())
 devices = json.load(open(sys.argv[1]))["result"]["devices"]
-phones = [d for d in devices if d["hardwareProperties"].get("platform") == "iOS"
+phones = [d for d in devices if d["hardwareProperties"].get("deviceType") == "iPhone"
           and d["hardwareProperties"].get("reality") == "physical"
-          and d["connectionProperties"].get("pairingState") == "paired"]
-print(phones[0]["hardwareProperties"]["udid"] if phones else "")
-' "$json")"
+          and d["connectionProperties"].get("pairingState") == "paired"
+          and d["hardwareProperties"].get("udid") in reachable]
+phones.sort(key=lambda d: (d["connectionProperties"].get("transportType") == "wired",
+                           d["connectionProperties"].get("lastConnectionDate", "")), reverse=True)
+for d in phones:
+    print(d["hardwareProperties"]["udid"], d["deviceProperties"].get("name", ""), sep="\t")
+' "$json" "$reachable")"
   rm -f "$json"
+  if [[ -n "$device" ]]; then
+    echo "Reachable iPhones (first is used; pass a UDID to choose another):"
+    print -r -- "$device" | sed 's/^/  /'
+    device="${device%%$'\n'*}"   # first line
+    device="${device%%$'\t'*}"   # its UDID
+  fi
 fi
-[[ -n "$device" ]] || { echo "No paired iPhone found. Connect it by cable (or pair it for Wi-Fi in Xcode) and unlock it." >&2; exit 1; }
+[[ -n "$device" ]] || { echo "No reachable iPhone found. Connect it by cable (or pair it for Wi-Fi in Xcode) and unlock it." >&2; exit 1; }
 
 derived="${TMPDIR:-/tmp}/hangustep-iphone"
 echo "Building for $device (team $team)…"

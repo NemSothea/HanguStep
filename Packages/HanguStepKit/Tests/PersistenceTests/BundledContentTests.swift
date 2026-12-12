@@ -26,7 +26,7 @@ final class BundledContentTests: XCTestCase {
         for pattern in package.grammar {
             XCTAssertTrue(grammarTargets.contains(pattern.id), "\(pattern.id.rawValue) has no question")
         }
-        XCTAssertEqual(Set(package.vocabulary.map(\.level)), [.level1, .level2, .level3, .level4])
+        XCTAssertEqual(Set(package.vocabulary.map(\.level)), [.level1, .level2, .level3, .level4, .level5, .level6])
         for kind in QuestionKind.allCases {
             XCTAssertTrue(package.questions.contains { $0.kind == kind }, "no \(kind) questions")
         }
@@ -40,15 +40,20 @@ final class BundledContentTests: XCTestCase {
     }
 
     /// ADR-010: Wiktionary meanings are CC BY-SA and must be attributed with a link.
+    /// ADR-015: level 5-6 words credit the graded list (KOGL Type 1) and the frequency list (CC BY 4.0).
     func testImportedItemsAreAttributedWithLink() throws {
         let package = try BundledContent.load().package
         let imported = package.vocabulary.filter { $0.source.origin == .imported }
         XCTAssertFalse(imported.isEmpty)
         for item in imported {
-            XCTAssertEqual(item.source.license, "CC BY-SA 4.0", item.id.rawValue)
+            let expected = item.level >= .level5 ? "KOGL Type 1; CC BY 4.0" : "CC BY-SA 4.0"
+            XCTAssertEqual(item.source.license, expected, item.id.rawValue)
             XCTAssertNotNil(item.source.url.flatMap(URL.init(string:)), item.id.rawValue)
         }
-        XCTAssertEqual(package.importedCredits, ["Wiktionary (meaning); HanguStep (examples, Khmer) · CC BY-SA 4.0"])
+        XCTAssertEqual(package.importedCredits, [
+            "National Institute of Korean Language, graded vocabulary list 2017 (level); Shiberu Korean Word Frequency List 2026 (order); HanguStep (meaning, examples, Khmer) · KOGL Type 1; CC BY 4.0",
+            "Wiktionary (meaning); HanguStep (examples, Khmer) · CC BY-SA 4.0",
+        ])
     }
 
     func testBundledLibraryReplacesSampleDataAndKeepsAttempts() async throws {
