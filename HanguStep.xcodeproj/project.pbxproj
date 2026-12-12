@@ -125,6 +125,7 @@
 			buildConfigurationList = EE22B5092BF68ACDFF004344 /* Build configuration list for PBXNativeTarget "HanguStep" */;
 			buildPhases = (
 				3DE6F6B8CEAB5D4AEA21479B /* Sources */,
+				52EC9C2B0C59D866BFD2FCC4 /* Copy private past-paper pack */,
 				3048EA9218E78E4CF26223A8 /* Resources */,
 				69AC8897A4689E61C3F9BF47 /* Frameworks */,
 			);
@@ -217,6 +218,28 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		52EC9C2B0C59D866BFD2FCC4 /* Copy private past-paper pack */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Copy private past-paper pack";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "dst=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/PastPapers\"\nrm -rf \"$dst\"\nif [ -d \"${SRCROOT}/PrivatePack/PastPapers\" ]; then\n  cp -R \"${SRCROOT}/PrivatePack/PastPapers\" \"$dst\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3DE6F6B8CEAB5D4AEA21479B /* Sources */ = {
